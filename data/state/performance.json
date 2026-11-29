@@ -1,63 +1,63 @@
 {
- "updated": "2026-11-29T18:00:47+09:00",
+ "updated": "2026-11-29T19:00:49+09:00",
  "picks": {
   "all": {
-   "n": 745,
-   "hit_rate": 0.6134,
-   "expected": 0.6627,
-   "brier": 0.2273,
-   "logloss": 0.6446
+   "n": 751,
+   "hit_rate": 0.6125,
+   "expected": 0.6633,
+   "brier": 0.2281,
+   "logloss": 0.647
   },
   "30d": {
-   "n": 745,
-   "hit_rate": 0.6134,
-   "expected": 0.6627,
-   "brier": 0.2273,
-   "logloss": 0.6446
+   "n": 751,
+   "hit_rate": 0.6125,
+   "expected": 0.6633,
+   "brier": 0.2281,
+   "logloss": 0.647
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 90,
-   "expected": 0.3807,
-   "actual": 0.3778
+   "n": 93,
+   "expected": 0.3804,
+   "actual": 0.3548
   },
   {
    "bucket": "40-50%",
    "n": 262,
-   "expected": 0.4471,
-   "actual": 0.4466
+   "expected": 0.4473,
+   "actual": 0.4504
   },
   {
    "bucket": "50-60%",
-   "n": 884,
+   "n": 892,
    "expected": 0.5419,
-   "actual": 0.5249
+   "actual": 0.5247
   },
   {
    "bucket": "60-70%",
-   "n": 203,
-   "expected": 0.6418,
-   "actual": 0.601
+   "n": 205,
+   "expected": 0.6421,
+   "actual": 0.6
   },
   {
    "bucket": "70-80%",
-   "n": 113,
-   "expected": 0.7469,
-   "actual": 0.6991
+   "n": 114,
+   "expected": 0.7466,
+   "actual": 0.693
   },
   {
    "bucket": "80-90%",
-   "n": 97,
-   "expected": 0.847,
-   "actual": 0.8041
+   "n": 98,
+   "expected": 0.8474,
+   "actual": 0.8061
   },
   {
    "bucket": "90-100%",
-   "n": 17,
-   "expected": 0.9145,
-   "actual": 0.9412
+   "n": 18,
+   "expected": 0.9141,
+   "actual": 0.8889
   }
  ],
  "strategies": {
@@ -147,9 +147,9 @@
   }
  },
  "value": {
-  "n": 46,
-  "hit_rate": 0.3696,
-  "roi": -0.0961
+  "n": 48,
+  "hit_rate": 0.375,
+  "roi": -0.1008
  },
  "daily": [
   {
@@ -219,8 +219,8 @@
   },
   {
    "date": "2026-11-29",
-   "n": 33,
-   "hit": 15
+   "n": 39,
+   "hit": 18
   }
  ]
 }

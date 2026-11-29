@@ -174,8 +174,35 @@
   "축구 전반 언더오버|sgl=1": 6,
   "축구 소수핸디캡|sgl=0": 1
  },
- "tooltip_n": 294,
+ "tooltip_n": 295,
  "tooltip_sample": [
+  {
+   "LST_USER_ID": "SYSTEM",
+   "LST_CHG_DTM": "20261129180445",
+   "ACHG_D_ODDS": 0,
+   "BCHG_L_HANDI_RT": 2.5,
+   "ACHG_D_HANDI_RT": 0,
+   "FST_RGST_DTM": "20261129180445",
+   "BCHG_W_ODDS": 194,
+   "DEL_YN": "N",
+   "FST_USER_ID": "SYSTEM",
+   "BCHG_W_HANDI_RT": 2.5,
+   "GM_ID": "G101",
+   "BCHG_D_ODDS": 0,
+   "BCHG_D_HANDI_RT": 0,
+   "BCHG_BUY_ISOL_CL_VAL": null,
+   "ACHG_L_ODDS": 150,
+   "ACHG_W_ODDS": 207,
+   "ACHG_BUY_ISOL_CL_VAL": null,
+   "ACHG_L_HANDI_RT": 2.5,
+   "ACHG_W_HANDI_RT": 2.5,
+   "BCHG_EVNT_ISOL_CL_CD": null,
+   "CHG_DTM": "20261129180445030684",
+   "GM_TS": 260141,
+   "GM_SEQ": 6738,
+   "BCHG_L_ODDS": 158,
+   "ACHG_EVNT_ISOL_CL_CD": null
+  },
   {
    "LST_USER_ID": "SYSTEM",
    "LST_CHG_DTM": "20261129175904",
@@ -202,34 +229,7 @@
    "GM_SEQ": 6639,
    "BCHG_L_ODDS": 217,
    "ACHG_EVNT_ISOL_CL_CD": null
-  },
-  {
-   "LST_USER_ID": "SYSTEM",
-   "LST_CHG_DTM": "20261129175904",
-   "ACHG_D_ODDS": 375,
-   "BCHG_L_HANDI_RT": -1,
-   "ACHG_D_HANDI_RT": -1,
-   "FST_RGST_DTM": "20261129175904",
-   "BCHG_W_ODDS": 150,
-   "DEL_YN": "N",
-   "FST_USER_ID": "SYSTEM",
-   "BCHG_W_HANDI_RT": 1,
-   "GM_ID": "G101",
-   "BCHG_D_ODDS": 385,
-   "BCHG_D_HANDI_RT": -1,
-   "BCHG_BUY_ISOL_CL_VAL": null,
-   "ACHG_L_ODDS": 405,
-   "ACHG_W_ODDS": 154,
-   "ACHG_BUY_ISOL_CL_VAL": null,
-   "ACHG_L_HANDI_RT": -1,
-   "ACHG_W_HANDI_RT": 1,
-   "BCHG_EVNT_ISOL_CL_CD": null,
-   "CHG_DTM": "20261129175904067785",
-   "GM_TS": 260141,
-   "GM_SEQ": 6640,
-   "BCHG_L_ODDS": 425,
-   "ACHG_EVNT_ISOL_CL_CD": null
   }
  ],
- "at": "2026-11-29T18:00:56+09:00"
+ "at": "2026-11-29T19:01:10+09:00"
 }
