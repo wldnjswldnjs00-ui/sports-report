@@ -1,57 +1,57 @@
 {
- "updated": "2026-11-30T07:00:48+09:00",
+ "updated": "2026-11-30T08:21:05+09:00",
  "picks": {
   "all": {
-   "n": 762,
-   "hit_rate": 0.6142,
-   "expected": 0.6625,
-   "brier": 0.2286,
-   "logloss": 0.648
+   "n": 798,
+   "hit_rate": 0.6203,
+   "expected": 0.6633,
+   "brier": 0.2272,
+   "logloss": 0.6448
   },
   "30d": {
-   "n": 762,
-   "hit_rate": 0.6142,
-   "expected": 0.6625,
-   "brier": 0.2286,
-   "logloss": 0.648
+   "n": 798,
+   "hit_rate": 0.6203,
+   "expected": 0.6633,
+   "brier": 0.2272,
+   "logloss": 0.6448
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 96,
-   "expected": 0.3809,
-   "actual": 0.375
+   "n": 99,
+   "expected": 0.3807,
+   "actual": 0.3737
   },
   {
    "bucket": "40-50%",
-   "n": 267,
+   "n": 284,
    "expected": 0.4472,
-   "actual": 0.4457
+   "actual": 0.4472
   },
   {
    "bucket": "50-60%",
-   "n": 909,
-   "expected": 0.5418,
-   "actual": 0.527
+   "n": 956,
+   "expected": 0.5416,
+   "actual": 0.5345
   },
   {
    "bucket": "60-70%",
-   "n": 211,
-   "expected": 0.6421,
-   "actual": 0.5877
+   "n": 221,
+   "expected": 0.6418,
+   "actual": 0.5837
   },
   {
    "bucket": "70-80%",
-   "n": 114,
-   "expected": 0.7465,
-   "actual": 0.693
+   "n": 121,
+   "expected": 0.7463,
+   "actual": 0.6942
   },
   {
    "bucket": "80-90%",
-   "n": 98,
-   "expected": 0.8473,
-   "actual": 0.8061
+   "n": 105,
+   "expected": 0.8471,
+   "actual": 0.8095
   },
   {
    "bucket": "90-100%",
@@ -63,16 +63,16 @@
  "strategies": {
   "safe": {
    "all": {
-    "n": 118,
-    "win_rate": 0.5169,
-    "expected": 0.5493,
-    "roi": -0.2301
+    "n": 124,
+    "win_rate": 0.5323,
+    "expected": 0.5514,
+    "roi": -0.2058
    },
    "30d": {
-    "n": 118,
-    "win_rate": 0.5169,
-    "expected": 0.5493,
-    "roi": -0.2301
+    "n": 124,
+    "win_rate": 0.5323,
+    "expected": 0.5514,
+    "roi": -0.2058
    }
   },
   "single": {
@@ -91,30 +91,30 @@
   },
   "balanced": {
    "all": {
-    "n": 143,
-    "win_rate": 0.1259,
-    "expected": 0.2292,
-    "roi": -0.589
+    "n": 147,
+    "win_rate": 0.1293,
+    "expected": 0.2289,
+    "roi": -0.5679
    },
    "30d": {
-    "n": 143,
-    "win_rate": 0.1259,
-    "expected": 0.2292,
-    "roi": -0.589
+    "n": 147,
+    "win_rate": 0.1293,
+    "expected": 0.2289,
+    "roi": -0.5679
    }
   },
   "aggressive": {
    "all": {
-    "n": 145,
-    "win_rate": 0.0621,
-    "expected": 0.0631,
-    "roi": -0.4168
+    "n": 149,
+    "win_rate": 0.0738,
+    "expected": 0.0636,
+    "roi": -0.3192
    },
    "30d": {
-    "n": 145,
-    "win_rate": 0.0621,
-    "expected": 0.0631,
-    "roi": -0.4168
+    "n": 149,
+    "win_rate": 0.0738,
+    "expected": 0.0636,
+    "roi": -0.3192
    }
   },
   "upset": {
@@ -219,8 +219,8 @@
   },
   {
    "date": "2026-11-29",
-   "n": 50,
-   "hit": 26
+   "n": 86,
+   "hit": 53
   }
  ]
 }
