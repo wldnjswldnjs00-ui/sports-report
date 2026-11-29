@@ -35,6 +35,7 @@ def main(argv=None) -> int:
     ap.add_argument("--pv-post", action="store_true", help="threads: 빅매치 미리보기(13시는 투표) 게시")
     ap.add_argument("--kh-redo-prepare", action="store_true", help="threads: 오늘 노하우 글 카드 다시 만들기")
     ap.add_argument("--kh-redo-post", action="store_true", help="threads: 옛 노하우 글 지우고 다시 올리기")
+    ap.add_argument("--stats", action="store_true", help="threads: 글별 조회·반응 기록")
     ap.add_argument("--due", default=None, help="threads: analysis|result|kh 가 아직 안 올라갔으면 yes 출력")
     a = ap.parse_args(argv)
 
@@ -69,7 +70,10 @@ def main(argv=None) -> int:
         check()
     elif a.cmd == "threads":
         from . import threads as TH
-        if a.pv_prepare:
+        if a.stats:
+            from .threads_stats import run as stats_run
+            stats_run()
+        elif a.pv_prepare:
             TH.prepare_preview()
         elif a.pv_post:
             TH.post_preview()
