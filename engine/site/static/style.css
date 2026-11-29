@@ -1414,12 +1414,6 @@ h1, h2, h3, .block-head h2 { text-wrap: balance; }
 a.g-link { color: var(--ink); text-decoration: none; transition: border-color .15s, background .15s; }
 a.g-link:hover { border-color: var(--ink-3); background: var(--card-2); }
 .g-go { margin-left: auto; font-style: normal; color: var(--ink-3); font-size: 18px; line-height: 1; }
-/* 텐핑 소문박스: 가운데 정렬. 광고가 안 채워지면(차단·앱 안 브라우저 등) '광고' 글자만 남지 않게 통째로 숨긴다 */
-.ad-tp { max-width: 800px; }
-.ad-tp .ad-label { text-align: center; }
-.ad-tp.tp-off { display: none; }
-.ad-alt { display: none; }
-.no-tp .ad-alt { display: block; }
 
 /* 첫 화면 문구: 세 줄이 하나씩 위로 올라가고 마지막 '데이터와 수학으로, 분석을 똑똑하게'에서 멈춘다(한 번).
    네 줄을 같은 자리에 겹쳐 두고 지금 줄만 보이게(나머지는 완전히 투명) → 기기마다 글꼴 높이가 달라도 옆 줄 조각이 비치지 않는다 */
@@ -1435,7 +1429,6 @@ a.g-link:hover { border-color: var(--ink-3); background: var(--card-2); }
 @keyframes sl-3 { 0%, 63.3% { opacity: 0; transform: translateY(.6em); } 66.7%, 93.3% { opacity: 1; transform: none; } 96.7%, 100% { opacity: 0; transform: translateY(-.6em); } }
 @keyframes sl-4 { 0%, 96.7% { opacity: 0; transform: translateY(.6em); } 100% { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sl-track > span { animation: none !important; } .sl-track > span:nth-child(4) { opacity: 1; } }
-.ad-tp.tp-off + .ad-alt { display: block; }  /* 가운데 텐핑 칸이 숨으면 같은 자리에 쿠팡 */
 /* 경기 일정 페이지 */
 .sc-tz { font-size: .45em; font-weight: 600; color: var(--ink-3); vertical-align: middle; margin-left: 6px; }
 .sc-card { display: block; width: 100%; max-width: 640px; height: auto; border-radius: var(--r); margin-top: 18px; border: 1px solid var(--line); }

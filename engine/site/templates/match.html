@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import prob_bar, ev_class, result_tag, form_block, oreo_block, review_block, tenping_ad %}
+{% from "_macros.html" import prob_bar, ev_class, result_tag, form_block, oreo_block, review_block %}
 {% block title %}{{ page_title }} | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ page_desc }}{% endblock %}
 {% block ogtype %}article{% endblock %}
@@ -33,8 +33,6 @@
     </div>
   </section>
   {% endif %}
-
-  {{ tenping_ad() }}
 
   {% set th = team_info(g.sport, g.home) %}{% set ta = team_info(g.sport, g.away) %}
   {% if th and ta %}
