@@ -1,13 +1,13 @@
 {
  "date": "2026-11-30",
  "generated_at": "2026-11-29T19:01:10+09:00",
- "updated_at": "2026-11-29T19:01:10+09:00",
+ "updated_at": "2026-11-29T23:06:03+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.12,
  "demo": false,
  "sources": {
-  "betman": "실패: ConnectTimeout",
-  "odds_api": "0개 매칭",
+  "betman": "9개 수집",
+  "odds_api": "6개 매칭",
   "form": "9개 마켓",
   "bbook": "3개 마켓",
   "selfcheck": {
@@ -403,13 +403,40 @@
    "home": "푸에르토리코_남자",
    "away": "우루과이_남자",
    "market": "OU",
-   "line": 167.5,
+   "line": 165.5,
    "odds": {
     "O": 1.76,
     "U": 1.72
    },
    "venue": "바야몬(푸에르토리코)",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202611292107",
+    "from": {
+     "U": 1.72,
+     "O": 1.76
+    },
+    "to": {
+     "U": 1.72,
+     "O": 1.76
+    },
+    "pts": [
+     [
+      "",
+      {
+       "U": 1.72,
+       "O": 1.76
+      }
+     ],
+     [
+      "202611292107",
+      {
+       "U": 1.72,
+       "O": 1.76
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
@@ -459,12 +486,12 @@
     "U": 1.72
    },
    "oreo": {
-    "o1": "기준점 167.5 오버 예측. 다만 52%라 거의 반반이다.",
+    "o1": "기준점 165.5 오버 예측. 다만 52%라 거의 반반이다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
     "e": "베트맨 배당이 비슷했던 국제 농구 84경기 중 58%가 이렇게 끝났다. 최근 맞대결은 푸에르토리코_남자 기준 0승 1패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "기준점 167.5 오버 예측. 다만 52%라 거의 반반이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 국제 농구 84경기 중 58%가 이렇게 끝났다. 최근 맞대결은 푸에르토리코_남자 기준 0승 1패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "기준점 165.5 오버 예측. 다만 52%라 거의 반반이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 국제 농구 84경기 중 58%가 이렇게 끝났다. 최근 맞대결은 푸에르토리코_남자 기준 0승 1패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -2539,7 +2566,8 @@
       "upset_risk": 42,
       "single": false,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.02
      },
      {
       "market_id": "betman:G101:260141:6840",
@@ -2566,7 +2594,8 @@
       "upset_risk": 43,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.03
      }
     ],
     "size": 2,
@@ -2582,7 +2611,8 @@
     "strategy": "upset",
     "rank": 1,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 4.1
    },
    {
     "legs": [
@@ -2611,7 +2641,8 @@
       "upset_risk": 28,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 3.16
      },
      {
       "market_id": "betman:G101:260141:6840",
@@ -2638,7 +2669,8 @@
       "upset_risk": 43,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.03
      }
     ],
     "size": 2,
@@ -2654,7 +2686,8 @@
     "strategy": "upset",
     "rank": 2,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 6.41
    }
   ],
   "lotto": []
@@ -2926,16 +2959,30 @@
   {
    "sport": "basketball",
    "league": "FIBA 남자농구 월드컵예선",
-   "home": "요르단_남자",
-   "away": "호주_남자",
-   "kickoff": "2026-11-29T21:00+09:00"
+   "home": "파나마_남자",
+   "away": "바하마_남자",
+   "kickoff": "2026-11-30T08:10+09:00"
   },
   {
    "sport": "basketball",
    "league": "FIBA 남자농구 월드컵예선",
-   "home": "카타르_남자",
-   "away": "일본_남자",
-   "kickoff": "2026-11-29T22:00+09:00"
+   "home": "푸에르토리코_남자",
+   "away": "우루과이_남자",
+   "kickoff": "2026-11-30T09:10+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "골든스테이트 워리어스",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-11-30T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "새크라멘토 킹스",
+   "away": "미네소타 팀버울브스",
+   "kickoff": "2026-11-30T11:00+09:00"
   },
   {
    "sport": "basketball",
@@ -2943,6 +2990,391 @@
    "home": "우리은행 우리WON",
    "away": "신한은행 에스버드",
    "kickoff": "2026-11-30T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "우리은행 우리WON",
+   "away": "신한은행 에스버드",
+   "kickoff": "2026-11-30T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "핀란드_남자",
+   "away": "에스토니아_남자",
+   "kickoff": "2026-12-01T01:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "헝가리_남자",
+   "away": "슬로베니아_남자",
+   "kickoff": "2026-12-01T02:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "US레체",
+   "away": "아탈란타BC",
+   "kickoff": "2026-12-01T02:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "이스라엘_남자",
+   "away": "라트비아_남자",
+   "kickoff": "2026-12-01T02:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "독일_남자",
+   "away": "폴란드_남자",
+   "kickoff": "2026-12-01T03:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "크로아티아_남자",
+   "away": "네덜란드_남자",
+   "kickoff": "2026-12-01T04:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "프랑스_남자",
+   "away": "스웨덴_남자",
+   "kickoff": "2026-12-01T04:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "칼리아리",
+   "away": "AC밀란",
+   "kickoff": "2026-12-01T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "스페인 라리가",
+   "home": "RCD에스파뇰",
+   "away": "헤타페",
+   "kickoff": "2026-12-01T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "칠레_남자",
+   "away": "도미니카공화국_남자",
+   "kickoff": "2026-12-01T07:40+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "브라질_남자",
+   "away": "멕시코_남자",
+   "kickoff": "2026-12-01T08:10+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "워싱턴 위저즈",
+   "kickoff": "2026-12-01T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "디트로이트 피스톤스",
+   "away": "덴버 너게츠",
+   "kickoff": "2026-12-01T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "브루클린 네츠",
+   "away": "오클라호마시티 썬더",
+   "kickoff": "2026-12-01T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "휴스턴 로케츠",
+   "away": "LA 레이커스",
+   "kickoff": "2026-12-01T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "댈러스 매버릭스",
+   "away": "보스턴 셀틱스",
+   "kickoff": "2026-12-01T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "밀워키 벅스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-01T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "FIBA 남자농구 월드컵예선",
+   "home": "콜롬비아_남자",
+   "away": "미국_남자",
+   "kickoff": "2026-12-01T10:10+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "새크라멘토 킹스",
+   "away": "뉴올리언스 펠리컨스",
+   "kickoff": "2026-12-01T12:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "포항 스틸러스",
+   "away": "상하이 하이강",
+   "kickoff": "2026-12-01T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "가시와 레이솔",
+   "away": "꽁안 하노이",
+   "kickoff": "2026-12-01T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "비셀 고베",
+   "away": "뉴캐슬 제츠",
+   "kickoff": "2026-12-01T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "KB손해보험 스타즈",
+   "away": "우리카드 우리WON",
+   "kickoff": "2026-12-01T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "흥국생명 핑크스파이더스",
+   "away": "현대건설 힐스테이트",
+   "kickoff": "2026-12-01T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "부리람 유나이티드",
+   "away": "교토 상가FC",
+   "kickoff": "2026-12-01T21:15+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "베이징 궈안",
+   "away": "랏차부리",
+   "kickoff": "2026-12-01T21:15+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "조호르 다룰탁짐",
+   "away": "대전 하나시티즌",
+   "kickoff": "2026-12-01T21:15+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "여자축구 국제친선경기",
+   "home": "한국_여자",
+   "away": "벨기에_여자",
+   "kickoff": "2026-12-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "네덜란드 FA컵",
+   "home": "빌럼II",
+   "away": "엑셀시오르 로테르담",
+   "kickoff": "2026-12-02T04:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "코번트리 시티",
+   "away": "입스위치 타운",
+   "kickoff": "2026-12-02T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 FA컵",
+   "home": "인테르나치오날레 밀라노",
+   "away": "제노아",
+   "kickoff": "2026-12-02T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "클리블랜드 캐벌리어스",
+   "away": "인디애나 페이서스",
+   "kickoff": "2026-12-02T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "필라델피아 76s",
+   "away": "멤피스 그리즐리스",
+   "kickoff": "2026-12-02T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "클리블랜드 캐벌리어스",
+   "away": "인디애나 페이서스",
+   "kickoff": "2026-12-02T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "필라델피아 76s",
+   "away": "멤피스 그리즐리스",
+   "kickoff": "2026-12-02T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "마이애미 히트",
+   "away": "애틀랜타 호크스",
+   "kickoff": "2026-12-02T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "마이애미 히트",
+   "away": "애틀랜타 호크스",
+   "kickoff": "2026-12-02T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "시카고 불스",
+   "away": "뉴욕 닉스",
+   "kickoff": "2026-12-02T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "시카고 불스",
+   "away": "뉴욕 닉스",
+   "kickoff": "2026-12-02T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "휴스턴 로케츠",
+   "away": "토론토 랩터스",
+   "kickoff": "2026-12-02T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "휴스턴 로케츠",
+   "away": "토론토 랩터스",
+   "kickoff": "2026-12-02T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "피닉스 선즈",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-02T11:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "피닉스 선즈",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-02T11:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "골든스테이트 워리어스",
+   "away": "유타 재즈",
+   "kickoff": "2026-12-02T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "골든스테이트 워리어스",
+   "away": "유타 재즈",
+   "kickoff": "2026-12-02T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "포틀랜드 트레일블레이저스",
+   "away": "미네소타 팀버울브스",
+   "kickoff": "2026-12-02T13:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "포틀랜드 트레일블레이저스",
+   "away": "미네소타 팀버울브스",
+   "kickoff": "2026-12-02T13:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "FC서울",
+   "away": "멜버른 빅토리",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "테꽁 비엣텔",
+   "away": "페르십 반둥",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그 엘리트",
+   "home": "전북 현대모터스",
+   "away": "감바 오사카",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "K리그2",
+   "home": "미정",
+   "away": "미정",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "하나은행",
+   "away": "BNK 썸",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "현대캐피탈 스카이워커스",
+   "away": "OK저축은행 읏맨",
+   "kickoff": "2026-12-02T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "한국도로공사 하이패스",
+   "away": "정관장 레드스파크스",
+   "kickoff": "2026-12-02T19:00+09:00"
   }
  ],
  "stats": {
@@ -2953,6 +3385,5 @@
   "combos": 2
  },
  "outcomes": {},
- "headline": "오늘 프로토 3경기. 기준 경기는 미네소타 팀버울브스 원정승(71%).",
- "last_attempt": "2026-11-29T22:02:43+09:00"
+ "headline": "오늘 프로토 3경기. 기준 경기는 미네소타 팀버울브스 원정승(71%)."
 }

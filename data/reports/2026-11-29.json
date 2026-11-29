@@ -30629,6 +30629,13 @@
    "odds_close": {
     "H": 2.38,
     "A": 1.37
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 필리핀_남자, 결과는 이란_남자.",
+    "r": "추정 확률 63%는 37%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
    }
   },
   {
@@ -30870,6 +30877,13 @@
    "odds_close": {
     "H": 1.74,
     "A": 1.74
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 이란_남자 핸디 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -31111,6 +31125,13 @@
    "odds_close": {
     "O": 1.73,
     "U": 1.75
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 54%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -31414,7 +31435,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 위트레흐트 선택이 맞았다.",
+    "r": "추정 확률 40%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260141:6640",
@@ -31707,7 +31735,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 ADO덴하흐 핸디, 결과는 핸디 무.",
+    "r": "추정 확률 59%는 41%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260141:6641",
@@ -31992,7 +32027,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 60%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260141:6643",
@@ -32295,7 +32337,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 ACF피오렌티나, 결과는 우디네세.",
+    "r": "발행 당시 이변 위험이 59로 이미 높았다. 추정 확률이 41%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260141:6644",
@@ -32557,7 +32606,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 우디네세 핸디 선택이 맞았다.",
+    "r": "추정 확률 56%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260141:6645",
@@ -32843,7 +32899,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 50로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260141:6647",
@@ -75371,7 +75434,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.54
      }
     ],
@@ -75387,8 +75450,8 @@
     "key": "betman:G101:260141:6640:H+betman:G101:260141:6750:H+betman:G101:260141:6764:H",
     "strategy": "balanced",
     "rank": 4,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 3.31
    },
    {
@@ -75998,7 +76061,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.54
      }
     ],
@@ -78285,7 +78348,7 @@
       "upset_risk": 61,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 2.55
      }
     ],
@@ -78301,8 +78364,8 @@
     "key": "betman:G101:260141:6639:H+betman:G101:260141:6763:H",
     "strategy": "upset",
     "rank": 3,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 6.12
    },
    {
@@ -78407,7 +78470,7 @@
       "upset_risk": 59,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "hit",
       "odds_now": 2.8
      },
      {
@@ -78451,8 +78514,8 @@
     "key": "betman:G101:260141:6496:H+betman:G101:260141:6643:H",
     "strategy": "upset",
     "rank": 5,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 72800,
     "total_now": 7.42
    },
    {
@@ -78735,7 +78798,7 @@
       "upset_risk": 61,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 2.55
      },
      {
@@ -78763,7 +78826,7 @@
       "upset_risk": 59,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "hit",
       "odds_now": 2.8
      }
     ],
@@ -78779,8 +78842,8 @@
     "key": "betman:G101:260141:6525:H+betman:G101:260141:6639:H+betman:G101:260141:6643:H",
     "strategy": "upset",
     "rank": 9,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 14.92
    },
    {
@@ -83337,7 +83400,16 @@
   "betman:G101:260141:6627": "A",
   "betman:G101:260141:6628": "A",
   "betman:G101:260141:6629": "A",
-  "betman:G101:260141:6630": "O"
+  "betman:G101:260141:6630": "O",
+  "betman:G101:260141:6635": "H",
+  "betman:G101:260141:6636": "H",
+  "betman:G101:260141:6637": "O",
+  "betman:G101:260141:6639": "A",
+  "betman:G101:260141:6640": "D",
+  "betman:G101:260141:6641": "O",
+  "betman:G101:260141:6643": "H",
+  "betman:G101:260141:6644": "H",
+  "betman:G101:260141:6645": "U"
  },
  "headline": "오늘 프로토 79경기. 기준 경기는 포틀랜드 트레일블레이저스 홈승(76%). 이후 3경기도 미리 분석했습니다.",
  "last_attempt": "2026-11-29T22:01:08+09:00"

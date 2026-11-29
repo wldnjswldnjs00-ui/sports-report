@@ -1,45 +1,45 @@
 {
- "updated": "2026-11-29T22:01:07+09:00",
+ "updated": "2026-11-29T23:05:47+09:00",
  "picks": {
   "all": {
-   "n": 749,
-   "hit_rate": 0.6155,
-   "expected": 0.6636,
-   "brier": 0.2278,
-   "logloss": 0.6464
+   "n": 753,
+   "hit_rate": 0.6149,
+   "expected": 0.6632,
+   "brier": 0.2281,
+   "logloss": 0.6469
   },
   "30d": {
-   "n": 749,
-   "hit_rate": 0.6155,
-   "expected": 0.6636,
-   "brier": 0.2278,
-   "logloss": 0.6464
+   "n": 753,
+   "hit_rate": 0.6149,
+   "expected": 0.6632,
+   "brier": 0.2281,
+   "logloss": 0.6469
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 95,
-   "expected": 0.3807,
-   "actual": 0.3684
+   "n": 96,
+   "expected": 0.3809,
+   "actual": 0.375
   },
   {
    "bucket": "40-50%",
-   "n": 260,
-   "expected": 0.4475,
-   "actual": 0.4462
+   "n": 261,
+   "expected": 0.4474,
+   "actual": 0.4444
   },
   {
    "bucket": "50-60%",
-   "n": 890,
-   "expected": 0.5417,
-   "actual": 0.5258
+   "n": 896,
+   "expected": 0.5418,
+   "actual": 0.5268
   },
   {
    "bucket": "60-70%",
-   "n": 207,
+   "n": 208,
    "expected": 0.642,
-   "actual": 0.5942
+   "actual": 0.5913
   },
   {
    "bucket": "70-80%",
@@ -91,16 +91,16 @@
   },
   "balanced": {
    "all": {
-    "n": 142,
-    "win_rate": 0.1268,
+    "n": 143,
+    "win_rate": 0.1259,
     "expected": 0.2292,
-    "roi": -0.5861
+    "roi": -0.589
    },
    "30d": {
-    "n": 142,
-    "win_rate": 0.1268,
+    "n": 143,
+    "win_rate": 0.1259,
     "expected": 0.2292,
-    "roi": -0.5861
+    "roi": -0.589
    }
   },
   "aggressive": {
@@ -119,16 +119,16 @@
   },
   "upset": {
    "all": {
-    "n": 103,
-    "win_rate": 0.1553,
-    "expected": 0.1087,
-    "roi": 0.1484
+    "n": 106,
+    "win_rate": 0.1604,
+    "expected": 0.1083,
+    "roi": 0.1846
    },
    "30d": {
-    "n": 103,
-    "win_rate": 0.1553,
-    "expected": 0.1087,
-    "roi": 0.1484
+    "n": 106,
+    "win_rate": 0.1604,
+    "expected": 0.1083,
+    "roi": 0.1846
    }
   },
   "lotto": {
@@ -219,8 +219,8 @@
   },
   {
    "date": "2026-11-29",
-   "n": 37,
-   "hit": 19
+   "n": 41,
+   "hit": 21
   }
  ]
 }
