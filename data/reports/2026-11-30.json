@@ -6,8 +6,8 @@
  "calibration_alpha": 0.12,
  "demo": false,
  "sources": {
-  "betman": "9개 수집",
-  "odds_api": "6개 매칭",
+  "betman": "실패: ConnectTimeout",
+  "odds_api": "0개 매칭",
   "form": "9개 마켓",
   "bbook": "3개 마켓",
   "selfcheck": {
@@ -2538,7 +2538,8 @@
       "xo": 2.02,
       "upset_risk": 42,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null
      },
      {
       "market_id": "betman:G101:260141:6840",
@@ -2564,7 +2565,8 @@
       "xo": 2.32,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null
      }
     ],
     "size": 2,
@@ -2578,7 +2580,9 @@
     "kelly": 0.0,
     "key": "betman:G101:260141:6836:A+betman:G101:260141:6840:A",
     "strategy": "upset",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null
    },
    {
     "legs": [
@@ -2606,7 +2610,8 @@
       "xo": 3.7,
       "upset_risk": 28,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null
      },
      {
       "market_id": "betman:G101:260141:6840",
@@ -2632,7 +2637,8 @@
       "xo": 2.32,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null
      }
     ],
     "size": 2,
@@ -2646,7 +2652,9 @@
     "kelly": 0.0,
     "key": "betman:G101:260141:6840:A+betman:G101:260141:6844:H",
     "strategy": "upset",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null
    }
   ],
   "lotto": []
@@ -2945,5 +2953,6 @@
   "combos": 2
  },
  "outcomes": {},
- "headline": "오늘 프로토 3경기. 기준 경기는 미네소타 팀버울브스 원정승(71%)."
+ "headline": "오늘 프로토 3경기. 기준 경기는 미네소타 팀버울브스 원정승(71%).",
+ "last_attempt": "2026-11-29T22:02:43+09:00"
 }

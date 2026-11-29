@@ -6,8 +6,8 @@
  "calibration_alpha": 0.12,
  "demo": false,
  "sources": {
-  "betman": "260개 수집",
-  "odds_api": "42개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "260개 마켓",
   "bbook": "209개 마켓",
   "selfcheck": {
@@ -80010,7 +80010,8 @@
    "upset_risk": 56,
    "single": true,
    "dog": false,
-   "kelly": 0.0276
+   "kelly": 0.0276,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:260141:6508",
@@ -80037,7 +80038,8 @@
    "upset_risk": 47,
    "single": true,
    "dog": true,
-   "kelly": 0.0084
+   "kelly": 0.0084,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260141:6541",
@@ -80064,7 +80066,8 @@
    "upset_risk": 62,
    "single": false,
    "dog": false,
-   "kelly": 0.0061
+   "kelly": 0.0061,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260141:6582",
@@ -80091,7 +80094,8 @@
    "upset_risk": 46,
    "single": true,
    "dog": false,
-   "kelly": 0.0099
+   "kelly": 0.0099,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260141:6820",
@@ -80118,7 +80122,8 @@
    "upset_risk": 34,
    "single": false,
    "dog": true,
-   "kelly": 0.0029
+   "kelly": 0.0029,
+   "result": null
   },
   {
    "market_id": "betman:G101:260141:6498",
@@ -80145,7 +80150,8 @@
    "upset_risk": 44,
    "single": true,
    "dog": false,
-   "kelly": 0.0068
+   "kelly": 0.0068,
+   "result": "hit"
   }
  ],
  "upsets": [
@@ -83333,5 +83339,6 @@
   "betman:G101:260141:6629": "A",
   "betman:G101:260141:6630": "O"
  },
- "headline": "오늘 프로토 79경기. 기준 경기는 포틀랜드 트레일블레이저스 홈승(76%). 이후 3경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 79경기. 기준 경기는 포틀랜드 트레일블레이저스 홈승(76%). 이후 3경기도 미리 분석했습니다.",
+ "last_attempt": "2026-11-29T22:01:08+09:00"
 }
