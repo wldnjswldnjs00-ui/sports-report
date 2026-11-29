@@ -68,9 +68,10 @@
   "handicap",
   "over-under",
   "soccer-draws",
-  "home-advantage"
+  "home-advantage",
+  "compare-favorites"
  ],
- "kh_day": "2026-11-28",
+ "kh_day": "2026-11-29",
  "kh_redo": {
   "day": "2026-11-20",
   "slug": "favorites-by-odds",
@@ -108,19 +109,7 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
- ],
- "pending_kh": {
-  "day": "2026-11-29",
-  "slug": "compare-favorites",
-  "title": "정배가 믿을 만한 리그: 유럽 리그별 1.6배 미만 정배 기록",
-  "files": [
-   "2026-11-29-kh-1.jpg",
-   "2026-11-29-kh-2.jpg",
-   "2026-11-29-kh-3.jpg",
-   "2026-11-29-kh-4.jpg",
-   "2026-11-29-kh-5.jpg"
-  ],
-  "text": "정배가 가장 잘 버티는 축구 리그는\n#해외축구"
- }
+  "2026-11-28",
+  "2026-11-29"
+ ]
 }
