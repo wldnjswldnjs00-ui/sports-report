@@ -187,7 +187,7 @@ def _publish_container(uid: str, cid: str, token: str):
 
 
 def _reply(uid: str, token: str, parent: str, text: str) -> None:
-    """내 글에 답글 하나(대화로 보여 노출에 유리). 실패해도 본 글에는 영향 없음."""
+    """(11/29부터 쓰지 않음: 매일 같은 답글이 반복돼 노출이 줄어든 것으로 보여 뺐다) 내 글에 답글 하나(대화로 보여 노출에 유리). 실패해도 본 글에는 영향 없음."""
     if not parent or parent is True or not text:
         return
     try:
@@ -285,7 +285,6 @@ def post() -> bool:
         _ready(cid, 180)
         step = "게시"
         pid = _publish_container(uid, cid, token)
-        _reply(uid, token, pid, pend.get("reply") or "")
     except _Skip:
         pass
     except Exception as e:  # noqa: BLE001
@@ -554,7 +553,6 @@ def _publish(uid: str, token: str, urls: list[str], text: str, what: str, check_
         ready(cid, 180)
         step = "게시"
         pid = _publish_container(uid, cid, token)
-        _reply(uid, token, pid, reply)
         return pid or True
     except Exception as e:  # noqa: BLE001
         rr = getattr(e, "response", None)
@@ -1005,7 +1003,8 @@ def big_matches(slot: int, n: int = 3) -> list[dict]:
                                     "sport": m.get("sport"), "odds": None, "mk": None, "w": _lg_weight(m) + 12 * big})
             if m.get("market") in ("1X2", "WL") and m.get("odds") and g["mk"] != "1X2":
                 g["odds"], g["mk"] = m["odds"], m["market"]
-    games = [g for g in seen.values() if g["odds"]]
+    # 사람들이 아는 리그만(AFC·인도 리그 같은 낯선 경기는 조회가 가장 낮았다, 11/29 통계). 없으면 그 칸은 쉰다
+    games = [g for g in seen.values() if g["odds"] and g["w"] >= 60]
 
     def tight(g):  # 양쪽 배당 차이가 작을수록 볼만한 경기
         o = g["odds"]
