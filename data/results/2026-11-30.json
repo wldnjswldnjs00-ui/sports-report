@@ -77,6 +77,22 @@
    "raw": "214:0",
    "code": "0",
    "market": "OU"
+  },
+  "betman:G101:260142:6850": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "76.5:51",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260142:6851": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "129:0",
+   "code": "2",
+   "market": "OU"
   }
  }
 }
