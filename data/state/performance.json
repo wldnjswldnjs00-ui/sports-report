@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-30T22:00:55+09:00",
+ "updated": "2026-11-30T23:05:48+09:00",
  "picks": {
   "all": {
    "n": 812,
    "hit_rate": 0.6195,
-   "expected": 0.6628,
+   "expected": 0.6629,
    "brier": 0.2275,
    "logloss": 0.6454
   },
   "30d": {
    "n": 812,
    "hit_rate": 0.6195,
-   "expected": 0.6628,
+   "expected": 0.6629,
    "brier": 0.2275,
    "logloss": 0.6454
   }
@@ -33,12 +33,12 @@
    "bucket": "50-60%",
    "n": 988,
    "expected": 0.541,
-   "actual": 0.5324
+   "actual": 0.5334
   },
   {
    "bucket": "60-70%",
    "n": 227,
-   "expected": 0.6417,
+   "expected": 0.6418,
    "actual": 0.5727
   },
   {
