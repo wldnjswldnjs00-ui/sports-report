@@ -68,9 +68,10 @@
   "soccer-draws",
   "home-advantage",
   "compare-favorites",
-  "compare-goals"
+  "compare-goals",
+  "compare-draws"
  ],
- "kh_day": "2026-11-30",
+ "kh_day": "2026-12-01",
  "kh_redo": {
   "day": "2026-11-20",
   "slug": "favorites-by-odds",
@@ -110,20 +111,7 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
- ],
- "pending_kh": {
-  "day": "2026-12-01",
-  "slug": "compare-draws",
-  "title": "무승부가 많은 리그: 유럽 16개 리그 무승부·홈 승률 비교",
-  "files": [
-   "2026-12-01-kh-1.jpg",
-   "2026-12-01-kh-2.jpg",
-   "2026-12-01-kh-3.jpg",
-   "2026-12-01-kh-4.jpg",
-   "2026-12-01-kh-5.jpg",
-   "2026-12-01-kh-6.jpg"
-  ],
-  "text": "무승부 제일 잘 나오는 축구 리그는\n#해외축구"
- }
+  "2026-11-30",
+  "2026-12-01"
+ ]
 }
