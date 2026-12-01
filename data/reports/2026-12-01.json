@@ -33512,7 +33512,8 @@
    "upset_risk": 37,
    "single": false,
    "dog": false,
-   "kelly": 0.0323
+   "kelly": 0.0323,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260142:6908",
@@ -33539,7 +33540,8 @@
    "upset_risk": 29,
    "single": false,
    "dog": true,
-   "kelly": 0.0048
+   "kelly": 0.0048,
+   "result": "miss"
   }
  ],
  "upsets": [

@@ -2,8 +2,8 @@
  "flow_against": {
   "n": 331,
   "hit": 0.5015,
-  "expected": 0.565,
-  "gap": 0.0635
+  "expected": 0.5649,
+  "gap": 0.0634
  },
  "flow_with": {
   "n": 280,
@@ -13,8 +13,8 @@
  },
  "high_risk": {
   "n": 1377,
-  "hit": 0.5004,
-  "expected": 0.5091,
-  "gap": 0.0088
+  "hit": 0.4996,
+  "expected": 0.5092,
+  "gap": 0.0095
  }
 }
