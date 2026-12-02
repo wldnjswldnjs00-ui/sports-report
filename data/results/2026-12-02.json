@@ -103,6 +103,110 @@
    "raw": "240:0",
    "code": "2",
    "market": "OU"
+  },
+  "betman:G101:260143:7004": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "119:114",
+   "code": "0",
+   "market": "WL",
+   "home_score": 119.0,
+   "away_score": 114.0
+  },
+  "betman:G101:260143:7005": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "112.5:114",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260143:7006": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "233:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:260143:7008": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "94:104",
+   "code": "2",
+   "market": "WL",
+   "home_score": 94.0,
+   "away_score": 104.0
+  },
+  "betman:G101:260143:7009": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "87.5:104",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260143:7010": {
+   "status": "FT",
+   "outcome": "U",
+   "src": "betman",
+   "raw": "198:0",
+   "code": "0",
+   "market": "OU"
+  },
+  "betman:G101:260143:7012": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "110:114",
+   "code": "2",
+   "market": "WL",
+   "home_score": 110.0,
+   "away_score": 114.0
+  },
+  "betman:G101:260143:7013": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "105.5:114",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260143:7014": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "224:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:260143:7016": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "104:113",
+   "code": "2",
+   "market": "WL",
+   "home_score": 104.0,
+   "away_score": 113.0
+  },
+  "betman:G101:260143:7017": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "100.5:113",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260143:7018": {
+   "status": "FT",
+   "outcome": "U",
+   "src": "betman",
+   "raw": "217:0",
+   "code": "0",
+   "market": "OU"
   }
  }
 }
