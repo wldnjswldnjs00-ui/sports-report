@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "generated_at": "2026-12-02T19:01:17+09:00",
- "updated_at": "2026-12-03T18:01:07+09:00",
+ "updated_at": "2026-12-03T19:01:04+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.11,
  "demo": false,
@@ -39,9 +39,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3149,
-     "D": 0.2432,
-     "A": 0.4419
+     "H": 0.3124,
+     "D": 0.2422,
+     "A": 0.4454
     },
     "p_betman": {
      "H": 0.3366,
@@ -55,9 +55,9 @@
      "A": 0.3509
     },
     "pick": "A",
-    "pick_prob": 0.4419,
+    "pick_prob": 0.4454,
     "pick_odds": 2.08,
-    "ev": -0.0809,
+    "ev": -0.0736,
     "value_key": "H",
     "value_ev": -0.112,
     "confidence": 55,
@@ -356,9 +356,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5814,
+     "H": 0.5811,
      "D": 0.215,
-     "A": 0.2035
+     "A": 0.2038
     },
     "p_betman": {
      "H": 0.5958,
@@ -368,9 +368,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5814,
+    "pick_prob": 0.5811,
     "pick_odds": 1.55,
-    "ev": -0.0988,
+    "ev": -0.0993,
     "value_key": "H",
     "value_ev": -0.0927,
     "confidence": 55,
@@ -689,8 +689,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5695,
-     "U": 0.4305
+     "O": 0.5679,
+     "U": 0.4321
     },
     "p_betman": {
      "O": 0.6001,
@@ -699,9 +699,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5695,
+    "pick_prob": 0.5679,
     "pick_odds": 1.5,
-    "ev": -0.1458,
+    "ev": -0.1482,
     "value_key": "O",
     "value_ev": -0.1149,
     "confidence": 55,
@@ -10622,9 +10622,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3325,
-     "D": 0.2408,
-     "A": 0.4267
+     "H": 0.3238,
+     "D": 0.2407,
+     "A": 0.4355
     },
     "p_betman": {
      "H": 0.337,
@@ -10638,9 +10638,9 @@
      "A": 0.2544
     },
     "pick": "A",
-    "pick_prob": 0.4267,
+    "pick_prob": 0.4355,
     "pick_odds": 2.16,
-    "ev": -0.0782,
+    "ev": -0.0593,
     "value_key": "H",
     "value_ev": 0.015,
     "confidence": 55,
@@ -10965,9 +10965,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5876,
-     "D": 0.212,
-     "A": 0.2004
+     "H": 0.5852,
+     "D": 0.2131,
+     "A": 0.2018
     },
     "p_betman": {
      "H": 0.6175,
@@ -10977,9 +10977,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5876,
+    "pick_prob": 0.5852,
     "pick_odds": 1.5,
-    "ev": -0.1186,
+    "ev": -0.1223,
     "value_key": "H",
     "value_ev": -0.0908,
     "confidence": 55,
@@ -11300,8 +11300,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.3304,
-     "U": 0.6696
+     "O": 0.3296,
+     "U": 0.6704
     },
     "p_betman": {
      "O": 0.3184,
@@ -11310,9 +11310,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.6696,
+    "pick_prob": 0.6704,
     "pick_odds": 1.35,
-    "ev": -0.0961,
+    "ev": -0.095,
     "value_key": "U",
     "value_ev": -0.1043,
     "confidence": 55,
@@ -12775,9 +12775,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5098,
-     "D": 0.2648,
-     "A": 0.2254
+     "H": 0.5179,
+     "D": 0.2639,
+     "A": 0.2182
     },
     "p_betman": {
      "H": 0.4905,
@@ -12791,9 +12791,9 @@
      "A": 0.3365
     },
     "pick": "H",
-    "pick_prob": 0.5098,
+    "pick_prob": 0.5179,
     "pick_odds": 1.84,
-    "ev": -0.062,
+    "ev": -0.0472,
     "value_key": "A",
     "value_ev": -0.0773,
     "confidence": 55,
@@ -13131,9 +13131,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.1513,
-     "D": 0.2471,
-     "A": 0.6015
+     "H": 0.1407,
+     "D": 0.2472,
+     "A": 0.612
     },
     "p_betman": {
      "H": 0.227,
@@ -13143,9 +13143,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.6015,
+    "pick_prob": 0.612,
     "pick_odds": 1.72,
-    "ev": 0.0347,
+    "ev": 0.0527,
     "value_key": "A",
     "value_ev": -0.1018,
     "confidence": 55,
@@ -13479,8 +13479,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5139,
-     "U": 0.4861
+     "O": 0.5158,
+     "U": 0.4842
     },
     "p_betman": {
      "O": 0.5,
@@ -13489,9 +13489,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5139,
+    "pick_prob": 0.5158,
     "pick_odds": 1.74,
-    "ev": -0.1058,
+    "ev": -0.1026,
     "value_key": "O",
     "value_ev": -0.13,
     "confidence": 53,
@@ -14877,13 +14877,44 @@
     "A": 3.05
    },
    "venue": "쿠퍼스스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031848",
+    "from": {
+     "H": 1.79,
+     "D": 3.6,
+     "A": 3.05
+    },
+    "to": {
+     "H": 1.74,
+     "D": 3.55,
+     "A": 3.25
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.79,
+       "D": 3.6,
+       "A": 3.05
+      }
+     ],
+     [
+      "202612031848",
+      {
+       "H": 1.74,
+       "D": 3.55,
+       "A": 3.25
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.5029,
-     "D": 0.2447,
-     "A": 0.2523
+     "H": 0.5134,
+     "D": 0.2509,
+     "A": 0.2357
     },
     "p_betman": {
      "H": 0.5058,
@@ -14893,9 +14924,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5029,
+    "pick_prob": 0.5134,
     "pick_odds": 1.79,
-    "ev": -0.0998,
+    "ev": -0.0811,
     "value_key": "H",
     "value_ev": -0.1286,
     "confidence": 55,
@@ -15103,7 +15134,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.74,
+    "D": 3.55,
+    "A": 3.25
+   }
   },
   {
    "id": "betman:G101:260143:7193",
@@ -15125,17 +15161,17 @@
    },
    "venue": "쿠퍼스스타디움",
    "flow": {
-    "changes": 1,
-    "at": "202612031711",
+    "changes": 2,
+    "at": "202612031848",
     "from": {
      "H": 3.2,
      "D": 3.6,
      "A": 1.75
     },
     "to": {
-     "H": 3.2,
-     "D": 3.5,
-     "A": 1.77
+     "H": 3.0,
+     "D": 3.4,
+     "A": 1.87
     },
     "pts": [
      [
@@ -15153,15 +15189,23 @@
        "D": 3.5,
        "A": 1.77
       }
+     ],
+     [
+      "202612031848",
+      {
+       "H": 3.0,
+       "D": 3.4,
+       "A": 1.87
+      }
      ]
     ]
    },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.2396,
-     "D": 0.2458,
-     "A": 0.5147
+     "H": 0.2266,
+     "D": 0.2528,
+     "A": 0.5206
     },
     "p_betman": {
      "H": 0.2564,
@@ -15171,9 +15215,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5147,
+    "pick_prob": 0.5206,
     "pick_odds": 1.77,
-    "ev": -0.0891,
+    "ev": -0.0785,
     "value_key": "A",
     "value_ev": -0.1052,
     "confidence": 55,
@@ -15380,7 +15424,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 3.0,
+    "D": 3.4,
+    "A": 1.87
+   }
   },
   {
    "id": "betman:G101:260143:7194",
@@ -15400,12 +15449,39 @@
     "U": 1.45
    },
    "venue": "쿠퍼스스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031848",
+    "from": {
+     "U": 1.45,
+     "O": 2.18
+    },
+    "to": {
+     "U": 1.49,
+     "O": 2.09
+    },
+    "pts": [
+     [
+      "",
+      {
+       "U": 1.45,
+       "O": 2.18
+      }
+     ],
+     [
+      "202612031848",
+      {
+       "U": 1.49,
+       "O": 2.09
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.3663,
-     "U": 0.6337
+     "O": 0.3529,
+     "U": 0.6471
     },
     "p_betman": {
      "O": 0.3742,
@@ -15414,9 +15490,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.6337,
+    "pick_prob": 0.6471,
     "pick_odds": 1.45,
-    "ev": -0.0811,
+    "ev": -0.0617,
     "value_key": "U",
     "value_ev": -0.1108,
     "confidence": 55,
@@ -15621,7 +15697,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 2.09,
+    "U": 1.49
+   }
   },
   {
    "id": "betman:G101:260143:7196",
@@ -15642,13 +15722,44 @@
     "A": 20.0
    },
    "venue": "잘란브사르스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031828",
+    "from": {
+     "H": 1.01,
+     "D": 8.2,
+     "A": 20.0
+    },
+    "to": {
+     "H": 1.01,
+     "D": 9.1,
+     "A": 16.0
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.01,
+       "D": 8.2,
+       "A": 20.0
+      }
+     ],
+     [
+      "202612031828",
+      {
+       "H": 1.01,
+       "D": 9.1,
+       "A": 16.0
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.8813,
-     "D": 0.0806,
-     "A": 0.0381
+     "H": 0.8608,
+     "D": 0.1019,
+     "A": 0.0373
     },
     "p_betman": {
      "H": 0.9807,
@@ -15658,9 +15769,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.8813,
+    "pick_prob": 0.8608,
     "pick_odds": 1.01,
-    "ev": -0.1099,
+    "ev": -0.1306,
     "value_key": "H",
     "value_ev": -0.0814,
     "confidence": 55,
@@ -15831,7 +15942,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.01,
+    "D": 9.1,
+    "A": 16.0
+   }
   },
   {
    "id": "betman:G101:260143:7197",
@@ -15887,9 +16003,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.474,
-     "D": 0.2203,
-     "A": 0.3058
+     "H": 0.4677,
+     "D": 0.2316,
+     "A": 0.3007
     },
     "p_betman": {
      "H": 0.4899,
@@ -15899,9 +16015,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.474,
+    "pick_prob": 0.4677,
     "pick_odds": 1.84,
-    "ev": -0.1279,
+    "ev": -0.1395,
     "value_key": "H",
     "value_ev": -0.1102,
     "confidence": 55,
@@ -16074,7 +16190,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.84,
+    "D": 4.0,
+    "A": 2.7
+   }
   },
   {
    "id": "betman:G101:260143:7198",
@@ -16094,12 +16215,39 @@
     "U": 1.75
    },
    "venue": "잘란브사르스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031828",
+    "from": {
+     "U": 1.75,
+     "O": 1.73
+    },
+    "to": {
+     "U": 1.7,
+     "O": 1.78
+    },
+    "pts": [
+     [
+      "",
+      {
+       "U": 1.75,
+       "O": 1.73
+      }
+     ],
+     [
+      "202612031828",
+      {
+       "U": 1.7,
+       "O": 1.78
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5088,
-     "U": 0.4912
+     "O": 0.5124,
+     "U": 0.4876
     },
     "p_betman": {
      "O": 0.5036,
@@ -16108,9 +16256,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5088,
+    "pick_prob": 0.5124,
     "pick_odds": 1.73,
-    "ev": -0.1198,
+    "ev": -0.1135,
     "value_key": "O",
     "value_ev": -0.1294,
     "confidence": 54,
@@ -16281,7 +16429,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.78,
+    "U": 1.7
+   }
   },
   {
    "id": "betman:G101:260143:7200",
@@ -16306,9 +16458,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.8556,
-     "D": 0.0987,
-     "A": 0.0458
+     "H": 0.8422,
+     "D": 0.115,
+     "A": 0.0429
     },
     "p_betman": {
      "H": 0.9408,
@@ -16318,9 +16470,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.8556,
+    "pick_prob": 0.8422,
     "pick_odds": 1.04,
-    "ev": -0.1102,
+    "ev": -0.1241,
     "value_key": "H",
     "value_ev": -0.0911,
     "confidence": 55,
@@ -16512,7 +16664,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.04,
+    "D": 7.4,
+    "A": 15.0
+   }
   },
   {
    "id": "betman:G101:260143:7201",
@@ -16537,9 +16694,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4925,
-     "D": 0.2342,
-     "A": 0.2733
+     "H": 0.4798,
+     "D": 0.2408,
+     "A": 0.2794
     },
     "p_betman": {
      "H": 0.5194,
@@ -16549,9 +16706,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4925,
+    "pick_prob": 0.4798,
     "pick_odds": 1.75,
-    "ev": -0.1381,
+    "ev": -0.1603,
     "value_key": "H",
     "value_ev": -0.1041,
     "confidence": 55,
@@ -16744,7 +16901,12 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.75,
+    "D": 3.65,
+    "A": 3.15
+   }
   },
   {
    "id": "betman:G101:260143:7202",
@@ -16768,8 +16930,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5339,
-     "U": 0.4661
+     "O": 0.5288,
+     "U": 0.4712
     },
     "p_betman": {
      "O": 0.5465,
@@ -16778,9 +16940,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5339,
+    "pick_prob": 0.5288,
     "pick_odds": 1.62,
-    "ev": -0.1351,
+    "ev": -0.1434,
     "value_key": "O",
     "value_ev": -0.1222,
     "confidence": 55,
@@ -16972,7 +17134,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.62,
+    "U": 1.88
+   }
   },
   {
    "id": "betman:G101:260143:7204",
@@ -17030,8 +17196,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5199,
-     "A": 0.4801
+     "H": 0.5276,
+     "A": 0.4724
     },
     "p_betman": {
      "H": 0.4659,
@@ -17043,9 +17209,9 @@
      "A": 0.3856
     },
     "pick": "H",
-    "pick_prob": 0.5199,
+    "pick_prob": 0.5276,
     "pick_odds": 1.84,
-    "ev": -0.0433,
+    "ev": -0.0293,
     "value_key": "H",
     "value_ev": -0.0619,
     "confidence": 55,
@@ -17290,7 +17456,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.84,
+    "A": 1.65
+   }
   },
   {
    "id": "betman:G101:260143:7206",
@@ -17341,8 +17511,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4813,
-     "A": 0.5187
+     "H": 0.4819,
+     "A": 0.5181
     },
     "p_betman": {
      "H": 0.4784,
@@ -17351,9 +17521,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5187,
+    "pick_prob": 0.5181,
     "pick_odds": 1.68,
-    "ev": -0.1286,
+    "ev": -0.1296,
     "value_key": "A",
     "value_ev": -0.1269,
     "confidence": 55,
@@ -17594,7 +17764,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.8,
+    "A": 1.68
+   }
   },
   {
    "id": "betman:G101:260143:7207",
@@ -17615,8 +17789,8 @@
    },
    "venue": "고양소노아레나",
    "flow": {
-    "changes": 1,
-    "at": "202612031343",
+    "changes": 2,
+    "at": "202612031825",
     "from": {
      "U": 1.73,
      "O": 1.75
@@ -17639,14 +17813,21 @@
        "U": 1.73,
        "O": 1.75
       }
+     ],
+     [
+      "202612031825",
+      {
+       "U": 1.73,
+       "O": 1.75
+      }
      ]
     ]
    },
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.492,
-     "U": 0.508
+     "O": 0.4889,
+     "U": 0.5111
     },
     "p_betman": {
      "O": 0.4964,
@@ -17655,9 +17836,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.508,
+    "pick_prob": 0.5111,
     "pick_odds": 1.73,
-    "ev": -0.1212,
+    "ev": -0.1158,
     "value_key": "U",
     "value_ev": -0.1294,
     "confidence": 54,
@@ -17898,7 +18079,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.75,
+    "U": 1.73
+   }
   },
   {
    "id": "betman:G101:260143:7209",
@@ -17922,8 +18107,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5305,
-     "A": 0.4695
+     "H": 0.543,
+     "A": 0.457
     },
     "p_betman": {
      "H": 0.5552,
@@ -17935,9 +18120,9 @@
      "A": 0.5804
     },
     "pick": "H",
-    "pick_prob": 0.5305,
+    "pick_prob": 0.543,
     "pick_odds": 1.6,
-    "ev": -0.1512,
+    "ev": -0.1312,
     "value_key": "A",
     "value_ev": -0.0696,
     "confidence": 55,
@@ -18182,7 +18367,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.6,
+    "A": 1.91
+   }
   },
   {
    "id": "betman:G101:260143:7211",
@@ -18206,8 +18395,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4878,
-     "A": 0.5122
+     "H": 0.4694,
+     "A": 0.5306
     },
     "p_betman": {
      "H": 0.5144,
@@ -18216,9 +18405,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5122,
+    "pick_prob": 0.5306,
     "pick_odds": 1.78,
-    "ev": -0.0882,
+    "ev": -0.0556,
     "value_key": "H",
     "value_ev": -0.1277,
     "confidence": 54,
@@ -18459,7 +18648,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.7,
+    "A": 1.78
+   }
   },
   {
    "id": "betman:G101:260143:7212",
@@ -18510,8 +18703,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5093,
-     "U": 0.4907
+     "O": 0.5113,
+     "U": 0.4887
     },
     "p_betman": {
      "O": 0.5072,
@@ -18520,9 +18713,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5093,
+    "pick_prob": 0.5113,
     "pick_odds": 1.72,
-    "ev": -0.124,
+    "ev": -0.1206,
     "value_key": "O",
     "value_ev": -0.1289,
     "confidence": 54,
@@ -18763,7 +18956,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.72,
+    "U": 1.76
+   }
   },
   {
    "id": "betman:G101:260143:7214",
@@ -18787,8 +18984,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.6333,
-     "A": 0.3667
+     "H": 0.632,
+     "A": 0.368
     },
     "p_betman": {
      "H": 0.6751,
@@ -18800,9 +18997,9 @@
      "A": 0.4054
     },
     "pick": "H",
-    "pick_prob": 0.6333,
+    "pick_prob": 0.632,
     "pick_odds": 1.36,
-    "ev": -0.1387,
+    "ev": -0.1404,
     "value_key": "A",
     "value_ev": -0.1205,
     "confidence": 55,
@@ -19046,7 +19243,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.36,
+    "A": 2.41
+   }
   },
   {
    "id": "betman:G101:260143:7215",
@@ -19097,8 +19298,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4665,
-     "A": 0.5335
+     "H": 0.447,
+     "A": 0.553
     },
     "p_betman": {
      "H": 0.4928,
@@ -19107,9 +19308,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5335,
+    "pick_prob": 0.553,
     "pick_odds": 1.72,
-    "ev": -0.0823,
+    "ev": -0.0489,
     "value_key": "A",
     "value_ev": -0.1287,
     "confidence": 54,
@@ -19350,7 +19551,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.76,
+    "A": 1.72
+   }
   },
   {
    "id": "betman:G101:260143:7216",
@@ -19429,8 +19634,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5348,
-     "U": 0.4652
+     "O": 0.5354,
+     "U": 0.4646
     },
     "p_betman": {
      "O": 0.5377,
@@ -19439,9 +19644,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5348,
+    "pick_prob": 0.5354,
     "pick_odds": 1.64,
-    "ev": -0.1229,
+    "ev": -0.1219,
     "value_key": "O",
     "value_ev": -0.1243,
     "confidence": 55,
@@ -19682,7 +19887,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.64,
+    "U": 1.85
+   }
   },
   {
    "id": "betman:G101:260143:7218",
@@ -19702,12 +19911,39 @@
     "A": 2.55
    },
    "venue": "장충체육관",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031854",
+    "from": {
+     "H": 1.32,
+     "A": 2.55
+    },
+    "to": {
+     "H": 1.36,
+     "A": 2.41
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.32,
+       "A": 2.55
+      }
+     ],
+     [
+      "202612031854",
+      {
+       "H": 1.36,
+       "A": 2.41
+      }
+     ]
+    ]
+   },
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.701,
-     "A": 0.299
+     "H": 0.7276,
+     "A": 0.2724
     },
     "p_betman": {
      "H": 0.6998,
@@ -19719,9 +19955,9 @@
      "A": 0.351
     },
     "pick": "H",
-    "pick_prob": 0.701,
+    "pick_prob": 0.7276,
     "pick_odds": 1.32,
-    "ev": -0.0747,
+    "ev": -0.0396,
     "value_key": "H",
     "value_ev": -0.1226,
     "confidence": 55,
@@ -19965,7 +20201,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.36,
+    "A": 2.41
+   }
   },
   {
    "id": "betman:G101:260143:7219",
@@ -19986,15 +20226,15 @@
    },
    "venue": "장충체육관",
    "flow": {
-    "changes": 1,
-    "at": "202612031759",
+    "changes": 2,
+    "at": "202612031854",
     "from": {
      "H": 1.7,
      "A": 1.78
     },
     "to": {
-     "H": 1.65,
-     "A": 1.84
+     "H": 1.7,
+     "A": 1.78
     },
     "pts": [
      [
@@ -20010,14 +20250,21 @@
        "H": 1.65,
        "A": 1.84
       }
+     ],
+     [
+      "202612031854",
+      {
+       "H": 1.7,
+       "A": 1.78
+      }
      ]
     ]
    },
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5375,
-     "A": 0.4625
+     "H": 0.542,
+     "A": 0.458
     },
     "p_betman": {
      "H": 0.5341,
@@ -20026,9 +20273,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5375,
+    "pick_prob": 0.542,
     "pick_odds": 1.65,
-    "ev": -0.113,
+    "ev": -0.1056,
     "value_key": "H",
     "value_ev": -0.1238,
     "confidence": 55,
@@ -20269,7 +20516,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.7,
+    "A": 1.78
+   }
   },
   {
    "id": "betman:G101:260143:7220",
@@ -20290,15 +20541,15 @@
    },
    "venue": "장충체육관",
    "flow": {
-    "changes": 5,
-    "at": "202612031738",
+    "changes": 7,
+    "at": "202612031851",
     "from": {
      "U": 1.74,
      "O": 1.74
     },
     "to": {
-     "U": 1.85,
-     "O": 1.64
+     "U": 2.0,
+     "O": 1.54
     },
     "pts": [
      [
@@ -20342,14 +20593,28 @@
        "U": 1.85,
        "O": 1.64
       }
+     ],
+     [
+      "202612031818",
+      {
+       "U": 1.92,
+       "O": 1.59
+      }
+     ],
+     [
+      "202612031851",
+      {
+       "U": 2.0,
+       "O": 1.54
+      }
      ]
     ]
    },
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5348,
-     "U": 0.4652
+     "O": 0.5354,
+     "U": 0.4646
     },
     "p_betman": {
      "O": 0.5377,
@@ -20358,9 +20623,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5348,
+    "pick_prob": 0.5354,
     "pick_odds": 1.64,
-    "ev": -0.1229,
+    "ev": -0.1219,
     "value_key": "O",
     "value_ev": -0.1243,
     "confidence": 55,
@@ -20601,7 +20866,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.54,
+    "U": 2.0
+   }
   },
   {
    "id": "betman:G101:260143:7222",
@@ -20617,34 +20886,65 @@
    "market": "1X2",
    "line": null,
    "odds": {
-    "H": 1.93,
-    "D": 3.55,
-    "A": 2.75
+    "H": 1.97,
+    "D": 3.35,
+    "A": 2.8
    },
    "venue": "몽콕스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031857",
+    "from": {
+     "H": 1.93,
+     "D": 3.55,
+     "A": 2.75
+    },
+    "to": {
+     "H": 1.97,
+     "D": 3.35,
+     "A": 2.8
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.93,
+       "D": 3.55,
+       "A": 2.75
+      }
+     ],
+     [
+      "202612031857",
+      {
+       "H": 1.97,
+       "D": 3.35,
+       "A": 2.8
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4092,
-     "D": 0.2874,
-     "A": 0.3034
+     "H": 0.4031,
+     "D": 0.2969,
+     "A": 0.3
     },
     "p_betman": {
-     "H": 0.4645,
-     "D": 0.2282,
-     "A": 0.3073
+     "H": 0.454,
+     "D": 0.2446,
+     "A": 0.3014
     },
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4092,
-    "pick_odds": 1.93,
-    "ev": -0.2102,
+    "pick_prob": 0.4031,
+    "pick_odds": 1.97,
+    "ev": -0.2059,
     "value_key": "H",
-    "value_ev": -0.1314,
+    "value_ev": -0.1318,
     "confidence": 55,
-    "upset_risk": 54,
+    "upset_risk": 55,
     "data_score": 35,
     "sources": [
      "베트맨 배당(해외 배당 없음)",
@@ -20655,7 +20955,7 @@
      "혼전",
      "이변 주의"
     ],
-    "payout_rate": 0.8595,
+    "payout_rate": 0.8596,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -20666,7 +20966,7 @@
     "bhist": {
      "hit": 0.3333,
      "n": 141,
-     "imp": 0.4453,
+     "imp": 0.4364,
      "group": "그 밖의 리그"
     }
    },
@@ -20676,12 +20976,12 @@
     "A": 2.75
    },
    "oreo": {
-    "o1": "킷치SC 승 예측. 41%로 크게 앞서지는 않는다.",
+    "o1": "킷치SC 승 예측. 40%로 크게 앞서지는 않는다.",
     "r": "킷치SC는 최근 3경기 0승 1패, 상대는 1승 1패.",
     "e": "베트맨 배당이 비슷했던 그 밖의 리그 141경기 중 33%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "킷치SC 승 예측. 41%로 크게 앞서지는 않는다. 킷치SC는 최근 3경기 0승 1패, 상대는 1승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 141경기 중 33%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "킷치SC 승 예측. 40%로 크게 앞서지는 않는다. 킷치SC는 최근 3경기 0승 1패, 상대는 1승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 141경기 중 33%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -20801,43 +21101,75 @@
    "market": "HANDICAP",
    "line": -1.0,
    "odds": {
-    "H": 3.5,
-    "D": 3.75,
-    "A": 1.64
+    "H": 3.6,
+    "D": 3.5,
+    "A": 1.67
    },
    "venue": "몽콕스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612031857",
+    "from": {
+     "H": 3.5,
+     "D": 3.75,
+     "A": 1.64
+    },
+    "to": {
+     "H": 3.6,
+     "D": 3.5,
+     "A": 1.67
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 3.5,
+       "D": 3.75,
+       "A": 1.64
+      }
+     ],
+     [
+      "202612031857",
+      {
+       "H": 3.6,
+       "D": 3.5,
+       "A": 1.67
+      }
+     ]
+    ]
+   },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.1942,
-     "D": 0.2272,
-     "A": 0.5786
+     "H": 0.1898,
+     "D": 0.2387,
+     "A": 0.5715
     },
     "p_betman": {
-     "H": 0.2294,
-     "D": 0.2115,
-     "A": 0.5591
+     "H": 0.2224,
+     "D": 0.2298,
+     "A": 0.5478
     },
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5786,
-    "pick_odds": 1.64,
-    "ev": -0.0511,
+    "pick_prob": 0.5715,
+    "pick_odds": 1.67,
+    "ev": -0.0456,
     "value_key": "A",
-    "value_ev": -0.0979,
+    "value_ev": -0.0995,
     "confidence": 55,
-    "upset_risk": 43,
+    "upset_risk": 45,
     "data_score": 35,
     "sources": [
      "베트맨 배당(해외 배당 없음)",
      "베트맨 과거 기록"
     ],
     "flags": [
-     "해외 배당 없음"
+     "해외 배당 없음",
+     "이변 주의"
     ],
-    "payout_rate": 0.8605,
+    "payout_rate": 0.8604,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -20848,7 +21180,7 @@
     "bhist": {
      "hit": 0.6316,
      "n": 190,
-     "imp": 0.5247,
+     "imp": 0.5152,
      "group": "그 밖의 리그"
     }
    },
@@ -20858,12 +21190,12 @@
     "A": 1.64
    },
    "oreo": {
-    "o1": "쿠칭시티 핸디승 예측. 58%로 한쪽에 무게가 실린다.",
+    "o1": "쿠칭시티 핸디승 예측. 57%로 한쪽에 무게가 실린다.",
     "r": "쿠칭시티는 최근 3경기 1승 1패, 상대는 0승 1패.",
     "e": "베트맨 배당이 비슷했던 그 밖의 리그 190경기 중 63%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패.",
-    "o2": "확신보다는 비중을 나눠 담을 경기."
+    "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "쿠칭시티 핸디승 예측. 58%로 한쪽에 무게가 실린다. 쿠칭시티는 최근 3경기 1승 1패, 상대는 0승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 190경기 중 63%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패. 확신보다는 비중을 나눠 담을 경기.",
+   "narrative": "쿠칭시티 핸디승 예측. 57%로 한쪽에 무게가 실린다. 쿠칭시티는 최근 3경기 1승 1패, 상대는 0승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 190경기 중 63%가 이렇게 끝났다. 최근 맞대결은 킷치SC 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -33057,18 +33389,18 @@
    "round": "260143",
    "kickoff": "2026-12-03T12:00+09:00",
    "outcome": "A",
-   "p": 0.6015,
+   "p": 0.612,
    "odds": 1.72,
    "x_odds": null,
    "x_kind": null,
-   "ev": 0.034580000000000055,
+   "ev": 0.05264000000000002,
    "confidence": 55,
    "xev": 0.0,
    "xo": 1.72,
    "upset_risk": 46,
    "single": true,
    "dog": false,
-   "kelly": 0.012
+   "kelly": 0.0183
   },
   {
    "market_id": "betman:G101:260143:7168",
@@ -33181,124 +33513,6 @@
    "reasons": [
     "팀 레이팅은 65%로 해외 시장보다 높게 봄",
     "해외 기준 추정 확률 44%의 박빙"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260143:7204",
-   "match": "2026-12-03|고양소노 스카이거너스|서울SK 나이츠",
-   "league": "KBL",
-   "sport": "basketball",
-   "date": "2026-12-03",
-   "home": "고양소노 스카이거너스",
-   "away": "서울SK 나이츠",
-   "market": "WL",
-   "line": null,
-   "game_no": 7204,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "H",
-   "p": 0.5199,
-   "odds": 1.84,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.04338399999999987,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 1.84,
-   "upset_risk": 49,
-   "single": true,
-   "score": 0.3544,
-   "reasons": [
-    "팀 레이팅은 61%로 해외 시장보다 높게 봄",
-    "해외 기준 추정 확률 52%의 박빙"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260143:7209",
-   "match": "2026-12-03|창원LG 세이커스|안양정관장 레드부스터스",
-   "league": "KBL",
-   "sport": "basketball",
-   "date": "2026-12-03",
-   "home": "창원LG 세이커스",
-   "away": "안양정관장 레드부스터스",
-   "market": "WL",
-   "line": null,
-   "game_no": 7209,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "A",
-   "p": 0.4695,
-   "odds": 1.91,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.1032550000000001,
-   "confidence": 55,
-   "xev": -1.1102230246251565e-16,
-   "xo": 1.91,
-   "upset_risk": 49,
-   "single": true,
-   "score": 0.3457,
-   "reasons": [
-    "팀 레이팅은 58%로 해외 시장보다 높게 봄",
-    "해외 기준 추정 확률 47%의 박빙"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260143:7214",
-   "match": "2026-12-03|대한항공 점보스|한국전력 빅스톰",
-   "league": "KOVO 남자",
-   "sport": "volleyball",
-   "date": "2026-12-03",
-   "home": "대한항공 점보스",
-   "away": "한국전력 빅스톰",
-   "market": "WL",
-   "line": null,
-   "game_no": 7214,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "A",
-   "p": 0.3667,
-   "odds": 2.41,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.11625299999999994,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 2.41,
-   "upset_risk": 36,
-   "single": true,
-   "score": 0.222,
-   "reasons": [
-    "팀 레이팅은 41%로 해외 시장보다 높게 봄"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260143:7218",
-   "match": "2026-12-03|GS칼텍스 서울Kixx|IBK기업은행 알토스",
-   "league": "KOVO 여자",
-   "sport": "volleyball",
-   "date": "2026-12-03",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "WL",
-   "line": null,
-   "game_no": 7218,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "A",
-   "p": 0.299,
-   "odds": 2.55,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.23755000000000004,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 2.55,
-   "upset_risk": 32,
-   "single": true,
-   "score": 0.2015,
-   "reasons": [
-    "팀 레이팅은 35%로 해외 시장보다 높게 봄"
    ]
   }
  ],
@@ -33610,58 +33824,6 @@
    "dog": false
   },
   {
-   "market_id": "betman:G101:260143:7218",
-   "match": "2026-12-03|GS칼텍스 서울Kixx|IBK기업은행 알토스",
-   "league": "KOVO 여자",
-   "sport": "volleyball",
-   "date": "2026-12-03",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "WL",
-   "line": null,
-   "game_no": 7218,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "H",
-   "p": 0.701,
-   "odds": 1.32,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.07467999999999997,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 1.32,
-   "upset_risk": 32,
-   "single": true,
-   "dog": false
-  },
-  {
-   "market_id": "betman:G101:260143:7194",
-   "match": "2026-12-03|애들레이드 유나이티드|BG빠툼 유나이티드",
-   "league": "AFC 챔피언스리그2",
-   "sport": "soccer",
-   "date": "2026-12-03",
-   "home": "애들레이드 유나이티드",
-   "away": "BG빠툼 유나이티드",
-   "market": "OU",
-   "line": 3.5,
-   "game_no": 7194,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "U",
-   "p": 0.6337,
-   "odds": 1.45,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.08113499999999996,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 1.45,
-   "upset_risk": 38,
-   "single": false,
-   "dog": false
-  },
-  {
    "market_id": "betman:G101:260143:7224",
    "match": "2026-12-03|킷치SC|쿠칭시티",
    "league": "AFC 챔피언스리그2",
@@ -33686,40 +33848,14 @@
    "upset_risk": 38,
    "single": false,
    "dog": false
-  },
-  {
-   "market_id": "betman:G101:260143:7214",
-   "match": "2026-12-03|대한항공 점보스|한국전력 빅스톰",
-   "league": "KOVO 남자",
-   "sport": "volleyball",
-   "date": "2026-12-03",
-   "home": "대한항공 점보스",
-   "away": "한국전력 빅스톰",
-   "market": "WL",
-   "line": null,
-   "game_no": 7214,
-   "round": "260143",
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "H",
-   "p": 0.6333,
-   "odds": 1.36,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": -0.13871199999999995,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 1.36,
-   "upset_risk": 36,
-   "single": true,
-   "dog": false
   }
  ],
  "caution": [
+  "betman:G101:260143:7215",
   "betman:G101:260143:7185",
-  "betman:G101:260143:7128",
-  "betman:G101:260143:7165",
   "betman:G101:260143:7223",
-  "betman:G101:260143:7133"
+  "betman:G101:260143:7128",
+  "betman:G101:260143:7165"
  ],
  "odds_moves": [
   {
@@ -33746,6 +33882,19 @@
    "from": 3.39,
    "to": 2.63,
    "chg": -0.2242,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7196",
+   "home": "라이언시티 세일러스",
+   "away": "타이포FC",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "A",
+   "from": 20.0,
+   "to": 16.0,
+   "chg": -0.2,
    "n": 1
   },
   {
@@ -33799,6 +33948,19 @@
    "to": 1.84,
    "chg": -0.1196,
    "n": 2
+  },
+  {
+   "market_id": "betman:G101:260143:7220",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "IBK기업은행 알토스",
+   "market": "OU",
+   "line": 181.5,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "O",
+   "from": 1.74,
+   "to": 1.54,
+   "chg": -0.1149,
+   "n": 7
   },
   {
    "market_id": "betman:G101:260143:7253",
@@ -33879,6 +34041,32 @@
    "n": 3
   },
   {
+   "market_id": "betman:G101:260143:7223",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "D",
+   "from": 3.75,
+   "to": 3.5,
+   "chg": -0.0667,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7193",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "H",
+   "from": 3.2,
+   "to": 3.0,
+   "chg": -0.0625,
+   "n": 2
+  },
+  {
    "market_id": "betman:G101:260143:7126",
    "home": "뉴잉글랜드 레벌루션",
    "away": "필라델피아 유니언",
@@ -33905,19 +34093,6 @@
    "n": 5
   },
   {
-   "market_id": "betman:G101:260143:7220",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "OU",
-   "line": 181.5,
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "O",
-   "from": 1.74,
-   "to": 1.64,
-   "chg": -0.0575,
-   "n": 5
-  },
-  {
    "market_id": "betman:G101:260143:7197",
    "home": "라이언시티 세일러스",
    "away": "타이포FC",
@@ -33928,6 +34103,45 @@
    "from": 1.95,
    "to": 1.84,
    "chg": -0.0564,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7222",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "D",
+   "from": 3.55,
+   "to": 3.35,
+   "chg": -0.0563,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7193",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "D",
+   "from": 3.6,
+   "to": 3.4,
+   "chg": -0.0556,
+   "n": 2
+  },
+  {
+   "market_id": "betman:G101:260143:7218",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "IBK기업은행 알토스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "A",
+   "from": 2.55,
+   "to": 2.41,
+   "chg": -0.0549,
    "n": 1
   },
   {
@@ -33994,6 +34208,19 @@
    "to": 1.39,
    "chg": -0.0414,
    "n": 2
+  },
+  {
+   "market_id": "betman:G101:260143:7194",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "OU",
+   "line": 3.5,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "O",
+   "from": 2.18,
+   "to": 2.09,
+   "chg": -0.0413,
+   "n": 1
   },
   {
    "market_id": "betman:G101:260143:7165",
@@ -34074,16 +34301,16 @@
    "n": 1
   },
   {
-   "market_id": "betman:G101:260143:7219",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "HANDICAP",
-   "line": -1.5,
+   "market_id": "betman:G101:260143:7198",
+   "home": "라이언시티 세일러스",
+   "away": "타이포FC",
+   "market": "OU",
+   "line": 4.5,
    "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "H",
-   "from": 1.7,
-   "to": 1.65,
-   "chg": -0.0294,
+   "outcome": "U",
+   "from": 1.75,
+   "to": 1.7,
+   "chg": -0.0286,
    "n": 1
   },
   {
@@ -34100,16 +34327,16 @@
    "n": 1
   },
   {
-   "market_id": "betman:G101:260143:7193",
+   "market_id": "betman:G101:260143:7192",
    "home": "애들레이드 유나이티드",
    "away": "BG빠툼 유나이티드",
-   "market": "HANDICAP",
-   "line": -1.0,
+   "market": "1X2",
+   "line": null,
    "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "D",
-   "from": 3.6,
-   "to": 3.5,
-   "chg": -0.0278,
+   "outcome": "H",
+   "from": 1.79,
+   "to": 1.74,
+   "chg": -0.0279,
    "n": 1
   },
   {
@@ -34152,6 +34379,19 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260143:7192",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "D",
+   "from": 3.6,
+   "to": 3.55,
+   "chg": -0.0139,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260143:7177",
    "home": "세인트루이스 시티SC",
    "away": "LAFC",
@@ -34191,19 +34431,6 @@
    "n": 2
   },
   {
-   "market_id": "betman:G101:260143:7193",
-   "home": "애들레이드 유나이티드",
-   "away": "BG빠툼 유나이티드",
-   "market": "HANDICAP",
-   "line": -1.0,
-   "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "A",
-   "from": 1.75,
-   "to": 1.77,
-   "chg": 0.0114,
-   "n": 1
-  },
-  {
    "market_id": "betman:G101:260143:7177",
    "home": "세인트루이스 시티SC",
    "away": "LAFC",
@@ -34227,6 +34454,45 @@
    "from": 1.71,
    "to": 1.74,
    "chg": 0.0175,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7222",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "A",
+   "from": 2.75,
+   "to": 2.8,
+   "chg": 0.0182,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7223",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "A",
+   "from": 1.64,
+   "to": 1.67,
+   "chg": 0.0183,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7222",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "H",
+   "from": 1.93,
+   "to": 1.97,
+   "chg": 0.0207,
    "n": 1
   },
   {
@@ -34256,6 +34522,19 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260143:7194",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "OU",
+   "line": 3.5,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "U",
+   "from": 1.45,
+   "to": 1.49,
+   "chg": 0.0276,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260143:7253",
    "home": "포틀랜드 트레일블레이저스",
    "away": "유타 재즈",
@@ -34279,6 +34558,32 @@
    "from": 1.05,
    "to": 1.08,
    "chg": 0.0286,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7223",
+   "home": "킷치SC",
+   "away": "쿠칭시티",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T21:15+09:00",
+   "outcome": "H",
+   "from": 3.5,
+   "to": 3.6,
+   "chg": 0.0286,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7198",
+   "home": "라이언시티 세일러스",
+   "away": "타이포FC",
+   "market": "OU",
+   "line": 4.5,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "O",
+   "from": 1.73,
+   "to": 1.78,
+   "chg": 0.0289,
    "n": 1
   },
   {
@@ -34334,25 +34639,25 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260143:7218",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "IBK기업은행 알토스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "H",
+   "from": 1.32,
+   "to": 1.36,
+   "chg": 0.0303,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260143:7173",
    "home": "오클라호마시티 썬더",
    "away": "브루클린 네츠",
    "market": "HANDICAP",
    "line": -10.5,
    "kickoff": "2026-12-03T10:00+09:00",
-   "outcome": "A",
-   "from": 1.78,
-   "to": 1.84,
-   "chg": 0.0337,
-   "n": 1
-  },
-  {
-   "market_id": "betman:G101:260143:7219",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "HANDICAP",
-   "line": -1.5,
-   "kickoff": "2026-12-03T19:00+09:00",
    "outcome": "A",
    "from": 1.78,
    "to": 1.84,
@@ -34438,17 +34743,30 @@
    "n": 5
   },
   {
-   "market_id": "betman:G101:260143:7220",
-   "home": "GS칼텍스 서울Kixx",
-   "away": "IBK기업은행 알토스",
-   "market": "OU",
-   "line": 181.5,
+   "market_id": "betman:G101:260143:7192",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "1X2",
+   "line": null,
    "kickoff": "2026-12-03T19:00+09:00",
-   "outcome": "U",
-   "from": 1.74,
-   "to": 1.85,
-   "chg": 0.0632,
-   "n": 5
+   "outcome": "A",
+   "from": 3.05,
+   "to": 3.25,
+   "chg": 0.0656,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7193",
+   "home": "애들레이드 유나이티드",
+   "away": "BG빠툼 유나이티드",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "A",
+   "from": 1.75,
+   "to": 1.87,
+   "chg": 0.0686,
+   "n": 2
   },
   {
    "market_id": "betman:G101:260143:7178",
@@ -34516,6 +34834,19 @@
    "n": 2
   },
   {
+   "market_id": "betman:G101:260143:7196",
+   "home": "라이언시티 세일러스",
+   "away": "타이포FC",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "D",
+   "from": 8.2,
+   "to": 9.1,
+   "chg": 0.1098,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260143:7164",
    "home": "밀워키 벅스",
    "away": "뉴욕 닉스",
@@ -34566,6 +34897,19 @@
    "to": 1.38,
    "chg": 0.1405,
    "n": 1
+  },
+  {
+   "market_id": "betman:G101:260143:7220",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "IBK기업은행 알토스",
+   "market": "OU",
+   "line": 181.5,
+   "kickoff": "2026-12-03T19:00+09:00",
+   "outcome": "U",
+   "from": 1.74,
+   "to": 2.0,
+   "chg": 0.1494,
+   "n": 7
   },
   {
    "market_id": "betman:G101:260143:7132",
