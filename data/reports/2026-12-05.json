@@ -6,7 +6,7 @@
  "calibration_alpha": 0.1,
  "demo": false,
  "sources": {
-  "betman": "실패: ConnectTimeout",
+  "betman": "실패: ConnectionError",
   "odds_api": "0개 매칭",
   "form": "307개 마켓",
   "bbook": "277개 마켓",
@@ -91492,5 +91492,5 @@
  },
  "outcomes": {},
  "headline": "오늘 51경기 분석 완료. 가장 단단한 선택은 노팅엄 포리스트 홈승, 추정 77%. 이후 35경기도 미리 분석했습니다.",
- "last_attempt": "2026-12-04T22:03:00+09:00"
+ "last_attempt": "2026-12-04T23:06:40+09:00"
 }
