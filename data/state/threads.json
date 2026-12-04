@@ -60,9 +60,10 @@
   "compare-goals",
   "compare-draws",
   "time-of-day",
-  "payout-rate"
+  "payout-rate",
+  "nba-mlb-margins"
  ],
- "kh_day": "2026-12-03",
+ "kh_day": "2026-12-04",
  "kh_redo": {
   "day": "2026-11-20",
   "slug": "favorites-by-odds",
@@ -106,19 +107,7 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
- ],
- "pending_kh": {
-  "day": "2026-12-04",
-  "slug": "nba-mlb-margins",
-  "title": "NBA·MLB 점수 차와 합계 점수: 10시즌 기록으로 본 기준",
-  "files": [
-   "2026-12-04-kh-1.jpg",
-   "2026-12-04-kh-2.jpg",
-   "2026-12-04-kh-3.jpg",
-   "2026-12-04-kh-4.jpg",
-   "2026-12-04-kh-5.jpg"
-  ],
-  "text": "NBA·MLB 기준점, 10시즌 기록으로 보면\n#농구"
- }
+  "2026-12-03",
+  "2026-12-04"
+ ]
 }
