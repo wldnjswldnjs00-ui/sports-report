@@ -6,8 +6,8 @@
  "calibration_alpha": 0.1,
  "demo": false,
  "sources": {
-  "betman": "348개 수집",
-  "odds_api": "30개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "348개 마켓",
   "bbook": "309개 마켓",
   "selfcheck": {
@@ -99520,7 +99520,8 @@
    "upset_risk": 22,
    "single": false,
    "dog": true,
-   "kelly": 0.0074
+   "kelly": 0.0074,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -101226,5 +101227,6 @@
   "betman:G101:260144:7254": "A",
   "betman:G101:260144:7255": "O"
  },
- "headline": "오늘 15경기 분석 완료. 가장 단단한 선택은 파더보른07 원정승, 추정 66%. 이후 84경기도 미리 분석했습니다."
+ "headline": "오늘 15경기 분석 완료. 가장 단단한 선택은 파더보른07 원정승, 추정 66%. 이후 84경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-04T22:01:25+09:00"
 }

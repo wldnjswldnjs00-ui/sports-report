@@ -1,0 +1,4 @@
+{
+ "error": "ConnectTimeout: HTTPSConnectionPool(host='www.betman.co.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.betman.co.kr', port=443) at 0x7d4e05676ea0>, 'Connection to www.betman.co.kr timed out. (connect timeout=15)'))",
+ "at": "2026-12-04T22:03:00+09:00"
+}
