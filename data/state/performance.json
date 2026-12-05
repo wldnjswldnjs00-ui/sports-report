@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T19:00:48+09:00",
+ "updated": "2026-12-05T22:01:07+09:00",
  "picks": {
   "all": {
-   "n": 973,
-   "hit_rate": 0.6259,
-   "expected": 0.6622,
-   "brier": 0.2275,
-   "logloss": 0.646
+   "n": 971,
+   "hit_rate": 0.6251,
+   "expected": 0.6624,
+   "brier": 0.2276,
+   "logloss": 0.6462
   },
   "30d": {
-   "n": 973,
-   "hit_rate": 0.6259,
-   "expected": 0.6622,
-   "brier": 0.2275,
-   "logloss": 0.646
+   "n": 971,
+   "hit_rate": 0.6251,
+   "expected": 0.6624,
+   "brier": 0.2276,
+   "logloss": 0.6462
   }
  },
  "calibration": [
@@ -249,8 +249,8 @@
   },
   {
    "date": "2026-12-05",
-   "n": 25,
-   "hit": 16
+   "n": 23,
+   "hit": 14
   }
  ]
 }

@@ -6,8 +6,8 @@
  "calibration_alpha": 0.11,
  "demo": false,
  "sources": {
-  "betman": "350개 수집",
-  "odds_api": "30개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "350개 마켓",
   "bbook": "314개 마켓",
   "selfcheck": {
@@ -106062,7 +106062,8 @@
    "upset_risk": 22,
    "single": true,
    "dog": false,
-   "kelly": 0.0039
+   "kelly": 0.0039,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7344",
@@ -106089,7 +106090,8 @@
    "upset_risk": 39,
    "single": false,
    "dog": true,
-   "kelly": 0.0078
+   "kelly": 0.0078,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260144:7416",
@@ -106116,7 +106118,8 @@
    "upset_risk": 60,
    "single": true,
    "dog": false,
-   "kelly": 0.0138
+   "kelly": 0.0138,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7288",
@@ -106143,7 +106146,8 @@
    "upset_risk": 28,
    "single": true,
    "dog": true,
-   "kelly": 0.0082
+   "kelly": 0.0082,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260144:7556",
@@ -106170,7 +106174,8 @@
    "upset_risk": 38,
    "single": false,
    "dog": true,
-   "kelly": 0.0032
+   "kelly": 0.0032,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7449",
@@ -106197,7 +106202,8 @@
    "upset_risk": 28,
    "single": true,
    "dog": false,
-   "kelly": 0.0017
+   "kelly": 0.0017,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7608",
@@ -106224,7 +106230,8 @@
    "upset_risk": 37,
    "single": false,
    "dog": true,
-   "kelly": 0.0002
+   "kelly": 0.0002,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7550",
@@ -106251,7 +106258,8 @@
    "upset_risk": 27,
    "single": false,
    "dog": true,
-   "kelly": 0.0001
+   "kelly": 0.0001,
+   "result": null
   }
  ],
  "upsets": [
@@ -109394,5 +109402,6 @@
   "betman:G101:260144:7413": "A",
   "betman:G101:260144:7414": "U"
  },
- "headline": "오늘 64경기 분석 완료. 가장 단단한 선택은 노팅엄 포리스트 홈승, 추정 75%. 이후 37경기도 미리 분석했습니다."
+ "headline": "오늘 64경기 분석 완료. 가장 단단한 선택은 노팅엄 포리스트 홈승, 추정 75%. 이후 37경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-05T22:01:08+09:00"
 }
