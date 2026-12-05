@@ -74,9 +74,10 @@
   "compare-draws",
   "time-of-day",
   "payout-rate",
-  "nba-mlb-margins"
+  "nba-mlb-margins",
+  "upset-s-soccer"
  ],
- "kh_day": "2026-12-04",
+ "kh_day": "2026-12-05",
  "kh_redo": {
   "day": "2026-11-20",
   "slug": "favorites-by-odds",
@@ -120,18 +121,7 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
- ],
- "pending_kh": {
-  "day": "2026-12-05",
-  "slug": "upset-s-soccer",
-  "title": "축구 역배는 몇 경기에 한 번 터질까",
-  "files": [
-   "2026-12-05-kh-1.jpg",
-   "2026-12-05-kh-2.jpg",
-   "2026-12-05-kh-3.jpg",
-   "2026-12-05-kh-4.jpg"
-  ],
-  "text": "축구 역배, 몇 경기에 한 번 터질까\n#해외축구"
- }
+  "2026-12-04",
+  "2026-12-05"
+ ]
 }
