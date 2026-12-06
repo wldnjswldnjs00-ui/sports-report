@@ -6,8 +6,8 @@
  "calibration_alpha": 0.11,
  "demo": false,
  "sources": {
-  "betman": "155개 수집",
-  "odds_api": "18개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "155개 마켓",
   "bbook": "137개 마켓",
   "selfcheck": {
@@ -50210,7 +50210,8 @@
    "upset_risk": 56,
    "single": true,
    "dog": false,
-   "kelly": 0.0033
+   "kelly": 0.0033,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7753",
@@ -50237,7 +50238,8 @@
    "upset_risk": 22,
    "single": true,
    "dog": false,
-   "kelly": 0.0003
+   "kelly": 0.0003,
+   "result": null
   }
  ],
  "upsets": [
@@ -51687,5 +51689,6 @@
   "combos": 53
  },
  "outcomes": {},
- "headline": "오늘 45경기 분석 완료. 가장 단단한 선택은 풀럼 원정승, 추정 75%. 이후 2경기도 미리 분석했습니다."
+ "headline": "오늘 45경기 분석 완료. 가장 단단한 선택은 풀럼 원정승, 추정 75%. 이후 2경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-06T13:01:17+09:00"
 }
