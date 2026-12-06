@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "generated_at": "2026-12-06T19:01:11+09:00",
- "updated_at": "2026-12-06T23:06:10+09:00",
+ "updated_at": "2026-12-07T06:01:12+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.11,
  "demo": false,
@@ -5771,20 +5771,6 @@
  ],
  "pending": [
   {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "미정",
-   "away": "미정",
-   "kickoff": "2026-12-07T00:00+09:00"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "미정",
-   "away": "미정",
-   "kickoff": "2026-12-07T00:00+09:00"
-  },
-  {
    "sport": "soccer",
    "league": "미국 메이저리그사커",
    "home": "밴쿠버 화이트캡스FC",
@@ -6188,6 +6174,20 @@
    "league": "일본 FA컵",
    "home": "교토 상가FC",
    "away": "산프레체 히로시마",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "비셀 고베",
+   "away": "시미즈 에스펄스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "서울삼성 썬더스",
+   "away": "부산KCC 이지스",
    "kickoff": "2026-12-09T19:00+09:00"
   }
  ],
