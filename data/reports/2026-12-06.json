@@ -21803,6 +21803,13 @@
     "H": 1.45,
     "D": 4.3,
     "A": 4.15
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. SC헤이렌베인 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -22103,6 +22110,13 @@
     "H": 2.26,
     "D": 3.4,
     "A": 2.35
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 SC캄뷔르 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 60로 이미 높았다. 추정 확률이 40%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -22366,6 +22380,13 @@
    "odds_close": {
     "O": 1.68,
     "U": 1.8
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 52%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -22674,6 +22695,13 @@
     "H": 1.98,
     "D": 2.9,
     "A": 3.2
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 제노아, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 55로 이미 높았다. 추정 확률이 43%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -22972,6 +23000,13 @@
     "H": 4.35,
     "D": 3.25,
     "A": 1.6
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 토리노 핸디 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -23234,6 +23269,13 @@
    "odds_close": {
     "O": 1.98,
     "U": 1.55
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 43로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -54872,7 +54914,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -55003,7 +55045,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -56350,7 +56392,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -56509,7 +56551,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -57590,7 +57632,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      },
      {
@@ -57861,7 +57903,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -58366,7 +58408,7 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.63
      }
     ],
@@ -58573,7 +58615,8 @@
    "upset_risk": 56,
    "single": true,
    "dog": false,
-   "kelly": 0.0033
+   "kelly": 0.0033,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7688",
@@ -58600,7 +58643,8 @@
    "upset_risk": 41,
    "single": true,
    "dog": false,
-   "kelly": 0.0151
+   "kelly": 0.0151,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260144:7794",
@@ -58627,7 +58671,8 @@
    "upset_risk": 21,
    "single": false,
    "dog": true,
-   "kelly": 0.0019
+   "kelly": 0.0019,
+   "result": null
   },
   {
    "market_id": "betman:G101:260144:7720",
@@ -58654,7 +58699,8 @@
    "upset_risk": 28,
    "single": true,
    "dog": true,
-   "kelly": 0.0026
+   "kelly": 0.0026,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260144:7738",
@@ -58681,7 +58727,8 @@
    "upset_risk": 49,
    "single": true,
    "dog": false,
-   "kelly": 0.0024
+   "kelly": 0.0024,
+   "result": null
   }
  ],
  "upsets": [
@@ -61791,7 +61838,13 @@
   "betman:G101:260144:7718": "O",
   "betman:G101:260144:7720": "H",
   "betman:G101:260144:7722": "A",
-  "betman:G101:260144:7723": "U"
+  "betman:G101:260144:7723": "U",
+  "betman:G101:260144:7725": "H",
+  "betman:G101:260144:7726": "D",
+  "betman:G101:260144:7727": "U",
+  "betman:G101:260144:7729": "D",
+  "betman:G101:260144:7730": "A",
+  "betman:G101:260144:7731": "O"
  },
  "headline": "오늘 48경기 분석 완료. 가장 단단한 선택은 뉴욕 닉스 홈승, 추정 77%. 이후 5경기도 미리 분석했습니다."
 }
