@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-07T19:00:57+09:00",
+ "updated": "2026-12-07T22:01:03+09:00",
  "picks": {
   "all": {
-   "n": 1116,
-   "hit_rate": 0.6237,
+   "n": 1117,
+   "hit_rate": 0.624,
    "expected": 0.6609,
    "brier": 0.2275,
-   "logloss": 0.6461
+   "logloss": 0.646
   },
   "30d": {
-   "n": 1116,
-   "hit_rate": 0.6237,
+   "n": 1117,
+   "hit_rate": 0.624,
    "expected": 0.6609,
    "brier": 0.2275,
-   "logloss": 0.6461
+   "logloss": 0.646
   }
  },
  "calibration": [
@@ -31,21 +31,21 @@
   },
   {
    "bucket": "50-60%",
-   "n": 1380,
-   "expected": 0.5408,
-   "actual": 0.5355
+   "n": 1386,
+   "expected": 0.5407,
+   "actual": 0.5354
   },
   {
    "bucket": "60-70%",
-   "n": 324,
-   "expected": 0.6433,
-   "actual": 0.571
+   "n": 323,
+   "expected": 0.6432,
+   "actual": 0.5697
   },
   {
    "bucket": "70-80%",
-   "n": 168,
-   "expected": 0.7479,
-   "actual": 0.7024
+   "n": 169,
+   "expected": 0.7476,
+   "actual": 0.7041
   },
   {
    "bucket": "80-90%",
@@ -133,23 +133,23 @@
   },
   "lotto": {
    "all": {
-    "n": 114,
-    "win_rate": 0.0088,
-    "expected": 0.0084,
-    "roi": -0.4943
+    "n": 115,
+    "win_rate": 0.0087,
+    "expected": 0.0085,
+    "roi": -0.4987
    },
    "30d": {
-    "n": 114,
-    "win_rate": 0.0088,
-    "expected": 0.0084,
-    "roi": -0.4943
+    "n": 115,
+    "win_rate": 0.0087,
+    "expected": 0.0085,
+    "roi": -0.4987
    }
   }
  },
  "value": {
-  "n": 76,
-  "hit_rate": 0.3158,
-  "roi": -0.1075
+  "n": 77,
+  "hit_rate": 0.3117,
+  "roi": -0.1191
  },
  "daily": [
   {
@@ -259,8 +259,8 @@
   },
   {
    "date": "2026-12-07",
-   "n": 4,
-   "hit": 3
+   "n": 5,
+   "hit": 4
   }
  ]
 }
