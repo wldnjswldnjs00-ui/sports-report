@@ -37413,7 +37413,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.72
      },
      {
@@ -38198,7 +38198,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.72
      }
     ],
@@ -38441,7 +38441,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.72
      }
     ],
@@ -38628,7 +38628,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.72
      },
      {
@@ -38732,7 +38732,8 @@
    "upset_risk": 36,
    "single": true,
    "dog": true,
-   "kelly": 0.0114
+   "kelly": 0.0114,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -40168,7 +40169,6 @@
   "betman:G101:260145:7806": "H",
   "betman:G101:260145:7807": "A",
   "betman:G101:260145:7808": "U",
-  "betman:G101:260145:7872": "H",
   "betman:G101:260145:7874": "H",
   "betman:G101:260145:7875": "U",
   "betman:G101:260145:7877": "H",
