@@ -6,8 +6,8 @@
  "calibration_alpha": 0.11,
  "demo": false,
  "sources": {
-  "betman": "131개 수집",
-  "odds_api": "9개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "131개 마켓",
   "bbook": "122개 마켓",
   "selfcheck": {
@@ -35289,5 +35289,6 @@
   "combos": 15
  },
  "outcomes": {},
- "headline": "오늘 15경기 분석 완료. 가장 단단한 선택은 알카디시야 홈승, 추정 72%. 이후 20경기도 미리 분석했습니다."
+ "headline": "오늘 15경기 분석 완료. 가장 단단한 선택은 알카디시야 홈승, 추정 72%. 이후 20경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-07T13:01:16+09:00"
 }
