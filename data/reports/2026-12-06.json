@@ -44029,7 +44029,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 휴스턴 로케츠 선택이 맞았다.",
+    "r": "추정 확률 76%대로 나온 결과다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 79% 적중했다. 기록과 같은 결과다.",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260144:7783",
@@ -44360,7 +44367,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 휴스턴 로케츠 핸디 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 49% 적중했다. 기록과 같은 결과다.",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260144:7784",
@@ -44691,7 +44705,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 50로 이미 높았다. 추정 확률이 50%에 그친 박빙 경기였다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 50% 적중했다. 이번은 나머지 50%에 해당한다.",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260144:7774",
@@ -45012,7 +45033,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 FC댈러스, 결과는 세인트루이스 시티SC.",
+    "r": "발행 당시 이변 위험이 52로 이미 높았다. 추정 확률이 49%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260144:7775",
@@ -45324,7 +45352,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 세인트루이스 시티SC 핸디 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260144:7776",
@@ -45627,7 +45662,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 65%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260144:7786",
@@ -53984,7 +54026,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      }
     ],
@@ -54293,7 +54335,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      }
     ],
@@ -54309,8 +54351,8 @@
     "key": "betman:G101:260144:7703:H+betman:G101:260144:7776:U+betman:G101:260144:7855:A",
     "strategy": "balanced",
     "rank": 4,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 29600,
     "total_now": 2.84
    },
    {
@@ -54733,7 +54775,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      }
     ],
@@ -54749,8 +54791,8 @@
     "key": "betman:G101:260144:7703:H+betman:G101:260144:7771:H+betman:G101:260144:7776:U+betman:G101:260144:7845:H",
     "strategy": "balanced",
     "rank": 8,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 36400,
     "total_now": 3.49
    },
    {
@@ -54939,7 +54981,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -55568,7 +55610,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -55858,7 +55900,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -56653,7 +56695,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -57968,7 +58010,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -58538,7 +58580,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      }
     ],
@@ -58772,7 +58814,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.39
      },
      {
@@ -62388,7 +62430,13 @@
   "betman:G101:260144:7866": "U",
   "betman:G101:260144:7868": "A",
   "betman:G101:260144:7869": "A",
-  "betman:G101:260144:7870": "O"
+  "betman:G101:260144:7870": "O",
+  "betman:G101:260144:7782": "H",
+  "betman:G101:260144:7783": "H",
+  "betman:G101:260144:7784": "O",
+  "betman:G101:260144:7774": "A",
+  "betman:G101:260144:7775": "A",
+  "betman:G101:260144:7776": "U"
  },
  "headline": "오늘 48경기 분석 완료. 가장 단단한 선택은 뉴욕 닉스 홈승, 추정 77%. 이후 5경기도 미리 분석했습니다."
 }
