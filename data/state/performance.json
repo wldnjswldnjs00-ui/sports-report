@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-08T07:01:01+09:00",
+ "updated": "2026-12-08T09:31:00+09:00",
  "picks": {
   "all": {
-   "n": 1117,
-   "hit_rate": 0.624,
-   "expected": 0.6609,
-   "brier": 0.2275,
-   "logloss": 0.646
+   "n": 1135,
+   "hit_rate": 0.6229,
+   "expected": 0.6614,
+   "brier": 0.228,
+   "logloss": 0.6474
   },
   "30d": {
-   "n": 1117,
-   "hit_rate": 0.624,
-   "expected": 0.6609,
-   "brier": 0.2275,
-   "logloss": 0.646
+   "n": 1135,
+   "hit_rate": 0.6229,
+   "expected": 0.6614,
+   "brier": 0.228,
+   "logloss": 0.6474
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 131,
-   "expected": 0.3815,
-   "actual": 0.3511
+   "n": 133,
+   "expected": 0.3814,
+   "actual": 0.3609
   },
   {
    "bucket": "40-50%",
-   "n": 401,
+   "n": 410,
    "expected": 0.4479,
-   "actual": 0.4414
+   "actual": 0.4439
   },
   {
    "bucket": "50-60%",
-   "n": 1385,
-   "expected": 0.5407,
-   "actual": 0.535
+   "n": 1398,
+   "expected": 0.5408,
+   "actual": 0.5336
   },
   {
    "bucket": "60-70%",
-   "n": 323,
-   "expected": 0.6432,
-   "actual": 0.5697
+   "n": 329,
+   "expected": 0.6433,
+   "actual": 0.5714
   },
   {
    "bucket": "70-80%",
-   "n": 169,
-   "expected": 0.7477,
-   "actual": 0.7041
+   "n": 171,
+   "expected": 0.7473,
+   "actual": 0.7076
   },
   {
    "bucket": "80-90%",
-   "n": 133,
-   "expected": 0.8452,
-   "actual": 0.8195
+   "n": 138,
+   "expected": 0.8459,
+   "actual": 0.8116
   },
   {
    "bucket": "90-100%",
@@ -133,16 +133,16 @@
   },
   "lotto": {
    "all": {
-    "n": 115,
-    "win_rate": 0.0087,
-    "expected": 0.0085,
-    "roi": -0.4987
+    "n": 116,
+    "win_rate": 0.0086,
+    "expected": 0.0084,
+    "roi": -0.503
    },
    "30d": {
-    "n": 115,
-    "win_rate": 0.0087,
-    "expected": 0.0085,
-    "roi": -0.4987
+    "n": 116,
+    "win_rate": 0.0086,
+    "expected": 0.0084,
+    "roi": -0.503
    }
   }
  },
@@ -259,8 +259,8 @@
   },
   {
    "date": "2026-12-07",
-   "n": 5,
-   "hit": 4
+   "n": 23,
+   "hit": 14
   }
  ]
 }
