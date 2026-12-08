@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "generated_at": "2026-12-08T19:01:18+09:00",
- "updated_at": "2026-12-08T22:01:21+09:00",
+ "updated_at": "2026-12-08T23:06:07+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.12,
  "demo": false,
@@ -38,12 +38,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.6385,
-     "H": 0.3615
+     "H": 0.3615,
+     "A": 0.6385
     },
     "h2h_odds": {
-     "A": 1.54,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.54
     },
     "spread": [
      5.5,
@@ -56,8 +56,8 @@
    },
    "ref_event": "d227a4aed470de9d15141e0e5fd3191e",
    "ref_odds": {
-    "A": 1.54,
-    "H": 2.72
+    "H": 2.72,
+    "A": 1.54
    },
    "ref_kind": "직접",
    "analysis": {
@@ -70,8 +70,8 @@
      "A": 0.6692
     },
     "p_ref": {
-     "A": 0.6385,
-     "H": 0.3615
+     "H": 0.3615,
+     "A": 0.6385
     },
     "p_elo": {
      "H": 0.5507,
@@ -118,12 +118,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.54,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.54
     },
     "x_odds": {
-     "A": 1.54,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.54
     },
     "x_kind": "직접",
     "elo": {
@@ -376,12 +376,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.6385,
-     "H": 0.3615
+     "H": 0.3615,
+     "A": 0.6385
     },
     "h2h_odds": {
-     "A": 1.54,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.54
     },
     "spread": [
      5.5,
@@ -702,12 +702,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.6385,
-     "H": 0.3615
+     "H": 0.3615,
+     "A": 0.6385
     },
     "h2h_odds": {
-     "A": 1.54,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.54
     },
     "spread": [
      5.5,
@@ -1028,12 +1028,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7449,
-     "H": 0.2551
+     "H": 0.2551,
+     "A": 0.7449
     },
     "h2h_odds": {
-     "A": 1.31,
-     "H": 3.84
+     "H": 3.84,
+     "A": 1.31
     },
     "spread": [
      8.5,
@@ -1046,8 +1046,8 @@
    },
    "ref_event": "c3b57d1696c9a70238a581ec77f73205",
    "ref_odds": {
-    "A": 1.31,
-    "H": 3.84
+    "H": 3.84,
+    "A": 1.31
    },
    "ref_kind": "직접",
    "analysis": {
@@ -1060,8 +1060,8 @@
      "A": 0.8343
     },
     "p_ref": {
-     "A": 0.7449,
-     "H": 0.2551
+     "H": 0.2551,
+     "A": 0.7449
     },
     "p_elo": {
      "H": 0.4962,
@@ -1108,12 +1108,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.31,
-     "H": 3.84
+     "H": 3.84,
+     "A": 1.31
     },
     "x_odds": {
-     "A": 1.31,
-     "H": 3.84
+     "H": 3.84,
+     "A": 1.31
     },
     "x_kind": "직접",
     "elo": {
@@ -1348,12 +1348,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7449,
-     "H": 0.2551
+     "H": 0.2551,
+     "A": 0.7449
     },
     "h2h_odds": {
-     "A": 1.31,
-     "H": 3.84
+     "H": 3.84,
+     "A": 1.31
     },
     "spread": [
      8.5,
@@ -1656,12 +1656,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7449,
-     "H": 0.2551
+     "H": 0.2551,
+     "A": 0.7449
     },
     "h2h_odds": {
-     "A": 1.31,
-     "H": 3.84
+     "H": 3.84,
+     "A": 1.31
     },
     "spread": [
      8.5,
@@ -3470,6 +3470,27 @@
  "odds_moves": [],
  "pending": [
   {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "애틀랜타 호크스",
+   "away": "보스턴 셀틱스",
+   "kickoff": "2026-12-09T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "멤피스 그리즐리스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-09T11:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "감바 오사카",
+   "away": "우라와 레드",
+   "kickoff": "2026-12-09T18:00+09:00"
+  },
+  {
    "sport": "soccer",
    "league": "일본 FA컵",
    "home": "감바 오사카",
@@ -3482,6 +3503,90 @@
    "home": "FC마치다 젤비아",
    "away": "도쿄 베르디",
    "kickoff": "2026-12-09T18:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "FC마치다 젤비아",
+   "away": "도쿄 베르디",
+   "kickoff": "2026-12-09T18:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "가시마 앤틀러스",
+   "away": "세레소 오사카",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "가시와 레이솔",
+   "away": "파지아노 오카야마",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "가와사키 프론탈레",
+   "away": "요코하마 F마리노스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "교토 상가FC",
+   "away": "산프레체 히로시마",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "비셀 고베",
+   "away": "시미즈 에스펄스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "서울삼성 썬더스",
+   "away": "부산KCC 이지스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "BNK 썸",
+   "away": "하나은행",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "OK저축은행 읏맨",
+   "away": "삼성화재 블루팡스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "정관장 레드스파크스",
+   "away": "SOOP 수퍼스",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "요코하마FC",
+   "away": "FC도쿄",
+   "kickoff": "2026-12-09T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "K리그 승강플레이오프",
+   "home": "서울 이랜드",
+   "away": "광주FC",
+   "kickoff": "2026-12-09T19:00+09:00"
   },
   {
    "sport": "soccer",
@@ -3563,9 +3668,30 @@
   {
    "sport": "basketball",
    "league": "동아시아 슈퍼리그",
+   "home": "고양소노 스카이거너스",
+   "away": "알바르크 도쿄",
+   "kickoff": "2026-12-09T19:10+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "동아시아 슈퍼리그",
    "home": "류큐 골든킹스",
    "away": "아브라 위버스",
    "kickoff": "2026-12-09T19:40+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "동아시아 슈퍼리그",
+   "home": "류큐 골든킹스",
+   "away": "아브라 위버스",
+   "kickoff": "2026-12-09T19:40+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "동아시아 슈퍼리그",
+   "home": "타이베이 푸본브레이브스",
+   "away": "나가사키 벨카",
+   "kickoff": "2026-12-09T20:10+09:00"
   },
   {
    "sport": "basketball",
@@ -3587,6 +3713,181 @@
    "home": "골고하르 시르잔",
    "away": "무하라크 클럽",
    "kickoff": "2026-12-09T22:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "아르카다그",
+   "away": "U알자지라",
+   "kickoff": "2026-12-09T22:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "골고하르 시르잔",
+   "away": "무하라크 클럽",
+   "kickoff": "2026-12-09T22:45+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "미정",
+   "away": "미정",
+   "kickoff": "2026-12-10T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "U알와흐다",
+   "away": "PFC나사프",
+   "kickoff": "2026-12-10T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "알칼디야SC",
+   "away": "쿠웨이트SC",
+   "kickoff": "2026-12-10T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "알라이얀",
+   "away": "알타아원",
+   "kickoff": "2026-12-10T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "AFC 챔피언스리그2",
+   "home": "O알나흐다",
+   "away": "J알파이살리",
+   "kickoff": "2026-12-10T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "FIFA 인터컨티넨탈컵",
+   "home": "SE파우메이라스",
+   "away": "데포르티보 톨루카",
+   "kickoff": "2026-12-10T02:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "레알 베티스",
+   "away": "코모1907",
+   "kickoff": "2026-12-10T02:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "SK슬로반 브라티슬라바",
+   "away": "샤흐타르 도네츠크",
+   "kickoff": "2026-12-10T02:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "더비 카운티",
+   "away": "브리스틀 시티",
+   "kickoff": "2026-12-10T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "링컨 시티",
+   "away": "스토크 시티",
+   "kickoff": "2026-12-10T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "프레스턴 노스엔드",
+   "away": "포츠머스",
+   "kickoff": "2026-12-10T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "사우샘프턴",
+   "away": "번리",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "리버풀",
+   "away": "포르투",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "아스널",
+   "away": "레알 마드리드",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "도르트문트",
+   "away": "인테르나치오날레 밀라노",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "PSV에인트호번",
+   "away": "아틀레티코 마드리드",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "VfB슈투트가르트",
+   "away": "릴OSC",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "LASK",
+   "away": "페네르바흐체SK",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 챔피언스리그",
+   "home": "RC랑스",
+   "away": "FK보되 글림트",
+   "kickoff": "2026-12-10T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "대구한국가스공사 페가수스",
+   "away": "원주DB 프로미",
+   "kickoff": "2026-12-10T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "대한항공 점보스",
+   "away": "우리카드 우리WON",
+   "kickoff": "2026-12-10T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "현대건설 힐스테이트",
+   "kickoff": "2026-12-10T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "카이라트 알마티",
+   "away": "우니베르시타테아 크라이오바",
+   "kickoff": "2026-12-11T00:30+09:00"
   }
  ],
  "stats": {
