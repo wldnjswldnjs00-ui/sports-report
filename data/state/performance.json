@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08T09:31:00+09:00",
+ "updated": "2026-12-08T13:00:58+09:00",
  "picks": {
   "all": {
-   "n": 1135,
-   "hit_rate": 0.6229,
-   "expected": 0.6614,
+   "n": 1138,
+   "hit_rate": 0.6221,
+   "expected": 0.6613,
    "brier": 0.228,
-   "logloss": 0.6474
+   "logloss": 0.6475
   },
   "30d": {
-   "n": 1135,
-   "hit_rate": 0.6229,
-   "expected": 0.6614,
+   "n": 1138,
+   "hit_rate": 0.6221,
+   "expected": 0.6613,
    "brier": 0.228,
-   "logloss": 0.6474
+   "logloss": 0.6475
   }
  },
  "calibration": [
@@ -31,15 +31,15 @@
   },
   {
    "bucket": "50-60%",
-   "n": 1398,
-   "expected": 0.5408,
-   "actual": 0.5336
+   "n": 1406,
+   "expected": 0.5407,
+   "actual": 0.5334
   },
   {
    "bucket": "60-70%",
-   "n": 329,
-   "expected": 0.6433,
-   "actual": 0.5714
+   "n": 330,
+   "expected": 0.6434,
+   "actual": 0.5727
   },
   {
    "bucket": "70-80%",
@@ -105,44 +105,44 @@
   },
   "aggressive": {
    "all": {
-    "n": 200,
-    "win_rate": 0.07,
-    "expected": 0.0615,
-    "roi": -0.3446
+    "n": 204,
+    "win_rate": 0.0686,
+    "expected": 0.0614,
+    "roi": -0.3574
    },
    "30d": {
-    "n": 200,
-    "win_rate": 0.07,
-    "expected": 0.0615,
-    "roi": -0.3446
+    "n": 204,
+    "win_rate": 0.0686,
+    "expected": 0.0614,
+    "roi": -0.3574
    }
   },
   "upset": {
    "all": {
-    "n": 147,
-    "win_rate": 0.1497,
-    "expected": 0.1028,
-    "roi": 0.1396
+    "n": 152,
+    "win_rate": 0.1447,
+    "expected": 0.1024,
+    "roi": 0.1021
    },
    "30d": {
-    "n": 147,
-    "win_rate": 0.1497,
-    "expected": 0.1028,
-    "roi": 0.1396
+    "n": 152,
+    "win_rate": 0.1447,
+    "expected": 0.1024,
+    "roi": 0.1021
    }
   },
   "lotto": {
    "all": {
-    "n": 116,
-    "win_rate": 0.0086,
+    "n": 120,
+    "win_rate": 0.0083,
     "expected": 0.0084,
-    "roi": -0.503
+    "roi": -0.5196
    },
    "30d": {
-    "n": 116,
-    "win_rate": 0.0086,
+    "n": 120,
+    "win_rate": 0.0083,
     "expected": 0.0084,
-    "roi": -0.503
+    "roi": -0.5196
    }
   }
  },
@@ -261,6 +261,11 @@
    "date": "2026-12-07",
    "n": 23,
    "hit": 14
+  },
+  {
+   "date": "2026-12-08",
+   "n": 3,
+   "hit": 1
   }
  ]
 }
