@@ -1,148 +1,148 @@
 {
- "updated": "2026-12-09T07:00:52+09:00",
+ "updated": "2026-12-09T08:01:18+09:00",
  "picks": {
   "all": {
-   "n": 1141,
-   "hit_rate": 0.6231,
-   "expected": 0.6613,
-   "brier": 0.2277,
-   "logloss": 0.6469
+   "n": 1180,
+   "hit_rate": 0.628,
+   "expected": 0.661,
+   "brier": 0.2265,
+   "logloss": 0.6443
   },
   "30d": {
-   "n": 1141,
-   "hit_rate": 0.6231,
-   "expected": 0.6613,
-   "brier": 0.2277,
-   "logloss": 0.6469
+   "n": 1180,
+   "hit_rate": 0.628,
+   "expected": 0.661,
+   "brier": 0.2265,
+   "logloss": 0.6443
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 133,
-   "expected": 0.3814,
-   "actual": 0.3609
+   "n": 137,
+   "expected": 0.3815,
+   "actual": 0.365
   },
   {
    "bucket": "40-50%",
-   "n": 410,
-   "expected": 0.4479,
-   "actual": 0.4439
+   "n": 426,
+   "expected": 0.4477,
+   "actual": 0.4366
   },
   {
    "bucket": "50-60%",
-   "n": 1414,
-   "expected": 0.5407,
-   "actual": 0.5339
+   "n": 1452,
+   "expected": 0.541,
+   "actual": 0.5379
   },
   {
    "bucket": "60-70%",
-   "n": 331,
-   "expected": 0.6436,
-   "actual": 0.574
+   "n": 340,
+   "expected": 0.6437,
+   "actual": 0.5765
   },
   {
    "bucket": "70-80%",
-   "n": 172,
-   "expected": 0.7472,
-   "actual": 0.7093
+   "n": 178,
+   "expected": 0.7468,
+   "actual": 0.7191
   },
   {
    "bucket": "80-90%",
-   "n": 138,
-   "expected": 0.8459,
-   "actual": 0.8116
+   "n": 142,
+   "expected": 0.8457,
+   "actual": 0.8099
   },
   {
    "bucket": "90-100%",
-   "n": 25,
-   "expected": 0.9175,
-   "actual": 0.84
+   "n": 26,
+   "expected": 0.9177,
+   "actual": 0.8462
   }
  ],
  "strategies": {
   "safe": {
    "all": {
-    "n": 161,
-    "win_rate": 0.5031,
-    "expected": 0.5478,
-    "roi": -0.2434
+    "n": 170,
+    "win_rate": 0.5176,
+    "expected": 0.5481,
+    "roi": -0.2237
    },
    "30d": {
-    "n": 161,
-    "win_rate": 0.5031,
-    "expected": 0.5478,
-    "roi": -0.2434
+    "n": 170,
+    "win_rate": 0.5176,
+    "expected": 0.5481,
+    "roi": -0.2237
    }
   },
   "single": {
    "all": {
-    "n": 23,
-    "win_rate": 0.6087,
-    "expected": 0.579,
-    "roi": -0.0252
+    "n": 24,
+    "win_rate": 0.5833,
+    "expected": 0.5797,
+    "roi": -0.0658
    },
    "30d": {
-    "n": 23,
-    "win_rate": 0.6087,
-    "expected": 0.579,
-    "roi": -0.0252
+    "n": 24,
+    "win_rate": 0.5833,
+    "expected": 0.5797,
+    "roi": -0.0658
    }
   },
   "balanced": {
    "all": {
-    "n": 188,
-    "win_rate": 0.1489,
-    "expected": 0.2262,
-    "roi": -0.5064
+    "n": 200,
+    "win_rate": 0.145,
+    "expected": 0.2253,
+    "roi": -0.5229
    },
    "30d": {
-    "n": 188,
-    "win_rate": 0.1489,
-    "expected": 0.2262,
-    "roi": -0.5064
+    "n": 200,
+    "win_rate": 0.145,
+    "expected": 0.2253,
+    "roi": -0.5229
    }
   },
   "aggressive": {
    "all": {
-    "n": 207,
-    "win_rate": 0.0676,
-    "expected": 0.0613,
-    "roi": -0.3667
+    "n": 212,
+    "win_rate": 0.066,
+    "expected": 0.0612,
+    "roi": -0.3817
    },
    "30d": {
-    "n": 207,
-    "win_rate": 0.0676,
-    "expected": 0.0613,
-    "roi": -0.3667
+    "n": 212,
+    "win_rate": 0.066,
+    "expected": 0.0612,
+    "roi": -0.3817
    }
   },
   "upset": {
    "all": {
-    "n": 153,
-    "win_rate": 0.1438,
-    "expected": 0.1029,
-    "roi": 0.0949
+    "n": 157,
+    "win_rate": 0.1401,
+    "expected": 0.1022,
+    "roi": 0.067
    },
    "30d": {
-    "n": 153,
-    "win_rate": 0.1438,
-    "expected": 0.1029,
-    "roi": 0.0949
+    "n": 157,
+    "win_rate": 0.1401,
+    "expected": 0.1022,
+    "roi": 0.067
    }
   },
   "lotto": {
    "all": {
-    "n": 120,
+    "n": 121,
     "win_rate": 0.0083,
     "expected": 0.0084,
-    "roi": -0.5196
+    "roi": -0.5236
    },
    "30d": {
-    "n": 120,
+    "n": 121,
     "win_rate": 0.0083,
     "expected": 0.0084,
-    "roi": -0.5196
+    "roi": -0.5236
    }
   }
  },
@@ -264,8 +264,8 @@
   },
   {
    "date": "2026-12-08",
-   "n": 6,
-   "hit": 4
+   "n": 45,
+   "hit": 34
   }
  ]
 }
