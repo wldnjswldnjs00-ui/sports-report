@@ -73,6 +73,8 @@ def main(argv=None) -> int:
         if a.stats:
             from .threads_stats import run as stats_run
             stats_run()
+            from .search_stats import run as search_run
+            search_run()
         elif a.pv_prepare:
             TH.prepare_preview()
         elif a.pv_post:
