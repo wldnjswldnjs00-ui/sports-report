@@ -116,11 +116,9 @@ def problems() -> list[str]:
     # 어제 쓰레드 글 4개(07 아침·11 결과·15 노하우·19 저녁)가 다 올라갔는지(다시 올리기까지 다 실패한 경우만 남는다)
     if th.get("posted") and os.getenv("THREADS_TOKEN"):
         y = date.fromisoformat(config.today_kst()) - timedelta(days=1)
-        want = {f"{y.isoformat()}:morning": "07시 아침 분석", f"{(y + timedelta(days=1)).isoformat()}:night": "19시 저녁 분석",
-                f"{(y - timedelta(days=1)).isoformat()}:result": "11시 전날 결과"}
+        # 12/8부터 결과·노하우 글은 쉰다(engine/threads.PAUSED) → 아침·저녁 분석 둘 다 빠진 날만
+        want = {f"{y.isoformat()}:morning": "07시 아침 분석", f"{(y + timedelta(days=1)).isoformat()}:night": "19시 저녁 분석"}
         miss = [v for k, v in want.items() if k not in th["posted"]]
-        if th.get("kh_days") is not None and y.isoformat() not in th["kh_days"]:
-            miss.append("15시 노하우")
         # 결과는 경기가 덜 끝난 날 건너뛸 수 있고, 베트맨 휴장일엔 분석 글이 없을 수 있어 2개 이상 빠질 때만 알린다
         if len(miss) >= 2:
             out.append(f"어제({y.isoformat()}) 쓰레드 글 중 {', '.join(miss)}이 올라가지 않았습니다(다시 올리기까지 실패). "

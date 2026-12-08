@@ -31,6 +31,15 @@ WEEK = "월화수목금토일"
 KEEP_DAYS = 3
 
 
+# 12/8부터 하루 4개(07 아침 분석·13 투표·19 저녁 분석·22 빅매치)만. 같은 틀을 하루 8번 올리자 쓰레드가 계정 노출을 줄였다
+PAUSED = {"result", "kh"}
+
+
+def _vary(opts: list, salt: int = 0):
+    """날짜마다 다른 틀을 고른다(매일 같은 문장 반복 피하기)."""
+    return opts[(date.fromisoformat(config.today_kst()).toordinal() + salt) % len(opts)]
+
+
 def slot_now() -> str | None:
     """저녁 글(19:00, 늦으면 새벽 3시까지)·아침 글(07:00, 늦으면 정오까지). 예비 실행이 늦게 돌아도 그 시간대 글로 올라간다."""
     h = config.now_kst().hour
@@ -56,9 +65,15 @@ def caption(rep: dict, slot: str) -> str:
         # 카드에서 가린 픽을 본문에서 알려주지 않도록 경기 이름은 빼고 숫자로만 묻는다
         t = tops[0]
         n70 = sum(1 for x in tops if x.get("p", 0) >= 0.7)
-        head = (f"{day_word} 확률 70% 넘는 픽이 {n70}개 나왔어요" if n70 >= 2
-                else f"{day_word} 확률 1위 픽은 {t['p'] * 100:.0f}%")
-        return f"{head}\n어느 경기일지 맞혀 보세요 👀\n{_topic(t)}"
+        p1 = f"{t['p'] * 100:.0f}%"
+        lines = _vary([
+            (f"{day_word} 확률 70% 넘는 픽 {n70}개" if n70 >= 2 else f"{day_word} 확률 1위 픽은 {p1}", "어느 경기일지 맞혀 보세요 👀"),
+            (f"{day_word} 제일 자신 있는 픽 하나가 {p1}", "여러분이 보는 1순위는 어디예요?"),
+            (f"{day_word} 경기 중에 정배가 제일 단단한 곳", "카드 넘겨보고 하나만 골라주세요"),
+            (f"{day_word} 프로토 볼 경기 정리했어요", "이 중에 이미 담은 경기 있어요?"),
+            (f"{day_word} 1.5배 언저리에서 확률 좋은 경기들", "단폴이면 어디 가세요?"),
+        ], 0 if slot == "morning" else 2)
+        return f"{lines[0]}\n{lines[1]}\n{_topic(t)}"
     return f"{day_word} 프로토 승부식 분석, 어느 경기부터 보세요?\n#프로토"
 
 
@@ -319,7 +334,7 @@ def post_knowhow() -> bool:
     """준비해 둔 노하우 카드 묶음을 게시(밤 22:00, 빠지면 23:05)."""
     st = read_json(STATE, {}) or {}
     pend = st.get("pending_kh")
-    if not pend or st.get("kh_day") == pend["day"] or pend["day"] != config.today_kst():
+    if "kh" in PAUSED or not pend or st.get("kh_day") == pend["day"] or pend["day"] != config.today_kst():
         return False
     au = _auth()
     if not au:
@@ -436,6 +451,8 @@ def result_stats(day: str) -> dict | None:
 
 
 def prepare_result(force: bool = False) -> bool:
+    if "result" in PAUSED and not force:
+        return False
     if not (os.getenv("THREADS_TOKEN", "").strip() or force):
         return False
     day = (date.fromisoformat(config.today_kst()) - timedelta(days=1)).isoformat()
@@ -463,6 +480,9 @@ def prepare_result(force: bool = False) -> bool:
 
 
 def post_result() -> bool:
+    if "result" in PAUSED:
+        reply_poll_result()  # 결과 글은 쉬어도 어제 투표 결과 답글은 단다
+        return False
     st = read_json(STATE, {}) or {}
     pend = st.get("pending_result")
     if not pend or pend["day"] != (date.fromisoformat(config.today_kst()) - timedelta(days=1)).isoformat():
@@ -824,6 +844,8 @@ def _kh_sentences(paras: list[str]) -> list[str]:
 
 def prepare_knowhow(force: bool = False) -> bool:
     """노하우 글 한 편을 카드 묶음(표지 → 핵심 표 → 정리 → 사이트)으로 만든다. 하루 한 편, 주간 리포트가 있으면 그것부터."""
+    if "kh" in PAUSED and not force:
+        return False
     if not (os.getenv("THREADS_TOKEN", "").strip() or force):
         return False
     st = read_json(STATE, {}) or {}
@@ -952,8 +974,8 @@ def redo_knowhow_post() -> bool:
 
 # ───────── 빅매치 미리보기(09:30·13:00 투표·17:00·22:00) ─────────
 # 경기마다 '킥오프보다 3시간 이상 앞선 칸 중 가장 늦은 칸'에 들어간다. 칸 → (오늘 0시 기준 킥오프 시작·끝 시각)
-PV_SLOTS = {9: (12.5, 17.0), 13: (17.0, 21.0), 17: (21.0, 25.0), 22: (25.0, 36.5)}
-PV_TITLE = {9: ("오늘 낮 빅매치", "오후 경기 미리보기"), 13: ("오늘 저녁 빅매치", "저녁 경기 미리보기"),
+PV_SLOTS = {13: (16.0, 25.0), 22: (25.0, 36.5)}  # 12/8부터 09:30·17:00 칸은 쉰다
+PV_TITLE = {9: ("오늘 낮 빅매치", "오후 경기 미리보기"), 13: ("오늘 저녁·밤 빅매치", "저녁·밤 경기 미리보기"),
             17: ("오늘 밤 빅매치", "밤 경기 미리보기"), 22: ("새벽·내일 아침 빅매치", "새벽·아침 경기 미리보기")}
 _LG_W = {"잉글랜드 프리미어리그": 100, "UEFA 챔피언스리그": 98, "NBA": 95, "KBO": 92, "스페인 라리가": 90, "KBL": 88,
          "이탈리아 세리에A": 86, "KOVO 남자": 85, "KOVO 여자": 84, "독일 분데스리가": 83, "K리그1": 82, "MLB": 80,
@@ -1005,6 +1027,9 @@ def big_matches(slot: int, n: int = 3) -> list[dict]:
                 g["odds"], g["mk"] = m["odds"], m["market"]
     # 사람들이 아는 리그만(AFC·인도 리그 같은 낯선 경기는 조회가 가장 낮았다, 11/29 통계). 없으면 그 칸은 쉰다
     games = [g for g in seen.values() if g["odds"] and g["w"] >= 60]
+    pl = (read_json(STATE, {}) or {}).get("poll") or {}
+    if pl.get("day") == config.today_kst() and slot != 13:  # 13시 투표에 올린 경기는 22시에 다시 넣지 않는다(중복)
+        games = [g for g in games if (g["home"], g["away"]) != (pl.get("home"), pl.get("away"))]
 
     def tight(g):  # 양쪽 배당 차이가 작을수록 볼만한 경기
         o = g["odds"]
@@ -1033,14 +1058,14 @@ def poll_match():
     cands = []
     for s_ in PV_SLOTS:
         cands += big_matches(s_, n=10)
-    cands = [g for g in cands if base + timedelta(hours=12.5) <= datetime.fromisoformat(g["kickoff"]) < base + timedelta(hours=36)]
+    cands = [g for g in cands if base + timedelta(hours=16) <= datetime.fromisoformat(g["kickoff"]) < base + timedelta(hours=36)]
     if not cands:
         return None
     best = max(cands, key=lambda g: (g["w"], -abs((g["odds"].get("H") or 9) - (g["odds"].get("A") or 9))))
     if best["w"] < 80:  # 호주 A리그 같은 덜 알려진 리그만 있는 날은 투표 대신 카드
         return None
     ko = datetime.fromisoformat(best["kickoff"])
-    return best, (9 if ko < base + timedelta(hours=16) else 13)
+    return best, 13
 
 
 def _topic(g: dict) -> str:
@@ -1055,8 +1080,15 @@ def _pv_text(slot: int, games: list[dict]) -> str:
     """첫 줄은 가장 팽팽한 경기로 질문, 태그는 주제 하나."""
     g = min(games, key=lambda x: abs((x["odds"].get("H") or 9) - (x["odds"].get("A") or 9)))
     o = g["odds"]
-    return (f"{g['home']} vs {g['away']}, {g['kickoff'][11:16]} 시작\n"
-            f"배당 {o.get('H', 0):.2f} / {o.get('A', 0):.2f}{'로 팽팽해요' if abs((o.get('H') or 9) - (o.get('A') or 9)) < 0.6 else ''}. 어느 쪽이세요?\n{_topic(g)}")
+    tight = abs((o.get("H") or 9) - (o.get("A") or 9)) < 0.6
+    hm, aw, t = g["home"], g["away"], g["kickoff"][11:16]
+    body = _vary([
+        f"{hm} vs {aw}, {t} 시작\n배당 {o.get('H', 0):.2f} / {o.get('A', 0):.2f}{'로 팽팽해요' if tight else ''}. 어느 쪽이세요?",
+        f"제일 궁금한 경기는 {hm} vs {aw}\n여러분 예상 스코어는요?",
+        f"{t}에 {hm} vs {aw}\n{'배당만 보면 반반인데' if tight else '배당은 한쪽으로 기울었는데'}, 어떻게 보세요?",
+        f"{hm} 홈에서 {aw} 상대\n이 경기 보실 분?",
+    ], slot)
+    return f"{body}\n{_topic(g)}"
 
 
 def prepare_preview(force: bool = False) -> bool:
@@ -1184,7 +1216,7 @@ def reply_poll_result() -> None:
 def due(kind: str) -> bool:
     """이 글이 지금 올라가 있어야 하는데 아직 안 올라갔는가(바로 다시 올릴지 판단).
     kind: analysis(아침·저녁 분석) · result(전날 결과) · kh(노하우). 토큰이 없으면 언제나 False."""
-    if not os.getenv("THREADS_TOKEN", "").strip():
+    if not os.getenv("THREADS_TOKEN", "").strip() or kind in PAUSED:
         return False
     st = read_json(STATE, {}) or {}
     posted = st.get("posted") or []
