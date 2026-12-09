@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% block title %}{{ t.q }} · {{ t.ran }}? 베트맨 기록으로 본 숫자 | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ t.lead[:150] }}{% endblock %}
 {% block main %}
@@ -18,6 +19,7 @@
     <tbody>{% for r in rows %}<tr>{% for c in r %}{% if loop.first %}<th><b>{{ c }}</b></th>{% else %}<td><span class="fx-v">{{ c }}</span></td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
   </table></div>
   {% endif %}
+{{ _ad('gl-mid') }}
   <h2 class="sub">자주 묻는 질문</h2>
   <div class="gl-faq">{% for q, a in t.faq %}<div><b>{{ q }}</b><p>{{ a }}</p></div>{% endfor %}</div>
   <h2 class="sub">같이 보면 좋은 것</h2>

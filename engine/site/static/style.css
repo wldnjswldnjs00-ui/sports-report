@@ -1492,3 +1492,8 @@ main { padding-bottom: 72px; }
 .combo-legs li.is-started { opacity: .7; }
 .leg-live { font-size: 10.5px; font-weight: 700; color: var(--ink-2); background: var(--card-2); border: 1px solid var(--line); border-radius: 999px; padding: 1px 6px; white-space: nowrap; }
 .combo-add[hidden] { display: none; }
+
+/* 애드센스: 광고가 안 채워지면 칸째 숨김, 레이아웃이 밀리지 않게 최소 높이 */
+.ad ins.adsbygoogle { min-height: 90px; }
+.ad:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
+.wrap .ad, article .ad { padding: 0; margin: 28px 0 0; }

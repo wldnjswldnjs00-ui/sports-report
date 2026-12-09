@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% block title %}{{ a.title }} | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ a.meta_desc or a.lead }}{% endblock %}
 {% block main %}
@@ -15,6 +16,7 @@
   <p class="fine kh-note">숫자는 베트맨 공식 결과, 유럽 축구 공개 기록(football-data.co.uk), 미국 프로농구·야구 공개 기록으로 계산했으며 경기가 쌓일 때마다 자동으로 다시 계산됩니다. 과거 기록은 앞으로의 결과를 보장하지 않습니다. <a href="/method/">분석 방법</a></p>
 </article>
 {% if rel %}
+{{ _ad('kh-end') }}
 <section class="wrap block">
   <h2 class="sub">함께 보면 좋은 글</h2>
   <ul class="kh-list">

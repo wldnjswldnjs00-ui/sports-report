@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% block title %}경기 분석 · 배당 말고 경기 내용으로 본 오늘 경기 | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}오늘 프로토 승부식 경기마다 득실로 본 실제 전력, 접전 운, 최근 흐름, 연전, 예상 합계를 자동으로 정리합니다. 매 갱신마다 다시 계산합니다.{% endblock %}
 {% macro fseq(t) %}{% if t and t.form %}<span class="fseq">{% for c in t.form[:5] %}<i class="r{{ c }}">{{ {'W': '승', 'D': '무', 'L': '패'}[c] }}</i>{% endfor %}</span>{% endif %}{% endmacro %}
@@ -41,6 +42,7 @@
 </section>
 {% for sec in sections %}{{ day(sec) }}{% else %}<section class="wrap block"><p class="none">분석할 경기가 아직 없습니다. 발매가 시작되면 바로 채워집니다.</p></section>{% endfor %}
 </div>
+{{ _ad('an-end') }}
 <section class="wrap block">
   <details class="rule">
     <summary>각 항목은 무엇을 보나요</summary>

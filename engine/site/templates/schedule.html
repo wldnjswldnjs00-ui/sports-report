@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% set kw = sc.kw %}
 {% block title %}{{ kw }} (한국 시간) · 오늘·내일 {{ sc.short }} 경기 시간과 분석 | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ kw }}을 한국 시간으로 정리했습니다. {% if sc.n %}앞으로 {{ sc.days|length }}일 동안 {{ sc.n }}경기({% for lg, n in sc.leagues[:4] %}{{ lg }} {{ n }}{% if not loop.last %}·{% endif %}{% endfor %}){% else %}다음 경기는 발매되는 대로{% endif %}. 경기마다 확률·예상 스코어 분석을 볼 수 있고 매일 자동으로 갱신됩니다.{% endblock %}
@@ -28,6 +29,7 @@
 </section>
 {% endfor %}
 
+{{ _ad('sc-mid') }}
 <section class="wrap block sc-info">
   <h2>{{ kw }} 보는 법</h2>
   {% if sc.n %}<p>{{ sc.days[0][1] }}부터 {{ sc.days[-1][1] }}까지 열리는 {{ kw }}은 모두 {{ sc.n }}경기이고, 리그별로는 {% for lg, n in sc.leagues %}{{ lg }} {{ n }}경기{% if not loop.last %}, {% endif %}{% endfor %}입니다.</p>{% endif %}

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% block title %}{{ page_title }} | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ page_desc }}{% endblock %}
 {% block main %}
@@ -30,6 +31,7 @@
     <p class="fine">{{ v.a }} 홈 경기 {{ st.ah[1] }}번 중 홈팀 승 {{ st.ah[0] }}번 · {{ v.b }} 홈 경기 {{ st.bh[1] }}번 중 홈팀 승 {{ st.bh[0] }}번</p>
   </section>
 
+{{ _ad('vs-mid') }}
   <section class="block">
     <h2 class="sub">맞대결 기록</h2>
     <div class="tblw"><table class="tbl">

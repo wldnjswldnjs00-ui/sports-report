@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% from "_macros.html" import scoreboard %}
 {% block title %}{% if t.upcoming %}{{ t.name }} 경기 일정 · 다음 경기 분석과 최근 전적 ({{ t.league }}){% else %}{{ t.name }} 경기 분석 · 최근 전적과 배당 기록 ({{ t.league }}){% endif %} | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{% if t.rank %}{{ t.rank[3] }} {{ t.rank[2] }} {{ t.rank[0] }}위. {% endif %}{{ t.name }}({% if nick(t.name) %}{{ nick(t.name) }} · {% endif %}{{ t.league }}) 최근 {{ t.n }}경기 {{ t.w }}승{% if t.d %} {{ t.d }}무{% endif %} {{ t.l }}패. 홈·원정 성적, 정배·역배일 때 승률, 상대 전적, 다가오는 경기 분석.{% endblock %}
@@ -41,6 +42,7 @@
   <p class="fine">정배·역배는 그 경기 베트맨 승패(승무패) 배당이 상대보다 낮았는지(정배) 높았는지(역배)로 나눕니다.</p>
 </section>
 
+{{ _ad('team-mid') }}
 <section class="wrap block">
   <h2 class="sub">최근 경기</h2>
   {% set ns = namespace(any=false) %}{% for x in t.games[:20] %}{% if box_of(x.key) %}{% set ns.any = true %}{% endif %}{% endfor %}

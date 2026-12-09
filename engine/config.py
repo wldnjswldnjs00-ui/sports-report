@@ -28,7 +28,7 @@ THREADS_URL = os.getenv("THREADS_URL", "https://www.threads.net/@sports_report.k
 # 애드센스 게시자 ID. 페이지 소스에 공개되는 값이라 비밀이 아니다(환경 변수로 바꿀 수 있음)
 ADSENSE_CLIENT = os.getenv("ADSENSE_CLIENT", "ca-pub-6870676006996989").strip()
 # 애드센스 디스플레이 광고 단위 ID(숫자). 없으면 페이지 안 광고 칸은 만들지 않고 자동 광고만 쓴다.
-ADSENSE_SLOT = "".join(ch for ch in os.getenv("ADSENSE_SLOT", "") if ch.isdigit())
+ADSENSE_SLOT = "".join(ch for ch in os.getenv("ADSENSE_SLOT", "5121417318") if ch.isdigit())
 # 쿠팡 파트너스 다이나믹 배너(캐러셀 680×140): 배너 코드의 id 숫자와 trackingCode(AF...).
 # 페이지 소스에 공개되는 값이라 비밀이 아니다. 환경 변수로 바꿀 수 있고, 빈 값을 넣으면 끈다.
 # 텐핑 소문박스(공개 설치 코드의 값, 비밀 아님). 캠페인은 텐핑이 알아서 바꿔 보여준다

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
 {% from "_macros.html" import prob_bar, ev_class, result_tag, form_block, oreo_block, review_block %}
 {% block title %}{{ page_title }} | {{ cfg.SITE_NAME }}{% endblock %}
 {% block desc %}{{ page_desc }}{% endblock %}
@@ -37,6 +38,7 @@
   {% set th = team_info(g.sport, g.home) %}{% set ta = team_info(g.sport, g.away) %}
   {% if th and ta %}
   {% set ins = insights(g) %}
+{{ _ad('match-top') }}
   <section class="vs-card" aria-label="두 팀 비교">
     <h2 class="sub">{{ '숫자가 말하는 것' if ins else '두 팀 비교' }}</h2>
     {% if ins %}
@@ -100,6 +102,7 @@
 
   {% set fms = g.markets|select('has_flow')|list %}
   {% if fms %}
+{{ _ad('match-mid') }}
   <section class="block flow-block" data-reveal id="flow">
     <div class="block-head"><h2>배당 흐름</h2><p>처음 발매 배당 대비 몇 % 움직였는지입니다. 선 끝 숫자가 지금 배당이고, 점선은 해외 배당입니다. 아래로 내려간 쪽이 구매가 몰린 쪽입니다.</p></div>
     <div class="flow-grid">
