@@ -1497,3 +1497,5 @@ main { padding-bottom: 72px; }
 .ad ins.adsbygoogle { min-height: 90px; }
 .ad:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
 .wrap .ad, article .ad { padding: 0; margin: 28px 0 0; }
+
+.pl-sc, .gl-table .fx td:last-child { white-space: nowrap; }

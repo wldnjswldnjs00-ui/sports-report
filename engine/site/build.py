@@ -900,6 +900,22 @@ def build() -> None:
              jsonld=_jsonld({"@context": "https://schema.org", "@type": "SportsTeam", "name": t["name"], **({"alternateName": NK.names(t["name"])} if NK.names(t["name"]) else {}), "sport": SPORT_LABEL.get(t["sport"], t["sport"]),
                              "url": config.SITE_URL + t["url"]},
                             _crumbs([("홈", "/"), ("팀별 기록", "/teams/"), (t["name"], t["url"])])))
+    # 해외파 선수 경기 일정(/선수/): 소속팀 경기(발매·지난 기록)로 자동
+    try:
+        from . import players as PL
+        pls = PL.build(tms, match_url)
+        if pls:
+            page("players_index.html", "/선수/", all_players=pls,
+                 jsonld=_jsonld(_crumbs([("홈", "/"), ("해외파 경기 일정", "/선수/")])))
+            for pl in pls:
+                page("player.html", pl["url"], pl=pl, all_players=pls,
+                     lastmod=(pl["next"][0]["kickoff"][:10] if pl["next"] else (pl["recent"][0]["date"] if pl["recent"] else None)),
+                     jsonld=_jsonld({"@context": "https://schema.org", "@type": "Person", "name": pl["name"], "alternateName": pl["en"],
+                                     "jobTitle": "축구 선수", "affiliation": {"@type": "SportsTeam", "name": pl["team"]["name"],
+                                                                         "url": config.SITE_URL + pl["team"]["url"]}},
+                                    _crumbs([("홈", "/"), ("해외파 경기 일정", "/선수/"), (pl["name"] + " 경기 일정", pl["url"])])))
+    except Exception:  # noqa: BLE001
+        log.exception("해외파 선수 페이지 실패(다른 페이지는 계속)")
     # 리그 페이지에 순위표를 붙인다(최근 리포트에 없는 리그도 순위표가 있으면 페이지를 만든다)
     by_key = {PX.lkey(lg["name"]): lg for lg in leagues.values()}
     for lk, tb in tables.items():

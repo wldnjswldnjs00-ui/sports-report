@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ad as _ad %}
+{% set t = pl.team %}{% set nx = pl.next[0] if pl.next else none %}
+{% block title %}{{ pl.name }} 경기 일정 · 다음 경기 시간(한국 시간)과 {{ t.name }} 최근 결과 | {{ cfg.SITE_NAME }}{% endblock %}
+{% block desc %}{{ pl.name }}({{ t.name }}, {{ pl.league }}) 경기 일정을 한국 시간으로 정리했습니다. {% if nx %}다음 경기: {{ nx.kickoff|kdt }} {{ nx.opp }}전({{ '홈' if nx.home else '원정' }}). {% endif %}{{ t.name }} 최근 {{ pl.recent|length }}경기 {{ pl.rec[0] }}승 {{ pl.rec[1] }}무 {{ pl.rec[2] }}패, 경기 분석과 예상 확률.{% endblock %}
+{% block main %}
+<section class="wrap page-head">
+  <nav class="gl-crumb"><a href="/선수/">해외파 경기 일정</a> <span>›</span> {{ pl.league }}</nav>
+  <h1>{{ pl.name }} 경기 일정</h1>
+  <p class="lede">{{ pl.name }}({{ pl.pos }})의 소속팀 <a href="{{ t.url }}">{{ t.name }}</a> 경기를 한국 시간으로 정리합니다. 베트맨에 경기가 발매되면 다음 경기와 분석이 자동으로 올라옵니다.</p>
+</section>
+<section class="wrap block">
+  <h2 class="sub">다음 경기</h2>
+  {% if pl.next %}
+  <ul class="tm-up">
+  {% for u in pl.next %}{% set m = u.m %}{% set a = m.analysis %}
+    <li>
+      <span class="muted">{{ m.kickoff|kdt }} · {{ m.league }} · {{ '홈' if u.home else '원정' }}</span>
+      <b>{{ m.home }} <i>vs</i> {{ m.away }}</b>
+      {% if a and is_pick(a) %}<span><span class="bub on {{ outcome(m, a.pick)|tone }}">{{ outcome(m, a.pick) }}</span> {{ a.pick_prob|pct }} · 배당 {{ m.odds[a.pick]|odds }}</span>{% endif %}
+      {% if u.url %}<a href="{{ u.url }}">경기 분석 보기 →</a>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  {% else %}
+  <p class="none">{{ t.name }}의 다음 경기는 아직 베트맨에 발매되지 않았습니다. 발매되면 이 자리에 경기 시간과 분석이 자동으로 올라옵니다. 그사이 <a href="/schedule/soccer/">해외축구 경기 일정</a>에서 오늘·내일 경기를 볼 수 있습니다.</p>
+  {% endif %}
+</section>
+{{ _ad('player-mid') }}
+{% if pl.recent %}
+<section class="wrap block">
+  <h2 class="sub">{{ t.name }} 최근 경기</h2>
+  <p class="fine">최근 {{ pl.recent|length }}경기 <span class="t-pos">{{ pl.rec[0] }}승</span> <span class="t-draw">{{ pl.rec[1] }}무</span> <span class="t-neg">{{ pl.rec[2] }}패</span>{% if t.avg_for is not none %} · 전체 기록 기준 경기당 {{ t.avg_for }}골 득점, {{ t.avg_against }}골 실점{% endif %}. 베트맨 발매 경기 기준이라 리그 전체 경기와 다를 수 있습니다.</p>
+  <div class="fx-wrap gl-table"><table class="fx">
+    <thead><tr><th>날짜</th><th>상대</th><th>점수</th><th>결과</th></tr></thead>
+    <tbody>{% for g in pl.recent %}<tr><th><b>{{ g.date[5:]|replace('-', '/') }}</b><small>{{ g.league }}</small></th><td>{{ g.opp }} <small class="muted">{{ '홈' if g.home else '원정' }}</small></td><td class="pl-sc"><span class="fx-v">{{ g.me|int }}:{{ g.op|int }}</span></td><td><span class="{{ {'W': 't-pos', 'D': 't-draw', 'L': 't-neg'}[g.res] }}">{{ {'W': '승', 'D': '무', 'L': '패'}[g.res] }}</span></td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endif %}
+<section class="wrap block">
+  <h2 class="sub">자주 묻는 질문</h2>
+  <div class="gl-faq">
+    <div><b>{{ pl.name }} 다음 경기는 언제인가요?</b><p>{% if nx %}{{ nx.kickoff|kdt }}(한국 시간) {{ nx.opp }}전입니다.{% else %}아직 베트맨에 발매되지 않았습니다. 발매되면 이 페이지에 자동으로 올라옵니다.{% endif %}</p></div>
+    <div><b>{{ pl.name }} 소속팀은 어디인가요?</b><p>{{ pl.league }} {{ t.name }}입니다({{ pl.checked.year }}년 {{ pl.checked.month }}월 확인).</p></div>
+    <div><b>경기 시간은 한국 시간인가요?</b><p>네, 모든 경기 시간은 한국 시간(KST) 기준입니다.</p></div>
+  </div>
+</section>
+<section class="wrap block">
+  <h2 class="sub">다른 선수 경기 일정</h2>
+  <p class="tm-links"><a class="chip" href="{{ t.url }}">{{ t.name }} 팀 기록</a>{% for x in all_players if x.slug != pl.slug %}<a class="chip" href="{{ x.url }}">{{ x.name }}</a>{% endfor %}</p>
+</section>
+{% endblock %}

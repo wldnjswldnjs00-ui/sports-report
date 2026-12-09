@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}해외파 경기 일정 · 이강인·김민재·손흥민·황희찬 다음 경기(한국 시간) | {{ cfg.SITE_NAME }}{% endblock %}
+{% block desc %}이강인, 김민재, 손흥민, 황희찬, 이재성, 설영우, 황인범, 오현규, 조규성 등 해외파 선수 소속팀 경기 일정을 한국 시간으로 정리했습니다. 다음 경기와 경기 분석이 자동으로 올라옵니다.{% endblock %}
+{% block main %}
+<section class="wrap page-head">
+  <p class="kicker">KOREAN PLAYERS</p><h1>해외파 경기 일정</h1>
+  <p class="lede">해외에서 뛰는 한국 선수들의 소속팀 경기를 한국 시간으로 모았습니다. 베트맨에 경기가 발매되면 자동으로 올라옵니다.</p>
+</section>
+<section class="wrap block">
+  <div class="gl-grid">{% for x in all_players %}{% set nx = x.next[0] if x.next else none %}
+    <a class="gl-card" href="{{ x.url }}">
+      <span class="gl-term">{{ x.name }}</span>
+      {% if nx %}<span class="gl-kpi">다음 경기</span>{% endif %}
+      <span class="gl-short">{{ x.team.name }} · {{ x.league }}</span>
+      <span class="gl-short">{% if nx %}{{ nx.m.kickoff|kdt }} {{ nx.opp }}전{% else %}최근 {{ x.recent|length }}경기 {{ x.rec[0] }}승 {{ x.rec[1] }}무 {{ x.rec[2] }}패{% endif %}</span>
+    </a>{% endfor %}
+  </div>
+</section>
+{% endblock %}
