@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "generated_at": "2026-12-10T19:01:20+09:00",
- "updated_at": "2026-12-10T19:01:20+09:00",
+ "updated_at": "2026-12-10T22:01:25+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.11,
  "demo": false,
@@ -38,12 +38,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3501,
-     "H": 0.6499
+     "H": 0.6499,
+     "A": 0.3501
     },
     "h2h_odds": {
-     "A": 2.84,
-     "H": 1.53
+     "H": 1.53,
+     "A": 2.84
     },
     "spread": [
      -5.0,
@@ -56,8 +56,8 @@
    },
    "ref_event": "0127f11f2b5ec6f56a381eb4782930f2",
    "ref_odds": {
-    "A": 2.84,
-    "H": 1.53
+    "H": 1.53,
+    "A": 2.84
    },
    "ref_kind": "직접",
    "analysis": {
@@ -70,8 +70,8 @@
      "A": 0.2872
     },
     "p_ref": {
-     "A": 0.3501,
-     "H": 0.6499
+     "H": 0.6499,
+     "A": 0.3501
     },
     "p_elo": {
      "H": 0.6403,
@@ -118,12 +118,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 2.84,
-     "H": 1.53
+     "H": 1.53,
+     "A": 2.84
     },
     "x_odds": {
-     "A": 2.84,
-     "H": 1.53
+     "H": 1.53,
+     "A": 2.84
     },
     "x_kind": "직접",
     "elo": {
@@ -381,12 +381,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3501,
-     "H": 0.6499
+     "H": 0.6499,
+     "A": 0.3501
     },
     "h2h_odds": {
-     "A": 2.84,
-     "H": 1.53
+     "H": 1.53,
+     "A": 2.84
     },
     "spread": [
      -5.0,
@@ -712,12 +712,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3501,
-     "H": 0.6499
+     "H": 0.6499,
+     "A": 0.3501
     },
     "h2h_odds": {
-     "A": 2.84,
-     "H": 1.53
+     "H": 1.53,
+     "A": 2.84
     },
     "spread": [
      -5.0,
@@ -1043,12 +1043,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.634,
-     "H": 0.366
+     "H": 0.366,
+     "A": 0.634
     },
     "h2h_odds": {
-     "A": 1.57,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.57
     },
     "spread": [
      5.0,
@@ -1061,8 +1061,8 @@
    },
    "ref_event": "9cfc9baa9752f981c0113b26b79b944b",
    "ref_odds": {
-    "A": 1.57,
-    "H": 2.72
+    "H": 2.72,
+    "A": 1.57
    },
    "ref_kind": "직접",
    "analysis": {
@@ -1075,8 +1075,8 @@
      "A": 0.6816
     },
     "p_ref": {
-     "A": 0.634,
-     "H": 0.366
+     "H": 0.366,
+     "A": 0.634
     },
     "p_elo": {
      "H": 0.3238,
@@ -1123,12 +1123,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.57,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.57
     },
     "x_odds": {
-     "A": 1.57,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.57
     },
     "x_kind": "직접",
     "elo": {
@@ -1363,12 +1363,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.634,
-     "H": 0.366
+     "H": 0.366,
+     "A": 0.634
     },
     "h2h_odds": {
-     "A": 1.57,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.57
     },
     "spread": [
      5.0,
@@ -1671,12 +1671,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.634,
-     "H": 0.366
+     "H": 0.366,
+     "A": 0.634
     },
     "h2h_odds": {
-     "A": 1.57,
-     "H": 2.72
+     "H": 2.72,
+     "A": 1.57
     },
     "spread": [
      5.0,
@@ -1979,12 +1979,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.2582,
-     "H": 0.7418
+     "H": 0.7418,
+     "A": 0.2582
     },
     "h2h_odds": {
-     "A": 3.85,
-     "H": 1.34
+     "H": 1.34,
+     "A": 3.85
     },
     "spread": [
      -8.0,
@@ -1997,8 +1997,8 @@
    },
    "ref_event": "08522dc3db2b639b91f104d6bfb17fc4",
    "ref_odds": {
-    "A": 3.85,
-    "H": 1.34
+    "H": 1.34,
+    "A": 3.85
    },
    "ref_kind": "직접",
    "analysis": {
@@ -2011,8 +2011,8 @@
      "A": 0.1915
     },
     "p_ref": {
-     "A": 0.2582,
-     "H": 0.7418
+     "H": 0.7418,
+     "A": 0.2582
     },
     "p_elo": {
      "H": 0.716,
@@ -2059,12 +2059,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 3.85,
-     "H": 1.34
+     "H": 1.34,
+     "A": 3.85
     },
     "x_odds": {
-     "A": 3.85,
-     "H": 1.34
+     "H": 1.34,
+     "A": 3.85
     },
     "x_kind": "직접",
     "elo": {
@@ -2299,12 +2299,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.2582,
-     "H": 0.7418
+     "H": 0.7418,
+     "A": 0.2582
     },
     "h2h_odds": {
-     "A": 3.85,
-     "H": 1.34
+     "H": 1.34,
+     "A": 3.85
     },
     "spread": [
      -8.0,
@@ -2607,12 +2607,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.2582,
-     "H": 0.7418
+     "H": 0.7418,
+     "A": 0.2582
     },
     "h2h_odds": {
-     "A": 3.85,
-     "H": 1.34
+     "H": 1.34,
+     "A": 3.85
     },
     "spread": [
      -8.0,
@@ -2915,12 +2915,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.6404,
-     "H": 0.3596
+     "H": 0.3596,
+     "A": 0.6404
     },
     "h2h_odds": {
-     "A": 1.55,
-     "H": 2.76
+     "H": 2.76,
+     "A": 1.55
     },
     "spread": [
      4.5,
@@ -2933,8 +2933,8 @@
    },
    "ref_event": "97c753cd144d320869fe16855811442c",
    "ref_odds": {
-    "A": 1.55,
-    "H": 2.76
+    "H": 2.76,
+    "A": 1.55
    },
    "ref_kind": "직접",
    "analysis": {
@@ -2947,8 +2947,8 @@
      "A": 0.6416
     },
     "p_ref": {
-     "A": 0.6404,
-     "H": 0.3596
+     "H": 0.3596,
+     "A": 0.6404
     },
     "p_elo": {
      "H": 0.5022,
@@ -2995,12 +2995,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.55,
-     "H": 2.76
+     "H": 2.76,
+     "A": 1.55
     },
     "x_odds": {
-     "A": 1.55,
-     "H": 2.76
+     "H": 2.76,
+     "A": 1.55
     },
     "x_kind": "직접",
     "elo": {
@@ -3253,12 +3253,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.6404,
-     "H": 0.3596
+     "H": 0.3596,
+     "A": 0.6404
     },
     "h2h_odds": {
-     "A": 1.55,
-     "H": 2.76
+     "H": 2.76,
+     "A": 1.55
     },
     "spread": [
      4.5,
@@ -3579,12 +3579,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.6404,
-     "H": 0.3596
+     "H": 0.3596,
+     "A": 0.6404
     },
     "h2h_odds": {
-     "A": 1.55,
-     "H": 2.76
+     "H": 2.76,
+     "A": 1.55
     },
     "spread": [
      4.5,
@@ -3905,12 +3905,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.4912,
-     "H": 0.5088
+     "H": 0.5088,
+     "A": 0.4912
     },
     "h2h_odds": {
-     "A": 2.02,
-     "H": 1.95
+     "H": 1.95,
+     "A": 2.02
     },
     "spread": [
      -1.0,
@@ -3923,8 +3923,8 @@
    },
    "ref_event": "b7805ab7469f9b223ebcc6617187b894",
    "ref_odds": {
-    "A": 2.02,
-    "H": 1.95
+    "H": 1.95,
+    "A": 2.02
    },
    "ref_kind": "직접",
    "analysis": {
@@ -3937,8 +3937,8 @@
      "A": 0.5072
     },
     "p_ref": {
-     "A": 0.4912,
-     "H": 0.5088
+     "H": 0.5088,
+     "A": 0.4912
     },
     "p_elo": {
      "H": 0.6742,
@@ -3987,12 +3987,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 2.02,
-     "H": 1.95
+     "H": 1.95,
+     "A": 2.02
     },
     "x_odds": {
-     "A": 2.02,
-     "H": 1.95
+     "H": 1.95,
+     "A": 2.02
     },
     "x_kind": "직접",
     "elo": {
@@ -4245,12 +4245,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.4912,
-     "H": 0.5088
+     "H": 0.5088,
+     "A": 0.4912
     },
     "h2h_odds": {
-     "A": 2.02,
-     "H": 1.95
+     "H": 1.95,
+     "A": 2.02
     },
     "spread": [
      -1.0,
@@ -4569,12 +4569,12 @@
    "single": false,
    "x": {
     "h2h": {
-     "A": 0.4912,
-     "H": 0.5088
+     "H": 0.5088,
+     "A": 0.4912
     },
     "h2h_odds": {
-     "A": 2.02,
-     "H": 1.95
+     "H": 1.95,
+     "A": 2.02
     },
     "spread": [
      -1.0,
@@ -4895,12 +4895,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.46,
-     "H": 0.54
+     "H": 0.54,
+     "A": 0.46
     },
     "h2h_odds": {
-     "A": 2.16,
-     "H": 1.84
+     "H": 1.84,
+     "A": 2.16
     },
     "spread": [
      -2.0,
@@ -4913,8 +4913,8 @@
    },
    "ref_event": "8f37fc98874409376b3906a21cdd96fe",
    "ref_odds": {
-    "A": 2.16,
-    "H": 1.84
+    "H": 1.84,
+    "A": 2.16
    },
    "ref_kind": "직접",
    "analysis": {
@@ -4927,8 +4927,8 @@
      "A": 0.4535
     },
     "p_ref": {
-     "A": 0.46,
-     "H": 0.54
+     "H": 0.54,
+     "A": 0.46
     },
     "p_elo": {
      "H": 0.7513,
@@ -4975,12 +4975,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 2.16,
-     "H": 1.84
+     "H": 1.84,
+     "A": 2.16
     },
     "x_odds": {
-     "A": 2.16,
-     "H": 1.84
+     "H": 1.84,
+     "A": 2.16
     },
     "x_kind": "직접",
     "elo": {
@@ -5238,12 +5238,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.46,
-     "H": 0.54
+     "H": 0.54,
+     "A": 0.46
     },
     "h2h_odds": {
-     "A": 2.16,
-     "H": 1.84
+     "H": 1.84,
+     "A": 2.16
     },
     "spread": [
      -2.0,
@@ -5596,12 +5596,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.46,
-     "H": 0.54
+     "H": 0.54,
+     "A": 0.46
     },
     "h2h_odds": {
-     "A": 2.16,
-     "H": 1.84
+     "H": 1.84,
+     "A": 2.16
     },
     "spread": [
      -2.0,
@@ -5927,12 +5927,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.4874,
-     "H": 0.5126
+     "H": 0.5126,
+     "A": 0.4874
     },
     "h2h_odds": {
-     "A": 2.04,
-     "H": 1.94
+     "H": 1.94,
+     "A": 2.04
     },
     "spread": [
      -1.0,
@@ -5945,8 +5945,8 @@
    },
    "ref_event": "947a00c94af0d88d060932f54c5feddc",
    "ref_odds": {
-    "A": 2.04,
-    "H": 1.94
+    "H": 1.94,
+    "A": 2.04
    },
    "ref_kind": "직접",
    "analysis": {
@@ -5959,8 +5959,8 @@
      "A": 0.4964
     },
     "p_ref": {
-     "A": 0.4874,
-     "H": 0.5126
+     "H": 0.5126,
+     "A": 0.4874
     },
     "p_elo": {
      "H": 0.5186,
@@ -6009,12 +6009,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 2.04,
-     "H": 1.94
+     "H": 1.94,
+     "A": 2.04
     },
     "x_odds": {
-     "A": 2.04,
-     "H": 1.94
+     "H": 1.94,
+     "A": 2.04
     },
     "x_kind": "직접",
     "elo": {
@@ -6249,12 +6249,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.4874,
-     "H": 0.5126
+     "H": 0.5126,
+     "A": 0.4874
     },
     "h2h_odds": {
-     "A": 2.04,
-     "H": 1.94
+     "H": 1.94,
+     "A": 2.04
     },
     "spread": [
      -1.0,
@@ -6557,12 +6557,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.4874,
-     "H": 0.5126
+     "H": 0.5126,
+     "A": 0.4874
     },
     "h2h_odds": {
-     "A": 2.04,
-     "H": 1.94
+     "H": 1.94,
+     "A": 2.04
     },
     "spread": [
      -1.0,
@@ -6865,12 +6865,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7038,
-     "H": 0.2962
+     "H": 0.2962,
+     "A": 0.7038
     },
     "h2h_odds": {
-     "A": 1.41,
-     "H": 3.35
+     "H": 3.35,
+     "A": 1.41
     },
     "spread": [
      6.5,
@@ -6883,8 +6883,8 @@
    },
    "ref_event": "90fc937b955e4c01e41b871f73b867df",
    "ref_odds": {
-    "A": 1.41,
-    "H": 3.35
+    "H": 3.35,
+    "A": 1.41
    },
    "ref_kind": "직접",
    "analysis": {
@@ -6897,8 +6897,8 @@
      "A": 0.7614
     },
     "p_ref": {
-     "A": 0.7038,
-     "H": 0.2962
+     "H": 0.2962,
+     "A": 0.7038
     },
     "p_elo": {
      "H": 0.4934,
@@ -6945,12 +6945,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.41,
-     "H": 3.35
+     "H": 3.35,
+     "A": 1.41
     },
     "x_odds": {
-     "A": 1.41,
-     "H": 3.35
+     "H": 3.35,
+     "A": 1.41
     },
     "x_kind": "직접",
     "elo": {
@@ -7208,12 +7208,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7038,
-     "H": 0.2962
+     "H": 0.2962,
+     "A": 0.7038
     },
     "h2h_odds": {
-     "A": 1.41,
-     "H": 3.35
+     "H": 3.35,
+     "A": 1.41
     },
     "spread": [
      6.5,
@@ -7539,12 +7539,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7038,
-     "H": 0.2962
+     "H": 0.2962,
+     "A": 0.7038
     },
     "h2h_odds": {
-     "A": 1.41,
-     "H": 3.35
+     "H": 3.35,
+     "A": 1.41
     },
     "spread": [
      6.5,
@@ -7870,12 +7870,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5854,
-     "H": 0.4146
+     "H": 0.4146,
+     "A": 0.5854
     },
     "h2h_odds": {
-     "A": 1.7,
-     "H": 2.4
+     "H": 2.4,
+     "A": 1.7
     },
     "spread": [
      3.0,
@@ -7888,8 +7888,8 @@
    },
    "ref_event": "88c22bc043ecfdd25c812ef826078964",
    "ref_odds": {
-    "A": 1.7,
-    "H": 2.4
+    "H": 2.4,
+    "A": 1.7
    },
    "ref_kind": "직접",
    "analysis": {
@@ -7902,8 +7902,8 @@
      "A": 0.5639
     },
     "p_ref": {
-     "A": 0.5854,
-     "H": 0.4146
+     "H": 0.4146,
+     "A": 0.5854
     },
     "p_elo": {
      "H": 0.5377,
@@ -7950,12 +7950,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.7,
-     "H": 2.4
+     "H": 2.4,
+     "A": 1.7
     },
     "x_odds": {
-     "A": 1.7,
-     "H": 2.4
+     "H": 2.4,
+     "A": 1.7
     },
     "x_kind": "직접",
     "elo": {
@@ -8223,12 +8223,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5854,
-     "H": 0.4146
+     "H": 0.4146,
+     "A": 0.5854
     },
     "h2h_odds": {
-     "A": 1.7,
-     "H": 2.4
+     "H": 2.4,
+     "A": 1.7
     },
     "spread": [
      3.0,
@@ -8564,12 +8564,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5854,
-     "H": 0.4146
+     "H": 0.4146,
+     "A": 0.5854
     },
     "h2h_odds": {
-     "A": 1.7,
-     "H": 2.4
+     "H": 2.4,
+     "A": 1.7
     },
     "spread": [
      3.0,
@@ -8905,12 +8905,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5025,
-     "H": 0.4975
+     "H": 0.4975,
+     "A": 0.5025
     },
     "h2h_odds": {
-     "A": 1.98,
-     "H": 2.0
+     "H": 2.0,
+     "A": 1.98
     },
     "spread": [
      1.5,
@@ -8923,8 +8923,8 @@
    },
    "ref_event": "082229b34046755cce9df8b6652744d5",
    "ref_odds": {
-    "A": 1.98,
-    "H": 2.0
+    "H": 2.0,
+    "A": 1.98
    },
    "ref_kind": "직접",
    "analysis": {
@@ -8937,8 +8937,8 @@
      "A": 0.5108
     },
     "p_ref": {
-     "A": 0.5025,
-     "H": 0.4975
+     "H": 0.4975,
+     "A": 0.5025
     },
     "p_elo": {
      "H": 0.5788,
@@ -8987,12 +8987,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.98,
-     "H": 2.0
+     "H": 2.0,
+     "A": 1.98
     },
     "x_odds": {
-     "A": 1.98,
-     "H": 2.0
+     "H": 2.0,
+     "A": 1.98
     },
     "x_kind": "직접",
     "elo": {
@@ -9245,12 +9245,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5025,
-     "H": 0.4975
+     "H": 0.4975,
+     "A": 0.5025
     },
     "h2h_odds": {
-     "A": 1.98,
-     "H": 2.0
+     "H": 2.0,
+     "A": 1.98
     },
     "spread": [
      1.5,
@@ -9598,12 +9598,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.5025,
-     "H": 0.4975
+     "H": 0.4975,
+     "A": 0.5025
     },
     "h2h_odds": {
-     "A": 1.98,
-     "H": 2.0
+     "H": 2.0,
+     "A": 1.98
     },
     "spread": [
      1.5,
@@ -9958,12 +9958,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3202,
-     "H": 0.6798
+     "H": 0.6798,
+     "A": 0.3202
     },
     "h2h_odds": {
-     "A": 3.1,
-     "H": 1.46
+     "H": 1.46,
+     "A": 3.1
     },
     "spread": [
      -6.5,
@@ -9976,8 +9976,8 @@
    },
    "ref_event": "478c873076947541deaa246014de6935",
    "ref_odds": {
-    "A": 3.1,
-    "H": 1.46
+    "H": 1.46,
+    "A": 3.1
    },
    "ref_kind": "직접",
    "analysis": {
@@ -9990,8 +9990,8 @@
      "A": 0.2531
     },
     "p_ref": {
-     "A": 0.3202,
-     "H": 0.6798
+     "H": 0.6798,
+     "A": 0.3202
     },
     "p_elo": {
      "H": 0.8333,
@@ -10038,12 +10038,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 3.1,
-     "H": 1.46
+     "H": 1.46,
+     "A": 3.1
     },
     "x_odds": {
-     "A": 3.1,
-     "H": 1.46
+     "H": 1.46,
+     "A": 3.1
     },
     "x_kind": "직접",
     "elo": {
@@ -10340,12 +10340,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3202,
-     "H": 0.6798
+     "H": 0.6798,
+     "A": 0.3202
     },
     "h2h_odds": {
-     "A": 3.1,
-     "H": 1.46
+     "H": 1.46,
+     "A": 3.1
     },
     "spread": [
      -6.5,
@@ -10710,12 +10710,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.3202,
-     "H": 0.6798
+     "H": 0.6798,
+     "A": 0.3202
     },
     "h2h_odds": {
-     "A": 3.1,
-     "H": 1.46
+     "H": 1.46,
+     "A": 3.1
     },
     "spread": [
      -6.5,
@@ -11073,12 +11073,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7799,
-     "H": 0.2201
+     "H": 0.2201,
+     "A": 0.7799
     },
     "h2h_odds": {
-     "A": 1.27,
-     "H": 4.5
+     "H": 4.5,
+     "A": 1.27
     },
     "spread": [
      9.5,
@@ -11091,8 +11091,8 @@
    },
    "ref_event": "ab300cf206757206cdec046fb0c4c002",
    "ref_odds": {
-    "A": 1.27,
-    "H": 4.5
+    "H": 4.5,
+    "A": 1.27
    },
    "ref_kind": "직접",
    "analysis": {
@@ -11105,8 +11105,8 @@
      "A": 0.9026
     },
     "p_ref": {
-     "A": 0.7799,
-     "H": 0.2201
+     "H": 0.2201,
+     "A": 0.7799
     },
     "p_elo": {
      "H": 0.1819,
@@ -11153,12 +11153,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.27,
-     "H": 4.5
+     "H": 4.5,
+     "A": 1.27
     },
     "x_odds": {
-     "A": 1.27,
-     "H": 4.5
+     "H": 4.5,
+     "A": 1.27
     },
     "x_kind": "직접",
     "elo": {
@@ -11438,12 +11438,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7799,
-     "H": 0.2201
+     "H": 0.2201,
+     "A": 0.7799
     },
     "h2h_odds": {
-     "A": 1.27,
-     "H": 4.5
+     "H": 4.5,
+     "A": 1.27
     },
     "spread": [
      9.5,
@@ -11798,12 +11798,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7799,
-     "H": 0.2201
+     "H": 0.2201,
+     "A": 0.7799
     },
     "h2h_odds": {
-     "A": 1.27,
-     "H": 4.5
+     "H": 4.5,
+     "A": 1.27
     },
     "spread": [
      9.5,
@@ -12124,12 +12124,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7706,
-     "H": 0.2294
+     "H": 0.2294,
+     "A": 0.7706
     },
     "h2h_odds": {
-     "A": 1.28,
-     "H": 4.3
+     "H": 4.3,
+     "A": 1.28
     },
     "spread": [
      9.0,
@@ -12142,8 +12142,8 @@
    },
    "ref_event": "34ff61dda661c447d568b9cfa765c26d",
    "ref_odds": {
-    "A": 1.28,
-    "H": 4.3
+    "H": 4.3,
+    "A": 1.28
    },
    "ref_kind": "직접",
    "analysis": {
@@ -12156,8 +12156,8 @@
      "A": 0.8526
     },
     "p_ref": {
-     "A": 0.7706,
-     "H": 0.2294
+     "H": 0.2294,
+     "A": 0.7706
     },
     "p_elo": {
      "H": 0.2657,
@@ -12204,12 +12204,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "A": 1.28,
-     "H": 4.3
+     "H": 4.3,
+     "A": 1.28
     },
     "x_odds": {
-     "A": 1.28,
-     "H": 4.3
+     "H": 4.3,
+     "A": 1.28
     },
     "x_kind": "직접",
     "elo": {
@@ -12462,12 +12462,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7706,
-     "H": 0.2294
+     "H": 0.2294,
+     "A": 0.7706
     },
     "h2h_odds": {
-     "A": 1.28,
-     "H": 4.3
+     "H": 4.3,
+     "A": 1.28
     },
     "spread": [
      9.0,
@@ -12788,12 +12788,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "A": 0.7706,
-     "H": 0.2294
+     "H": 0.2294,
+     "A": 0.7706
     },
     "h2h_odds": {
-     "A": 1.28,
-     "H": 4.3
+     "H": 4.3,
+     "A": 1.28
     },
     "spread": [
      9.0,
@@ -13115,9 +13115,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3888,
-     "D": 0.2512,
-     "A": 0.36
+     "H": 0.3908,
+     "D": 0.2503,
+     "A": 0.3589
     },
     "p_betman": {
      "H": 0.4041,
@@ -13127,9 +13127,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.3888,
+    "pick_prob": 0.3908,
     "pick_odds": 2.18,
-    "ev": -0.1523,
+    "ev": -0.1481,
     "value_key": "H",
     "value_ev": -0.136,
     "confidence": 55,
@@ -13153,8 +13153,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.375,
-     "n": 112,
+     "hit": 0.3805,
+     "n": 113,
      "imp": 0.3948,
      "group": "그 밖의 리그"
     }
@@ -13167,10 +13167,10 @@
    "oreo": {
     "o1": "애들레이드 유나이티드 승 예측. 다만 39%라 거의 반반이다.",
     "r": "애들레이드 유나이티드는 최근 10경기 2승 7패, 상대는 4승 1패.",
-    "e": "베트맨 배당이 비슷했던 그 밖의 리그 112경기 중 38%가 이렇게 끝났다. 애들레이드 유나이티드 2연패 중.",
+    "e": "베트맨 배당이 비슷했던 그 밖의 리그 113경기 중 38%가 이렇게 끝났다. 애들레이드 유나이티드 2연패 중.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "애들레이드 유나이티드 승 예측. 다만 39%라 거의 반반이다. 애들레이드 유나이티드는 최근 10경기 2승 7패, 상대는 4승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 112경기 중 38%가 이렇게 끝났다. 애들레이드 유나이티드 2연패 중. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "애들레이드 유나이티드 승 예측. 다만 39%라 거의 반반이다. 애들레이드 유나이티드는 최근 10경기 2승 7패, 상대는 4승 1패. 베트맨 배당이 비슷했던 그 밖의 리그 113경기 중 38%가 이렇게 끝났다. 애들레이드 유나이티드 2연패 중. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -13598,8 +13598,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.3932,
-     "U": 0.6068
+     "O": 0.3957,
+     "U": 0.6043
     },
     "p_betman": {
      "O": 0.4049,
@@ -13608,9 +13608,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.6068,
+    "pick_prob": 0.6043,
     "pick_odds": 1.51,
-    "ev": -0.0837,
+    "ev": -0.0875,
     "value_key": "U",
     "value_ev": -0.1172,
     "confidence": 55,
@@ -13632,8 +13632,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.6481,
-     "n": 216,
+     "hit": 0.6409,
+     "n": 220,
      "imp": 0.5758,
      "group": "그 밖의 리그"
     }
@@ -13643,12 +13643,12 @@
     "U": 1.51
    },
    "oreo": {
-    "o1": "기준점 3.5 언더 예측. 다만 61%라 거의 반반이다.",
+    "o1": "기준점 3.5 언더 예측. 다만 60%라 거의 반반이다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
-    "e": "베트맨 배당이 비슷했던 그 밖의 리그 216경기 중 65%가 이렇게 끝났다.",
+    "e": "베트맨 배당이 비슷했던 그 밖의 리그 220경기 중 64%가 이렇게 끝났다.",
     "o2": "확신보다는 비중을 나눠 담을 경기."
    },
-   "narrative": "기준점 3.5 언더 예측. 다만 61%라 거의 반반이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 그 밖의 리그 216경기 중 65%가 이렇게 끝났다. 확신보다는 비중을 나눠 담을 경기.",
+   "narrative": "기준점 3.5 언더 예측. 다만 60%라 거의 반반이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 그 밖의 리그 220경기 중 64%가 이렇게 끝났다. 확신보다는 비중을 나눠 담을 경기.",
    "form": {
     "home": {
      "games": [
@@ -14277,8 +14277,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5609,
-     "U": 0.4391
+     "O": 0.5621,
+     "U": 0.4379
     },
     "p_betman": {
      "O": 0.5676,
@@ -14287,9 +14287,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5609,
+    "pick_prob": 0.5621,
     "pick_odds": 1.57,
-    "ev": -0.1193,
+    "ev": -0.1176,
     "value_key": "O",
     "value_ev": -0.1205,
     "confidence": 55,
@@ -14311,8 +14311,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.5623,
-     "n": 265,
+     "hit": 0.5655,
+     "n": 267,
      "imp": 0.554,
      "group": "그 밖의 리그"
     }
@@ -14324,10 +14324,10 @@
    "oreo": {
     "o1": "기준점 2.5 오버 예측(56%). 박빙이다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
-    "e": "베트맨 배당이 비슷했던 그 밖의 리그 265경기 중 56%가 이렇게 끝났다.",
+    "e": "베트맨 배당이 비슷했던 그 밖의 리그 267경기 중 57%가 이렇게 끝났다.",
     "o2": "한쪽으로 크게 기울지 않아 밸런스형에 어울린다."
    },
-   "narrative": "기준점 2.5 오버 예측(56%). 박빙이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 그 밖의 리그 265경기 중 56%가 이렇게 끝났다. 한쪽으로 크게 기울지 않아 밸런스형에 어울린다.",
+   "narrative": "기준점 2.5 오버 예측(56%). 박빙이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 그 밖의 리그 267경기 중 57%가 이렇게 끝났다. 한쪽으로 크게 기울지 않아 밸런스형에 어울린다.",
    "form": {
     "home": {
      "games": [
@@ -14500,7 +14500,9 @@
       "xo": 1.34,
       "upset_risk": 27,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.17
      },
      {
       "market_id": "betman:G101:260146:8510",
@@ -14526,7 +14528,9 @@
       "xo": 1.27,
       "upset_risk": 22,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.07
      }
     ],
     "size": 2,
@@ -14540,7 +14544,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:H+betman:G101:260146:8510:A",
     "strategy": "safe",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.25
    },
    {
     "legs": [
@@ -14568,7 +14575,9 @@
       "xo": 1.28,
       "upset_risk": 24,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.12
      },
      {
       "market_id": "betman:G101:260146:8478",
@@ -14594,7 +14603,9 @@
       "xo": 1.34,
       "upset_risk": 27,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.17
      }
     ],
     "size": 2,
@@ -14608,7 +14619,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:H+betman:G101:260146:8514:A",
     "strategy": "safe",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.31
    },
    {
     "legs": [
@@ -14636,7 +14650,9 @@
       "xo": 1.28,
       "upset_risk": 24,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.12
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -14662,7 +14678,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 2,
@@ -14676,7 +14694,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8506:H+betman:G101:260146:8514:A",
     "strategy": "safe",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.4
    },
    {
     "legs": [
@@ -14704,7 +14725,9 @@
       "xo": 1.34,
       "upset_risk": 27,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.17
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -14730,7 +14753,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 2,
@@ -14744,7 +14769,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:H+betman:G101:260146:8506:H",
     "strategy": "safe",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.46
    }
   ],
   "single": [
@@ -14774,7 +14802,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      }
     ],
     "size": 1,
@@ -14788,7 +14818,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8520:U",
     "strategy": "single",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.51
    },
    {
     "legs": [
@@ -14816,7 +14849,9 @@
       "xo": 1.7,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.58
      }
     ],
     "size": 1,
@@ -14830,7 +14865,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8498:A",
     "strategy": "single",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.58
    }
   ],
   "balanced": [
@@ -14860,7 +14898,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8474",
@@ -14886,7 +14926,9 @@
       "xo": 1.57,
       "upset_risk": 37,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.35
      },
      {
       "market_id": "betman:G101:260146:8494",
@@ -14912,7 +14954,9 @@
       "xo": 1.41,
       "upset_risk": 32,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.23
      }
     ],
     "size": 3,
@@ -14926,7 +14970,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8474:A+betman:G101:260146:8494:A+betman:G101:260146:8520:U",
     "strategy": "balanced",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 2.51
    },
    {
     "legs": [
@@ -14954,7 +15001,9 @@
       "xo": 1.73,
       "upset_risk": 43,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -14980,7 +15029,9 @@
       "xo": 1.7,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.58
      }
     ],
     "size": 2,
@@ -14994,7 +15045,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8487:H+betman:G101:260146:8498:A",
     "strategy": "balanced",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 2.62
    },
    {
     "legs": [
@@ -15022,7 +15076,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -15048,7 +15104,9 @@
       "xo": 1.55,
       "upset_risk": 38,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.42
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -15074,7 +15132,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 3,
@@ -15088,7 +15148,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:A+betman:G101:260146:8506:H+betman:G101:260146:8542:O",
     "strategy": "balanced",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 2.79
    },
    {
     "legs": [
@@ -15116,7 +15179,9 @@
       "xo": 1.53,
       "upset_risk": 35,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.3
      },
      {
       "market_id": "betman:G101:260146:8474",
@@ -15142,7 +15207,9 @@
       "xo": 1.57,
       "upset_risk": 37,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.35
      },
      {
       "market_id": "betman:G101:260146:8487",
@@ -15168,7 +15235,9 @@
       "xo": 1.73,
       "upset_risk": 43,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      }
     ],
     "size": 3,
@@ -15182,7 +15251,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8294:H+betman:G101:260146:8474:A+betman:G101:260146:8487:H",
     "strategy": "balanced",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 2.91
    },
    {
     "legs": [
@@ -15210,7 +15282,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8294",
@@ -15236,7 +15310,9 @@
       "xo": 1.53,
       "upset_risk": 35,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.3
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -15262,7 +15338,9 @@
       "xo": 1.7,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.58
      }
     ],
     "size": 3,
@@ -15276,7 +15354,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8294:H+betman:G101:260146:8498:A+betman:G101:260146:8520:U",
     "strategy": "balanced",
-    "rank": 5
+    "rank": 5,
+    "result": "pending",
+    "return": null,
+    "total_now": 3.1
    },
    {
     "legs": [
@@ -15304,7 +15385,9 @@
       "xo": 1.57,
       "upset_risk": 37,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.35
      },
      {
       "market_id": "betman:G101:260146:8542",
@@ -15330,7 +15413,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -15356,7 +15441,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      },
      {
       "market_id": "betman:G101:260146:8494",
@@ -15382,7 +15469,9 @@
       "xo": 1.41,
       "upset_risk": 32,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.23
      }
     ],
     "size": 4,
@@ -15396,7 +15485,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8474:A+betman:G101:260146:8494:A+betman:G101:260146:8506:H+betman:G101:260146:8542:O",
     "strategy": "balanced",
-    "rank": 6
+    "rank": 6,
+    "result": "pending",
+    "return": null,
+    "total_now": 3.26
    },
    {
     "legs": [
@@ -15424,7 +15516,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -15450,7 +15544,9 @@
       "xo": 1.55,
       "upset_risk": 38,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.42
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -15476,7 +15572,9 @@
       "xo": 1.7,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.58
      }
     ],
     "size": 3,
@@ -15490,7 +15588,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:A+betman:G101:260146:8498:A+betman:G101:260146:8542:O",
     "strategy": "balanced",
-    "rank": 7
+    "rank": 7,
+    "result": "pending",
+    "return": null,
+    "total_now": 3.52
    },
    {
     "legs": [
@@ -15518,7 +15619,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      },
      {
       "market_id": "betman:G101:260146:8487",
@@ -15544,7 +15647,9 @@
       "xo": 1.73,
       "upset_risk": 43,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -15570,7 +15675,9 @@
       "xo": 1.55,
       "upset_risk": 38,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.42
      }
     ],
     "size": 3,
@@ -15584,7 +15691,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:A+betman:G101:260146:8487:H+betman:G101:260146:8542:O",
     "strategy": "balanced",
-    "rank": 8
+    "rank": 8,
+    "result": "pending",
+    "return": null,
+    "total_now": 3.7
    },
    {
     "legs": [
@@ -15612,7 +15722,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8474",
@@ -15638,7 +15750,9 @@
       "xo": 1.57,
       "upset_risk": 37,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.35
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -15664,7 +15778,9 @@
       "xo": 1.7,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.58
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -15690,7 +15806,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 4,
@@ -15704,7 +15822,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8474:A+betman:G101:260146:8498:A+betman:G101:260146:8506:H+betman:G101:260146:8520:U",
     "strategy": "balanced",
-    "rank": 9
+    "rank": 9,
+    "result": "pending",
+    "return": null,
+    "total_now": 4.03
    },
    {
     "legs": [
@@ -15732,7 +15853,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8487",
@@ -15758,7 +15881,9 @@
       "xo": 1.73,
       "upset_risk": 43,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -15784,7 +15909,9 @@
       "xo": 1.55,
       "upset_risk": 38,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.42
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -15810,7 +15937,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 4,
@@ -15824,7 +15953,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:A+betman:G101:260146:8487:H+betman:G101:260146:8506:H+betman:G101:260146:8520:U",
     "strategy": "balanced",
-    "rank": 10
+    "rank": 10,
+    "result": "pending",
+    "return": null,
+    "total_now": 4.45
    }
   ],
   "aggressive": [
@@ -15854,7 +15986,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -15880,7 +16014,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8490",
@@ -15906,7 +16042,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      }
     ],
     "size": 3,
@@ -15920,7 +16058,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:H+betman:G101:260146:8490:H+betman:G101:260146:8498:H",
     "strategy": "aggressive",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 7.07
    },
    {
     "legs": [
@@ -15948,7 +16089,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -15974,7 +16117,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8479",
@@ -16000,7 +16145,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.69
      }
     ],
     "size": 3,
@@ -16014,7 +16161,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8479:A+betman:G101:260146:8482:H+betman:G101:260146:8498:H",
     "strategy": "aggressive",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 7.38
    },
    {
     "legs": [
@@ -16042,7 +16192,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -16068,7 +16220,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8486",
@@ -16094,7 +16248,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      }
     ],
     "size": 3,
@@ -16108,7 +16264,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8482:H+betman:G101:260146:8486:H+betman:G101:260146:8498:H",
     "strategy": "aggressive",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 7.68
    },
    {
     "legs": [
@@ -16136,7 +16295,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -16162,7 +16323,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      },
      {
       "market_id": "betman:G101:260146:8511",
@@ -16188,7 +16351,9 @@
       "xo": 2.15,
       "upset_risk": 47,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8515",
@@ -16214,7 +16379,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.68
      }
     ],
     "size": 4,
@@ -16228,7 +16395,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8475:A+betman:G101:260146:8490:H+betman:G101:260146:8511:A+betman:G101:260146:8515:H",
     "strategy": "aggressive",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 8.05
    },
    {
     "legs": [
@@ -16256,7 +16426,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.69
      },
      {
       "market_id": "betman:G101:260146:8520",
@@ -16282,7 +16454,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -16308,7 +16482,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      },
      {
       "market_id": "betman:G101:260146:8515",
@@ -16334,7 +16510,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.68
      },
      {
       "market_id": "betman:G101:260146:8542",
@@ -16360,7 +16538,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      }
     ],
     "size": 5,
@@ -16374,7 +16554,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8479:A+betman:G101:260146:8506:H+betman:G101:260146:8515:H+betman:G101:260146:8520:U+betman:G101:260146:8542:O",
     "strategy": "aggressive",
-    "rank": 5
+    "rank": 5,
+    "result": "pending",
+    "return": null,
+    "total_now": 8.41
    },
    {
     "legs": [
@@ -16402,7 +16585,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -16428,7 +16613,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8511",
@@ -16454,7 +16641,9 @@
       "xo": 2.15,
       "upset_risk": 47,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -16480,7 +16669,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      }
     ],
     "size": 4,
@@ -16494,7 +16685,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8299:H+betman:G101:260146:8490:H+betman:G101:260146:8511:A",
     "strategy": "aggressive",
-    "rank": 6
+    "rank": 6,
+    "result": "pending",
+    "return": null,
+    "total_now": 9.02
    },
    {
     "legs": [
@@ -16522,7 +16716,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -16548,7 +16744,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -16574,7 +16772,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8511",
@@ -16600,7 +16800,9 @@
       "xo": 2.15,
       "upset_risk": 47,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      }
     ],
     "size": 4,
@@ -16614,7 +16816,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8299:H+betman:G101:260146:8475:A+betman:G101:260146:8486:H+betman:G101:260146:8511:A",
     "strategy": "aggressive",
-    "rank": 7
+    "rank": 7,
+    "result": "pending",
+    "return": null,
+    "total_now": 9.58
    },
    {
     "legs": [
@@ -16642,7 +16847,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -16668,7 +16875,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -16694,7 +16903,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -16720,7 +16931,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      }
     ],
     "size": 4,
@@ -16734,7 +16947,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8299:H+betman:G101:260146:8486:H+betman:G101:260146:8502:H",
     "strategy": "aggressive",
-    "rank": 8
+    "rank": 8,
+    "result": "pending",
+    "return": null,
+    "total_now": 9.97
    },
    {
     "legs": [
@@ -16762,7 +16978,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.69
      },
      {
       "market_id": "betman:G101:260146:8520",
@@ -16788,7 +17006,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8496",
@@ -16814,7 +17034,9 @@
       "xo": 2.12,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -16840,7 +17062,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8515",
@@ -16866,7 +17090,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.68
      }
     ],
     "size": 5,
@@ -16880,7 +17106,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8479:A+betman:G101:260146:8496:U+betman:G101:260146:8502:H+betman:G101:260146:8515:H+betman:G101:260146:8520:U",
     "strategy": "aggressive",
-    "rank": 9
+    "rank": 9,
+    "result": "pending",
+    "return": null,
+    "total_now": 13.43
    },
    {
     "legs": [
@@ -16908,7 +17137,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -16934,7 +17165,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -16960,7 +17193,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8511",
@@ -16986,7 +17221,9 @@
       "xo": 2.15,
       "upset_risk": 47,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      }
     ],
     "size": 4,
@@ -17000,7 +17237,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8299:H+betman:G101:260146:8482:H+betman:G101:260146:8498:H+betman:G101:260146:8511:A",
     "strategy": "aggressive",
-    "rank": 10
+    "rank": 10,
+    "result": "pending",
+    "return": null,
+    "total_now": 13.97
    },
    {
     "legs": [
@@ -17028,7 +17268,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      },
      {
       "market_id": "betman:G101:260146:8486",
@@ -17054,7 +17296,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -17080,7 +17324,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      },
      {
       "market_id": "betman:G101:260146:8496",
@@ -17106,7 +17352,9 @@
       "xo": 2.12,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -17132,7 +17380,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      }
     ],
     "size": 5,
@@ -17146,7 +17396,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8475:A+betman:G101:260146:8486:H+betman:G101:260146:8490:H+betman:G101:260146:8496:U",
     "strategy": "aggressive",
-    "rank": 11
+    "rank": 11,
+    "result": "pending",
+    "return": null,
+    "total_now": 14.93
    },
    {
     "legs": [
@@ -17174,7 +17427,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      },
      {
       "market_id": "betman:G101:260146:8479",
@@ -17200,7 +17455,9 @@
       "xo": 1.94,
       "upset_risk": 48,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.69
      },
      {
       "market_id": "betman:G101:260146:8496",
@@ -17226,7 +17483,9 @@
       "xo": 2.12,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -17252,7 +17511,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -17278,7 +17539,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      }
     ],
     "size": 5,
@@ -17292,7 +17555,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8475:A+betman:G101:260146:8479:A+betman:G101:260146:8496:U+betman:G101:260146:8502:H",
     "strategy": "aggressive",
-    "rank": 12
+    "rank": 12,
+    "result": "pending",
+    "return": null,
+    "total_now": 15.66
    }
   ],
   "upset": [
@@ -17322,7 +17588,9 @@
       "xo": 2.04,
       "upset_risk": 48,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.75
      },
      {
       "market_id": "betman:G101:260146:8540",
@@ -17348,7 +17616,9 @@
       "xo": 2.85,
       "upset_risk": 54,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.85
      }
     ],
     "size": 2,
@@ -17362,7 +17632,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8298:A+betman:G101:260146:8540:H",
     "strategy": "upset",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 4.99
    },
    {
     "legs": [
@@ -17390,7 +17663,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -17416,7 +17691,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      }
     ],
     "size": 2,
@@ -17430,7 +17707,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8494:H+betman:G101:260146:8502:H",
     "strategy": "upset",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 5.26
    },
    {
     "legs": [
@@ -17458,7 +17738,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -17484,7 +17766,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      }
     ],
     "size": 2,
@@ -17498,7 +17782,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8502:H+betman:G101:260146:8514:H",
     "strategy": "upset",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 6.9
    },
    {
     "legs": [
@@ -17526,7 +17813,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8294",
@@ -17552,7 +17841,9 @@
       "xo": 2.84,
       "upset_risk": 35,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.63
      }
     ],
     "size": 2,
@@ -17566,7 +17857,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8294:A+betman:G101:260146:8494:H",
     "strategy": "upset",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 7.81
    },
    {
     "legs": [
@@ -17594,7 +17888,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      },
      {
       "market_id": "betman:G101:260146:8298",
@@ -17620,7 +17916,9 @@
       "xo": 2.04,
       "upset_risk": 48,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.75
      }
     ],
     "size": 2,
@@ -17634,7 +17932,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8298:A+betman:G101:260146:8510:H",
     "strategy": "upset",
-    "rank": 5
+    "rank": 5,
+    "result": "pending",
+    "return": null,
+    "total_now": 8.14
    },
    {
     "legs": [
@@ -17662,7 +17963,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      },
      {
       "market_id": "betman:G101:260146:8540",
@@ -17688,7 +17991,9 @@
       "xo": 2.85,
       "upset_risk": 54,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.85
      }
     ],
     "size": 2,
@@ -17702,7 +18007,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8514:H+betman:G101:260146:8540:H",
     "strategy": "upset",
-    "rank": 6
+    "rank": 6,
+    "result": "pending",
+    "return": null,
+    "total_now": 11.12
    },
    {
     "legs": [
@@ -17730,7 +18038,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8514",
@@ -17756,7 +18066,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      }
     ],
     "size": 2,
@@ -17770,7 +18082,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8494:H+betman:G101:260146:8514:H",
     "strategy": "upset",
-    "rank": 7
+    "rank": 7,
+    "result": "pending",
+    "return": null,
+    "total_now": 11.58
    },
    {
     "legs": [
@@ -17798,7 +18113,9 @@
       "xo": 3.85,
       "upset_risk": 27,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.39
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -17824,7 +18141,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8294",
@@ -17850,7 +18169,9 @@
       "xo": 2.84,
       "upset_risk": 35,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.63
      }
     ],
     "size": 3,
@@ -17864,7 +18185,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8294:A+betman:G101:260146:8478:A+betman:G101:260146:8482:H",
     "strategy": "upset",
-    "rank": 8
+    "rank": 8,
+    "result": "pending",
+    "return": null,
+    "total_now": 20.06
    },
    {
     "legs": [
@@ -17892,7 +18216,9 @@
       "xo": 3.85,
       "upset_risk": 27,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.39
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -17918,7 +18244,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8510",
@@ -17944,7 +18272,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      }
     ],
     "size": 3,
@@ -17958,7 +18288,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:A+betman:G101:260146:8498:H+betman:G101:260146:8510:H",
     "strategy": "upset",
-    "rank": 9
+    "rank": 9,
+    "result": "pending",
+    "return": null,
+    "total_now": 30.58
    },
    {
     "legs": [
@@ -17986,7 +18319,9 @@
       "xo": 3.85,
       "upset_risk": 27,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.39
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -18012,7 +18347,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8510",
@@ -18038,7 +18375,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      }
     ],
     "size": 3,
@@ -18052,7 +18391,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:A+betman:G101:260146:8482:H+betman:G101:260146:8510:H",
     "strategy": "upset",
-    "rank": 10
+    "rank": 10,
+    "result": "pending",
+    "return": null,
+    "total_now": 35.47
    }
   ],
   "lotto": [
@@ -18082,7 +18424,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -18108,7 +18452,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -18134,7 +18480,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -18160,7 +18508,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8542",
@@ -18186,7 +18536,9 @@
       "xo": 1.57,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.57
      }
     ],
     "size": 5,
@@ -18200,7 +18552,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8299:H+betman:G101:260146:8502:H+betman:G101:260146:8510:H+betman:G101:260146:8542:O",
     "strategy": "lotto",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 41.37
    },
    {
     "legs": [
@@ -18228,7 +18583,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8514",
@@ -18254,7 +18611,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      },
      {
       "market_id": "betman:G101:260146:8490",
@@ -18280,7 +18639,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      },
      {
       "market_id": "betman:G101:260146:8486",
@@ -18306,7 +18667,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -18332,7 +18695,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      }
     ],
     "size": 5,
@@ -18346,7 +18711,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8475:A+betman:G101:260146:8486:H+betman:G101:260146:8490:H+betman:G101:260146:8494:H+betman:G101:260146:8514:H",
     "strategy": "lotto",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 56.14
    },
    {
     "legs": [
@@ -18374,7 +18742,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8514",
@@ -18400,7 +18770,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -18426,7 +18798,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8490",
@@ -18452,7 +18826,9 @@
       "xo": 1.84,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.62
      },
      {
       "market_id": "betman:G101:260146:8486",
@@ -18478,7 +18854,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      }
     ],
     "size": 5,
@@ -18492,7 +18870,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8486:H+betman:G101:260146:8490:H+betman:G101:260146:8494:H+betman:G101:260146:8498:H+betman:G101:260146:8514:H",
     "strategy": "lotto",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 64.07
    },
    {
     "legs": [
@@ -18520,7 +18901,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      },
      {
       "market_id": "betman:G101:260146:8299",
@@ -18546,7 +18929,9 @@
       "xo": 2.09,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.84
      },
      {
       "market_id": "betman:G101:260146:8295",
@@ -18572,7 +18957,9 @@
       "xo": 2.05,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -18598,7 +18985,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      },
      {
       "market_id": "betman:G101:260146:8502",
@@ -18624,7 +19013,9 @@
       "xo": 2.0,
       "upset_risk": 50,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260146:8520",
@@ -18650,7 +19041,9 @@
       "xo": 1.51,
       "upset_risk": 41,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.51
      },
      {
       "market_id": "betman:G101:260146:8506",
@@ -18676,7 +19069,9 @@
       "xo": 1.46,
       "upset_risk": 31,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 7,
@@ -18690,7 +19085,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8295:H+betman:G101:260146:8299:H+betman:G101:260146:8475:A+betman:G101:260146:8502:H+betman:G101:260146:8506:H+betman:G101:260146:8510:H+betman:G101:260146:8520:U",
     "strategy": "lotto",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 84.55
    },
    {
     "legs": [
@@ -18718,7 +19116,9 @@
       "xo": 3.35,
       "upset_risk": 32,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      },
      {
       "market_id": "betman:G101:260146:8514",
@@ -18744,7 +19144,9 @@
       "xo": 4.3,
       "upset_risk": 24,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.9
      },
      {
       "market_id": "betman:G101:260146:8478",
@@ -18770,7 +19172,9 @@
       "xo": 3.85,
       "upset_risk": 27,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.39
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -18796,7 +19200,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -18822,7 +19228,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      }
     ],
     "size": 5,
@@ -18836,7 +19244,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8478:A+betman:G101:260146:8482:H+betman:G101:260146:8494:H+betman:G101:260146:8498:H+betman:G101:260146:8514:H",
     "strategy": "lotto",
-    "rank": 5
+    "rank": 5,
+    "result": "pending",
+    "return": null,
+    "total_now": 171.4
    },
    {
     "legs": [
@@ -18864,7 +19275,9 @@
       "xo": 3.85,
       "upset_risk": 27,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 3.39
      },
      {
       "market_id": "betman:G101:260146:8482",
@@ -18890,7 +19303,9 @@
       "xo": 2.76,
       "upset_risk": 38,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.25
      },
      {
       "market_id": "betman:G101:260146:8498",
@@ -18916,7 +19331,9 @@
       "xo": 2.4,
       "upset_risk": 43,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.94
      },
      {
       "market_id": "betman:G101:260146:8486",
@@ -18942,7 +19359,9 @@
       "xo": 1.95,
       "upset_risk": 47,
       "single": false,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260146:8510",
@@ -18968,7 +19387,9 @@
       "xo": 4.5,
       "upset_risk": 22,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 4.65
      },
      {
       "market_id": "betman:G101:260146:8475",
@@ -18994,7 +19415,9 @@
       "xo": 2.0,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.7
      }
     ],
     "size": 6,
@@ -19008,7 +19431,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260146:8475:A+betman:G101:260146:8478:A+betman:G101:260146:8482:H+betman:G101:260146:8486:H+betman:G101:260146:8498:H+betman:G101:260146:8510:H",
     "strategy": "lotto",
-    "rank": 6
+    "rank": 6,
+    "result": "pending",
+    "return": null,
+    "total_now": 205.87
    }
   ]
  },
@@ -19746,28 +20172,28 @@
    "dog": false
   },
   {
-   "market_id": "betman:G101:260146:8520",
+   "market_id": "betman:G101:260146:8519",
    "match": "2026-12-11|애들레이드 유나이티드|맥아서FC",
    "league": "호주 A리그",
    "sport": "soccer",
    "date": "2026-12-11",
    "home": "애들레이드 유나이티드",
    "away": "맥아서FC",
-   "market": "OU",
-   "line": 3.5,
-   "game_no": 8520,
+   "market": "HANDICAP",
+   "line": -1.0,
+   "game_no": 8519,
    "round": "260146",
    "kickoff": "2026-12-11T17:40+09:00",
-   "outcome": "U",
-   "p": 0.6068,
-   "odds": 1.51,
+   "outcome": "A",
+   "p": 0.6046,
+   "odds": 1.5,
    "x_odds": null,
    "x_kind": null,
-   "ev": -0.08373200000000003,
+   "ev": -0.09309999999999996,
    "confidence": 55,
    "xev": 0.0,
-   "xo": 1.51,
-   "upset_risk": 41,
+   "xo": 1.5,
+   "upset_risk": 38,
    "single": true,
    "dog": false
   }
