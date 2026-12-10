@@ -6,8 +6,8 @@
  "calibration_alpha": 0.11,
  "demo": false,
  "sources": {
-  "betman": "190개 수집",
-  "odds_api": "26개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "190개 마켓",
   "bbook": "164개 마켓",
   "selfcheck": {
@@ -53602,5 +53602,6 @@
   "combos": 44
  },
  "outcomes": {},
- "headline": "오늘 프로토 39경기. 기준 경기는 AFC본머스 홈승(77%). 이후 15경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 39경기. 기준 경기는 AFC본머스 홈승(77%). 이후 15경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-10T13:01:16+09:00"
 }
