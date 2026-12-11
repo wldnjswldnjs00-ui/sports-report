@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-11T13:00:55+09:00",
+ "updated": "2026-12-11T18:00:59+09:00",
  "picks": {
   "all": {
-   "n": 1320,
-   "hit_rate": 0.625,
-   "expected": 0.6603,
-   "brier": 0.2271,
-   "logloss": 0.6455
+   "n": 1324,
+   "hit_rate": 0.6246,
+   "expected": 0.6604,
+   "brier": 0.2274,
+   "logloss": 0.6462
   },
   "30d": {
-   "n": 1320,
-   "hit_rate": 0.625,
-   "expected": 0.6603,
-   "brier": 0.2271,
-   "logloss": 0.6455
+   "n": 1324,
+   "hit_rate": 0.6246,
+   "expected": 0.6604,
+   "brier": 0.2274,
+   "logloss": 0.6462
   }
  },
  "calibration": [
@@ -31,21 +31,21 @@
   },
   {
    "bucket": "50-60%",
-   "n": 1598,
-   "expected": 0.5412,
-   "actual": 0.5394
+   "n": 1610,
+   "expected": 0.5411,
+   "actual": 0.5398
   },
   {
    "bucket": "60-70%",
-   "n": 386,
-   "expected": 0.6432,
-   "actual": 0.5725
+   "n": 387,
+   "expected": 0.6433,
+   "actual": 0.5711
   },
   {
    "bucket": "70-80%",
-   "n": 197,
-   "expected": 0.746,
-   "actual": 0.7208
+   "n": 199,
+   "expected": 0.7462,
+   "actual": 0.7186
   },
   {
    "bucket": "80-90%",
@@ -279,8 +279,8 @@
   },
   {
    "date": "2026-12-11",
-   "n": 7,
-   "hit": 3
+   "n": 11,
+   "hit": 5
   }
  ]
 }
