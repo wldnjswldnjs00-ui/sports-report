@@ -6,8 +6,8 @@
  "calibration_alpha": 0.11,
  "demo": false,
  "sources": {
-  "betman": "323개 수집",
-  "odds_api": "16개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "323개 마켓",
   "bbook": "307개 마켓",
   "selfcheck": {
@@ -94667,7 +94667,8 @@
    "upset_risk": 46,
    "single": true,
    "dog": false,
-   "kelly": 0.0131
+   "kelly": 0.0131,
+   "result": null
   },
   {
    "market_id": "betman:G101:260147:8749",
@@ -94694,7 +94695,8 @@
    "upset_risk": 23,
    "single": true,
    "dog": false,
-   "kelly": 0.0006
+   "kelly": 0.0006,
+   "result": null
   },
   {
    "market_id": "betman:G101:260147:8760",
@@ -94721,7 +94723,8 @@
    "upset_risk": 49,
    "single": true,
    "dog": false,
-   "kelly": 0.0035
+   "kelly": 0.0035,
+   "result": null
   }
  ],
  "upsets": [
@@ -96464,5 +96467,6 @@
   "combos": 49
  },
  "outcomes": {},
- "headline": "오늘 프로토 58경기. 기준 경기는 풀럼 홈승(74%). 이후 35경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 58경기. 기준 경기는 풀럼 홈승(74%). 이후 35경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-12T13:01:17+09:00"
 }
