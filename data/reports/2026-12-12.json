@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "generated_at": "2026-12-11T19:01:22+09:00",
- "updated_at": "2026-12-12T18:01:07+09:00",
+ "updated_at": "2026-12-12T19:01:08+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.1,
  "demo": false,
@@ -65,8 +65,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4643,
-     "A": 0.5357
+     "H": 0.4609,
+     "A": 0.5391
     },
     "p_betman": {
      "H": 0.4623,
@@ -78,9 +78,9 @@
      "A": 0.5116
     },
     "pick": "A",
-    "pick_prob": 0.5357,
+    "pick_prob": 0.5391,
     "pick_odds": 1.64,
-    "ev": -0.1214,
+    "ev": -0.1159,
     "value_key": "H",
     "value_ev": -0.1217,
     "confidence": 55,
@@ -360,8 +360,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5001,
-     "A": 0.4999
+     "H": 0.4959,
+     "A": 0.5041
     },
     "p_betman": {
      "H": 0.518,
@@ -369,10 +369,10 @@
     },
     "p_ref": null,
     "p_elo": null,
-    "pick": "H",
-    "pick_prob": 0.5001,
-    "pick_odds": 1.69,
-    "ev": -0.1549,
+    "pick": "A",
+    "pick_prob": 0.5041,
+    "pick_odds": 1.79,
+    "ev": -0.0977,
     "value_key": "H",
     "value_ev": -0.1273,
     "confidence": 54,
@@ -395,9 +395,9 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.4881,
+     "hit": 0.5119,
      "n": 547,
-     "imp": 0.5144,
+     "imp": 0.4856,
      "group": "농구 전체"
     }
    },
@@ -682,8 +682,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4928,
-     "U": 0.5072
+     "O": 0.4893,
+     "U": 0.5107
     },
     "p_betman": {
      "O": 0.5072,
@@ -692,9 +692,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5072,
+    "pick_prob": 0.5107,
     "pick_odds": 1.76,
-    "ev": -0.1074,
+    "ev": -0.1012,
     "value_key": "O",
     "value_ev": -0.1289,
     "confidence": 54,
@@ -1010,9 +1010,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3907,
-     "D": 0.2675,
-     "A": 0.3418
+     "H": 0.3871,
+     "D": 0.2699,
+     "A": 0.343
     },
     "p_betman": {
      "H": 0.3921,
@@ -1026,9 +1026,9 @@
      "A": 0.3015
     },
     "pick": "H",
-    "pick_prob": 0.3907,
+    "pick_prob": 0.3871,
     "pick_odds": 2.24,
-    "ev": -0.1248,
+    "ev": -0.1328,
     "value_key": "H",
     "value_ev": -0.0938,
     "confidence": 55,
@@ -1351,9 +1351,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.1474,
-     "D": 0.2031,
-     "A": 0.6495
+     "H": 0.141,
+     "D": 0.1997,
+     "A": 0.6593
     },
     "p_betman": {
      "H": 0.1605,
@@ -1363,9 +1363,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.6495,
+    "pick_prob": 0.6593,
     "pick_odds": 1.47,
-    "ev": -0.0453,
+    "ev": -0.0308,
     "value_key": "A",
     "value_ev": -0.1015,
     "confidence": 55,
@@ -1669,8 +1669,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5149,
-     "U": 0.4851
+     "O": 0.5154,
+     "U": 0.4846
     },
     "p_betman": {
      "O": 0.5144,
@@ -1679,9 +1679,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5149,
+    "pick_prob": 0.5154,
     "pick_odds": 1.7,
-    "ev": -0.1247,
+    "ev": -0.1238,
     "value_key": "O",
     "value_ev": -0.1282,
     "confidence": 54,
@@ -1958,9 +1958,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.266,
-     "D": 0.275,
-     "A": 0.459
+     "H": 0.2588,
+     "D": 0.2743,
+     "A": 0.4669
     },
     "p_betman": {
      "H": 0.273,
@@ -1974,9 +1974,9 @@
      "A": 0.4292
     },
     "pick": "A",
-    "pick_prob": 0.459,
+    "pick_prob": 0.4669,
     "pick_odds": 1.99,
-    "ev": -0.0866,
+    "ev": -0.0709,
     "value_key": "H",
     "value_ev": -0.1112,
     "confidence": 55,
@@ -2260,9 +2260,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.5362,
-     "D": 0.2856,
-     "A": 0.1782
+     "H": 0.5309,
+     "D": 0.2973,
+     "A": 0.1718
     },
     "p_betman": {
      "H": 0.5703,
@@ -2272,9 +2272,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5362,
+    "pick_prob": 0.5309,
     "pick_odds": 1.61,
-    "ev": -0.1368,
+    "ev": -0.1452,
     "value_key": "H",
     "value_ev": -0.1085,
     "confidence": 55,
@@ -2551,8 +2551,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.438,
-     "U": 0.562
+     "O": 0.4438,
+     "U": 0.5562
     },
     "p_betman": {
      "O": 0.4049,
@@ -2561,9 +2561,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.562,
+    "pick_prob": 0.5562,
     "pick_odds": 1.51,
-    "ev": -0.1514,
+    "ev": -0.1601,
     "value_key": "U",
     "value_ev": -0.1172,
     "confidence": 55,
@@ -2839,9 +2839,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.3942,
-     "D": 0.2876,
-     "A": 0.3182
+     "H": 0.4006,
+     "D": 0.2952,
+     "A": 0.3043
     },
     "p_betman": {
      "H": 0.3879,
@@ -2855,9 +2855,9 @@
      "A": 0.392
     },
     "pick": "H",
-    "pick_prob": 0.3942,
+    "pick_prob": 0.4006,
     "pick_odds": 2.26,
-    "ev": -0.1091,
+    "ev": -0.0947,
     "value_key": "D",
     "value_ev": -0.1225,
     "confidence": 55,
@@ -3141,9 +3141,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.1838,
-     "D": 0.2359,
-     "A": 0.5802
+     "H": 0.1853,
+     "D": 0.2434,
+     "A": 0.5712
     },
     "p_betman": {
      "H": 0.1662,
@@ -3153,9 +3153,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5802,
+    "pick_prob": 0.5712,
     "pick_odds": 1.46,
-    "ev": -0.1528,
+    "ev": -0.166,
     "value_key": "A",
     "value_ev": -0.1015,
     "confidence": 55,
@@ -3432,8 +3432,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5607,
-     "U": 0.4393
+     "O": 0.5546,
+     "U": 0.4454
     },
     "p_betman": {
      "O": 0.5951,
@@ -3442,9 +3442,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5607,
+    "pick_prob": 0.5546,
     "pick_odds": 1.51,
-    "ev": -0.1534,
+    "ev": -0.1626,
     "value_key": "O",
     "value_ev": -0.1172,
     "confidence": 55,
@@ -3759,9 +3759,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2584,
-     "D": 0.2656,
-     "A": 0.4761
+     "H": 0.2535,
+     "D": 0.2678,
+     "A": 0.4788
     },
     "p_betman": {
      "H": 0.2624,
@@ -3775,9 +3775,9 @@
      "A": 0.5107
     },
     "pick": "A",
-    "pick_prob": 0.4761,
+    "pick_prob": 0.4788,
     "pick_odds": 1.91,
-    "ev": -0.0907,
+    "ev": -0.0855,
     "value_key": "A",
     "value_ev": -0.1089,
     "confidence": 55,
@@ -4100,9 +4100,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5268,
-     "D": 0.286,
-     "A": 0.1872
+     "H": 0.5241,
+     "D": 0.2976,
+     "A": 0.1783
     },
     "p_betman": {
      "H": 0.5509,
@@ -4112,9 +4112,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5268,
+    "pick_prob": 0.5241,
     "pick_odds": 1.66,
-    "ev": -0.1255,
+    "ev": -0.13,
     "value_key": "H",
     "value_ev": -0.1108,
     "confidence": 55,
@@ -4419,8 +4419,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4483,
-     "U": 0.5517
+     "O": 0.4505,
+     "U": 0.5495
     },
     "p_betman": {
      "O": 0.4324,
@@ -4429,9 +4429,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5517,
+    "pick_prob": 0.5495,
     "pick_odds": 1.57,
-    "ev": -0.1338,
+    "ev": -0.1372,
     "value_key": "U",
     "value_ev": -0.1205,
     "confidence": 55,
@@ -4738,9 +4738,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2507,
-     "D": 0.258,
-     "A": 0.4913
+     "H": 0.2482,
+     "D": 0.2625,
+     "A": 0.4893
     },
     "p_betman": {
      "H": 0.2384,
@@ -4754,9 +4754,9 @@
      "A": 0.5152
     },
     "pick": "A",
-    "pick_prob": 0.4913,
+    "pick_prob": 0.4893,
     "pick_odds": 1.75,
-    "ev": -0.1403,
+    "ev": -0.1437,
     "value_key": "H",
     "value_ev": -0.1176,
     "confidence": 55,
@@ -5053,9 +5053,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4564,
-     "D": 0.2614,
-     "A": 0.2822
+     "H": 0.4457,
+     "D": 0.264,
+     "A": 0.2904
     },
     "p_betman": {
      "H": 0.4999,
@@ -5065,9 +5065,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4564,
+    "pick_prob": 0.4457,
     "pick_odds": 1.81,
-    "ev": -0.1739,
+    "ev": -0.1933,
     "value_key": "H",
     "value_ev": -0.1162,
     "confidence": 55,
@@ -5355,8 +5355,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5349,
-     "U": 0.4651
+     "O": 0.5405,
+     "U": 0.4595
     },
     "p_betman": {
      "O": 0.5144,
@@ -5365,9 +5365,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5349,
+    "pick_prob": 0.5405,
     "pick_odds": 1.7,
-    "ev": -0.0907,
+    "ev": -0.0811,
     "value_key": "O",
     "value_ev": -0.1282,
     "confidence": 54,
@@ -5626,9 +5626,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.2813,
-     "D": 0.2633,
-     "A": 0.4553
+     "H": 0.2694,
+     "D": 0.2662,
+     "A": 0.4643
     },
     "p_betman": {
      "H": 0.289,
@@ -5642,9 +5642,9 @@
      "A": 0.3358
     },
     "pick": "A",
-    "pick_prob": 0.4553,
+    "pick_prob": 0.4643,
     "pick_odds": 1.88,
-    "ev": -0.144,
+    "ev": -0.1271,
     "value_key": "H",
     "value_ev": -0.0631,
     "confidence": 55,
@@ -5928,9 +5928,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.5235,
-     "D": 0.2769,
-     "A": 0.1997
+     "H": 0.5217,
+     "D": 0.291,
+     "A": 0.1873
     },
     "p_betman": {
      "H": 0.5439,
@@ -5940,9 +5940,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5235,
+    "pick_prob": 0.5217,
     "pick_odds": 1.68,
-    "ev": -0.1206,
+    "ev": -0.1235,
     "value_key": "H",
     "value_ev": -0.111,
     "confidence": 55,
@@ -6247,8 +6247,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5626,
-     "U": 0.4374
+     "O": 0.5558,
+     "U": 0.4442
     },
     "p_betman": {
      "O": 0.6001,
@@ -6257,9 +6257,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5626,
+    "pick_prob": 0.5558,
     "pick_odds": 1.5,
-    "ev": -0.1561,
+    "ev": -0.1663,
     "value_key": "O",
     "value_ev": -0.1164,
     "confidence": 55,
@@ -6566,9 +6566,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4354,
-     "D": 0.2887,
-     "A": 0.2759
+     "H": 0.4395,
+     "D": 0.2988,
+     "A": 0.2617
     },
     "p_betman": {
      "H": 0.4149,
@@ -6582,9 +6582,9 @@
      "A": 0.3007
     },
     "pick": "H",
-    "pick_prob": 0.4354,
+    "pick_prob": 0.4395,
     "pick_odds": 2.13,
-    "ev": -0.0726,
+    "ev": -0.0639,
     "value_key": "H",
     "value_ev": -0.1067,
     "confidence": 55,
@@ -6900,8 +6900,8 @@
    "analysis": {
     "p": {
      "H": 0.1931,
-     "D": 0.2134,
-     "A": 0.5935
+     "D": 0.2124,
+     "A": 0.5946
     },
     "p_betman": {
      "H": 0.1825,
@@ -6911,9 +6911,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5935,
+    "pick_prob": 0.5946,
     "pick_odds": 1.52,
-    "ev": -0.0979,
+    "ev": -0.0963,
     "value_key": "A",
     "value_ev": -0.104,
     "confidence": 55,
@@ -7190,8 +7190,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5555,
-     "U": 0.4445
+     "O": 0.5512,
+     "U": 0.4488
     },
     "p_betman": {
      "O": 0.5814,
@@ -7200,9 +7200,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5555,
+    "pick_prob": 0.5512,
     "pick_odds": 1.54,
-    "ev": -0.1445,
+    "ev": -0.1512,
     "value_key": "O",
     "value_ev": -0.1185,
     "confidence": 55,
@@ -7478,9 +7478,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4466,
-     "D": 0.2525,
-     "A": 0.3008
+     "H": 0.4493,
+     "D": 0.2506,
+     "A": 0.3001
     },
     "p_betman": {
      "H": 0.4729,
@@ -7494,9 +7494,9 @@
      "A": 0.3399
     },
     "pick": "H",
-    "pick_prob": 0.4466,
+    "pick_prob": 0.4493,
     "pick_odds": 1.9,
-    "ev": -0.1514,
+    "ev": -0.1464,
     "value_key": "A",
     "value_ev": -0.1046,
     "confidence": 55,
@@ -7780,9 +7780,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.2087,
-     "D": 0.2217,
-     "A": 0.5696
+     "H": 0.2032,
+     "D": 0.2178,
+     "A": 0.579
     },
     "p_betman": {
      "H": 0.2224,
@@ -7792,9 +7792,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5696,
+    "pick_prob": 0.579,
     "pick_odds": 1.67,
-    "ev": -0.0488,
+    "ev": -0.033,
     "value_key": "A",
     "value_ev": -0.1103,
     "confidence": 55,
@@ -8072,8 +8072,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5455,
-     "U": 0.4545
+     "O": 0.5474,
+     "U": 0.4526
     },
     "p_betman": {
      "O": 0.5428,
@@ -8082,9 +8082,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5455,
+    "pick_prob": 0.5474,
     "pick_odds": 1.63,
-    "ev": -0.1108,
+    "ev": -0.1077,
     "value_key": "O",
     "value_ev": -0.1229,
     "confidence": 55,
@@ -8361,9 +8361,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.2335,
-     "D": 0.2348,
-     "A": 0.5318
+     "H": 0.2258,
+     "D": 0.2268,
+     "A": 0.5475
     },
     "p_betman": {
      "H": 0.2149,
@@ -8377,9 +8377,9 @@
      "A": 0.4081
     },
     "pick": "A",
-    "pick_prob": 0.5318,
+    "pick_prob": 0.5475,
     "pick_odds": 1.68,
-    "ev": -0.1065,
+    "ev": -0.0801,
     "value_key": "H",
     "value_ev": -0.0511,
     "confidence": 55,
@@ -8668,9 +8668,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4449,
-     "D": 0.2644,
-     "A": 0.2907
+     "H": 0.4368,
+     "D": 0.2663,
+     "A": 0.2969
     },
     "p_betman": {
      "H": 0.4792,
@@ -8680,9 +8680,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4449,
+    "pick_prob": 0.4368,
     "pick_odds": 1.88,
-    "ev": -0.1636,
+    "ev": -0.1789,
     "value_key": "H",
     "value_ev": -0.1183,
     "confidence": 55,
@@ -8966,8 +8966,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.4785,
-     "U": 0.5215
+     "O": 0.4755,
+     "U": 0.5245
     },
     "p_betman": {
      "O": 0.4892,
@@ -8976,9 +8976,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5215,
+    "pick_prob": 0.5245,
     "pick_odds": 1.71,
-    "ev": -0.1083,
+    "ev": -0.1031,
     "value_key": "U",
     "value_ev": -0.1286,
     "confidence": 54,
@@ -9299,9 +9299,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4476,
-     "D": 0.2764,
-     "A": 0.276
+     "H": 0.4487,
+     "D": 0.2783,
+     "A": 0.2731
     },
     "p_betman": {
      "H": 0.5162,
@@ -9315,9 +9315,9 @@
      "A": 0.4308
     },
     "pick": "H",
-    "pick_prob": 0.4476,
+    "pick_prob": 0.4487,
     "pick_odds": 1.76,
-    "ev": -0.2121,
+    "ev": -0.2103,
     "value_key": "A",
     "value_ev": 0.0208,
     "confidence": 55,
@@ -9640,9 +9640,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2595,
-     "D": 0.2114,
-     "A": 0.5291
+     "H": 0.2599,
+     "D": 0.1996,
+     "A": 0.5405
     },
     "p_betman": {
      "H": 0.2523,
@@ -9652,9 +9652,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5291,
+    "pick_prob": 0.5405,
     "pick_odds": 1.81,
-    "ev": -0.0423,
+    "ev": -0.0217,
     "value_key": "A",
     "value_ev": -0.1162,
     "confidence": 55,
@@ -9973,9 +9973,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.0709,
-     "D": 0.1784,
-     "A": 0.7506
+     "H": 0.0603,
+     "D": 0.1905,
+     "A": 0.7492
     },
     "p_betman": {
      "H": 0.0848,
@@ -9985,9 +9985,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.7506,
+    "pick_prob": 0.7492,
     "pick_odds": 1.21,
-    "ev": -0.0917,
+    "ev": -0.0935,
     "value_key": "A",
     "value_ev": -0.0866,
     "confidence": 55,
@@ -10264,8 +10264,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4791,
-     "U": 0.5209
+     "O": 0.4729,
+     "U": 0.5271
     },
     "p_betman": {
      "O": 0.5036,
@@ -10274,9 +10274,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5209,
+    "pick_prob": 0.5271,
     "pick_odds": 1.75,
-    "ev": -0.0885,
+    "ev": -0.0776,
     "value_key": "O",
     "value_ev": -0.1295,
     "confidence": 54,
@@ -10552,8 +10552,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.6703,
-     "A": 0.3297
+     "H": 0.6578,
+     "A": 0.3422
     },
     "p_betman": {
      "H": 0.7614,
@@ -10565,9 +10565,9 @@
      "A": 0.2833
     },
     "pick": "H",
-    "pick_prob": 0.6703,
+    "pick_prob": 0.6578,
     "pick_odds": 1.23,
-    "ev": -0.1755,
+    "ev": -0.1908,
     "value_key": "H",
     "value_ev": -0.1267,
     "confidence": 55,
@@ -10851,8 +10851,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4614,
-     "A": 0.5386
+     "H": 0.4491,
+     "A": 0.5509
     },
     "p_betman": {
      "H": 0.5036,
@@ -10861,9 +10861,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5386,
+    "pick_prob": 0.5509,
     "pick_odds": 1.75,
-    "ev": -0.0575,
+    "ev": -0.036,
     "value_key": "H",
     "value_ev": -0.1293,
     "confidence": 54,
@@ -11144,8 +11144,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4847,
-     "U": 0.5153
+     "O": 0.4805,
+     "U": 0.5195
     },
     "p_betman": {
      "O": 0.5,
@@ -11154,9 +11154,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5153,
+    "pick_prob": 0.5195,
     "pick_odds": 1.74,
-    "ev": -0.1034,
+    "ev": -0.096,
     "value_key": "O",
     "value_ev": -0.13,
     "confidence": 53,
@@ -11437,8 +11437,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.6363,
-     "A": 0.3637
+     "H": 0.6382,
+     "A": 0.3618
     },
     "p_betman": {
      "H": 0.6308,
@@ -11450,9 +11450,9 @@
      "A": 0.2921
     },
     "pick": "H",
-    "pick_prob": 0.6363,
+    "pick_prob": 0.6382,
     "pick_odds": 1.44,
-    "ev": -0.0837,
+    "ev": -0.081,
     "value_key": "H",
     "value_ev": -0.0916,
     "confidence": 55,
@@ -11736,8 +11736,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4597,
-     "A": 0.5403
+     "H": 0.4479,
+     "A": 0.5521
     },
     "p_betman": {
      "H": 0.5,
@@ -11746,9 +11746,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5403,
+    "pick_prob": 0.5521,
     "pick_odds": 1.74,
-    "ev": -0.0599,
+    "ev": -0.0394,
     "value_key": "H",
     "value_ev": -0.13,
     "confidence": 53,
@@ -12063,8 +12063,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4862,
-     "U": 0.5138
+     "O": 0.4815,
+     "U": 0.5185
     },
     "p_betman": {
      "O": 0.5036,
@@ -12073,9 +12073,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5138,
+    "pick_prob": 0.5185,
     "pick_odds": 1.75,
-    "ev": -0.1008,
+    "ev": -0.0926,
     "value_key": "O",
     "value_ev": -0.1294,
     "confidence": 54,
@@ -12356,8 +12356,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3893,
-     "A": 0.6107
+     "H": 0.3799,
+     "A": 0.6201
     },
     "p_betman": {
      "H": 0.3534,
@@ -12369,9 +12369,9 @@
      "A": 0.4643
     },
     "pick": "A",
-    "pick_prob": 0.6107,
+    "pick_prob": 0.6201,
     "pick_odds": 1.41,
-    "ev": -0.1389,
+    "ev": -0.1256,
     "value_key": "H",
     "value_ev": -0.0451,
     "confidence": 55,
@@ -12660,8 +12660,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5159,
-     "A": 0.4841
+     "H": 0.5222,
+     "A": 0.4778
     },
     "p_betman": {
      "H": 0.4964,
@@ -12670,9 +12670,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5159,
+    "pick_prob": 0.5222,
     "pick_odds": 1.75,
-    "ev": -0.0972,
+    "ev": -0.0862,
     "value_key": "A",
     "value_ev": -0.1293,
     "confidence": 54,
@@ -13331,8 +13331,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.546,
-     "A": 0.454
+     "H": 0.5384,
+     "A": 0.4616
     },
     "p_betman": {
      "H": 0.5552,
@@ -13344,9 +13344,9 @@
      "A": 0.3517
     },
     "pick": "H",
-    "pick_prob": 0.546,
+    "pick_prob": 0.5384,
     "pick_odds": 1.6,
-    "ev": -0.1264,
+    "ev": -0.1386,
     "value_key": "H",
     "value_ev": -0.0866,
     "confidence": 55,
@@ -13659,8 +13659,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3526,
-     "A": 0.6474
+     "H": 0.3485,
+     "A": 0.6515
     },
     "p_betman": {
      "H": 0.3534,
@@ -13669,9 +13669,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.6474,
+    "pick_prob": 0.6515,
     "pick_odds": 1.41,
-    "ev": -0.0872,
+    "ev": -0.0814,
     "value_key": "A",
     "value_ev": -0.1069,
     "confidence": 55,
@@ -13980,8 +13980,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5318,
-     "U": 0.4682
+     "O": 0.5424,
+     "U": 0.4576
     },
     "p_betman": {
      "O": 0.5,
@@ -13990,9 +13990,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5318,
+    "pick_prob": 0.5424,
     "pick_odds": 1.74,
-    "ev": -0.0747,
+    "ev": -0.0562,
     "value_key": "O",
     "value_ev": -0.13,
     "confidence": 53,
@@ -14308,9 +14308,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2688,
-     "D": 0.2354,
-     "A": 0.4957
+     "H": 0.266,
+     "D": 0.2323,
+     "A": 0.5017
     },
     "p_betman": {
      "H": 0.2715,
@@ -14320,9 +14320,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.4957,
+    "pick_prob": 0.5017,
     "pick_odds": 1.83,
-    "ev": -0.0928,
+    "ev": -0.0819,
     "value_key": "A",
     "value_ev": -0.1293,
     "confidence": 55,
@@ -14590,9 +14590,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4756,
-     "D": 0.2598,
-     "A": 0.2646
+     "H": 0.466,
+     "D": 0.2654,
+     "A": 0.2685
     },
     "p_betman": {
      "H": 0.5264,
@@ -14602,9 +14602,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4756,
+    "pick_prob": 0.466,
     "pick_odds": 1.73,
-    "ev": -0.1772,
+    "ev": -0.1938,
     "value_key": "H",
     "value_ev": -0.1127,
     "confidence": 55,
@@ -14842,8 +14842,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5702,
-     "U": 0.4298
+     "O": 0.5686,
+     "U": 0.4314
     },
     "p_betman": {
      "O": 0.5863,
@@ -14852,9 +14852,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5702,
+    "pick_prob": 0.5686,
     "pick_odds": 1.53,
-    "ev": -0.1275,
+    "ev": -0.1301,
     "value_key": "O",
     "value_ev": -0.1175,
     "confidence": 55,
@@ -15063,9 +15063,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4624,
-     "D": 0.2524,
-     "A": 0.2851
+     "H": 0.4597,
+     "D": 0.2505,
+     "A": 0.2897
     },
     "p_betman": {
      "H": 0.5093,
@@ -15079,9 +15079,9 @@
      "A": 0.3114
     },
     "pick": "H",
-    "pick_prob": 0.4624,
+    "pick_prob": 0.4597,
     "pick_odds": 1.78,
-    "ev": -0.1769,
+    "ev": -0.1817,
     "value_key": "A",
     "value_ev": -0.0903,
     "confidence": 55,
@@ -15370,9 +15370,9 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.2428,
-     "D": 0.2823,
-     "A": 0.4749
+     "H": 0.242,
+     "D": 0.2897,
+     "A": 0.4683
     },
     "p_betman": {
      "H": 0.2392,
@@ -15382,9 +15382,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.4749,
+    "pick_prob": 0.4683,
     "pick_odds": 1.77,
-    "ev": -0.1594,
+    "ev": -0.1712,
     "value_key": "A",
     "value_ev": -0.1142,
     "confidence": 55,
@@ -15667,8 +15667,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.4745,
-     "U": 0.5255
+     "O": 0.4729,
+     "U": 0.5271
     },
     "p_betman": {
      "O": 0.4784,
@@ -15677,9 +15677,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5255,
+    "pick_prob": 0.5271,
     "pick_odds": 1.68,
-    "ev": -0.1172,
+    "ev": -0.1145,
     "value_key": "U",
     "value_ev": -0.1277,
     "confidence": 55,
@@ -15992,9 +15992,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5412,
-     "D": 0.2383,
-     "A": 0.2206
+     "H": 0.5441,
+     "D": 0.2392,
+     "A": 0.2168
     },
     "p_betman": {
      "H": 0.5623,
@@ -16008,9 +16008,9 @@
      "A": 0.2714
     },
     "pick": "H",
-    "pick_prob": 0.5412,
+    "pick_prob": 0.5441,
     "pick_odds": 1.63,
-    "ev": -0.1179,
+    "ev": -0.1131,
     "value_key": "A",
     "value_ev": -0.0906,
     "confidence": 55,
@@ -16261,6 +16261,13 @@
     "H": 1.76,
     "D": 3.05,
     "A": 3.75
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 감바 오사카 선택이 맞았다.",
+    "r": "추정 확률 54%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -16325,9 +16332,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2607,
-     "D": 0.2866,
-     "A": 0.4526
+     "H": 0.2537,
+     "D": 0.2925,
+     "A": 0.4537
     },
     "p_betman": {
      "H": 0.2842,
@@ -16337,9 +16344,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.4526,
+    "pick_prob": 0.4537,
     "pick_odds": 1.96,
-    "ev": -0.1129,
+    "ev": -0.1108,
     "value_key": "A",
     "value_ev": -0.1208,
     "confidence": 55,
@@ -16587,6 +16594,13 @@
     "H": 3.4,
     "D": 3.15,
     "A": 1.81
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 도쿄 베르디 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 55로 이미 높았다. 추정 확률이 45%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -16645,8 +16659,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4799,
-     "U": 0.5201
+     "O": 0.4764,
+     "U": 0.5236
     },
     "p_betman": {
      "O": 0.4928,
@@ -16655,9 +16669,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5201,
+    "pick_prob": 0.5236,
     "pick_odds": 1.72,
-    "ev": -0.1054,
+    "ev": -0.0994,
     "value_key": "U",
     "value_ev": -0.129,
     "confidence": 54,
@@ -16902,6 +16916,13 @@
    "odds_close": {
     "O": 1.92,
     "U": 1.59
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -16974,8 +16995,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5889,
-     "A": 0.4111
+     "H": 0.5884,
+     "A": 0.4116
     },
     "p_betman": {
      "H": 0.5814,
@@ -16987,9 +17008,9 @@
      "A": 0.3346
     },
     "pick": "H",
-    "pick_prob": 0.5889,
+    "pick_prob": 0.5884,
     "pick_odds": 1.54,
-    "ev": -0.0931,
+    "ev": -0.0938,
     "value_key": "H",
     "value_ev": -0.0904,
     "confidence": 55,
@@ -17242,6 +17263,13 @@
    "odds_close": {
     "H": 1.73,
     "A": 1.75
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 신한은행 에스버드, 결과는 BNK 썸.",
+    "r": "발행 당시 이변 위험이 41로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -17314,8 +17342,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.514,
-     "A": 0.486
+     "H": 0.5207,
+     "A": 0.4793
     },
     "p_betman": {
      "H": 0.4928,
@@ -17324,9 +17352,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.514,
+    "pick_prob": 0.5207,
     "pick_odds": 1.76,
-    "ev": -0.0953,
+    "ev": -0.0835,
     "value_key": "A",
     "value_ev": -0.1287,
     "confidence": 54,
@@ -17576,6 +17604,13 @@
    "odds_close": {
     "H": 1.87,
     "A": 1.63
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 신한은행 에스버드 핸디, 결과는 BNK 썸 핸디.",
+    "r": "발행 당시 이변 위험이 49로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -17600,8 +17635,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4982,
-     "U": 0.5018
+     "O": 0.4986,
+     "U": 0.5014
     },
     "p_betman": {
      "O": 0.4964,
@@ -17610,9 +17645,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5018,
+    "pick_prob": 0.5014,
     "pick_odds": 1.73,
-    "ev": -0.1319,
+    "ev": -0.1326,
     "value_key": "U",
     "value_ev": -0.1294,
     "confidence": 54,
@@ -17862,6 +17897,13 @@
    "odds_close": {
     "O": 1.75,
     "U": 1.73
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 50로 이미 높았다. 추정 확률이 50%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -17913,8 +17955,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.723,
-     "A": 0.277
+     "H": 0.738,
+     "A": 0.262
     },
     "p_betman": {
      "H": 0.7128,
@@ -17926,9 +17968,9 @@
      "A": 0.3186
     },
     "pick": "H",
-    "pick_prob": 0.723,
+    "pick_prob": 0.738,
     "pick_odds": 1.3,
-    "ev": -0.06,
+    "ev": -0.0406,
     "value_key": "H",
     "value_ev": -0.1263,
     "confidence": 55,
@@ -18176,6 +18218,13 @@
    "odds_close": {
     "H": 1.26,
     "A": 2.81
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. IBK기업은행 알토스 선택이 맞았다.",
+    "r": "추정 확률 72%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -18234,8 +18283,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5377,
-     "A": 0.4623
+     "H": 0.5422,
+     "A": 0.4578
     },
     "p_betman": {
      "H": 0.5268,
@@ -18244,9 +18293,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5377,
+    "pick_prob": 0.5422,
     "pick_odds": 1.67,
-    "ev": -0.102,
+    "ev": -0.0945,
     "value_key": "H",
     "value_ev": -0.1242,
     "confidence": 55,
@@ -18491,6 +18540,13 @@
    "odds_close": {
     "H": 1.57,
     "A": 1.95
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. IBK기업은행 알토스 핸디 선택이 맞았다.",
+    "r": "추정 확률 54%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -18549,8 +18605,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4773,
-     "U": 0.5227
+     "O": 0.4697,
+     "U": 0.5303
     },
     "p_betman": {
      "O": 0.5,
@@ -18559,9 +18615,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5227,
+    "pick_prob": 0.5303,
     "pick_odds": 1.74,
-    "ev": -0.0905,
+    "ev": -0.0773,
     "value_key": "O",
     "value_ev": -0.13,
     "confidence": 53,
@@ -18806,6 +18862,13 @@
    "odds_close": {
     "O": 1.64,
     "U": 1.85
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -18830,8 +18893,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.548,
-     "A": 0.452
+     "H": 0.5469,
+     "A": 0.4531
     },
     "p_betman": {
      "H": 0.4964,
@@ -18843,9 +18906,9 @@
      "A": 0.2985
     },
     "pick": "H",
-    "pick_prob": 0.548,
+    "pick_prob": 0.5469,
     "pick_odds": 1.75,
-    "ev": -0.0409,
+    "ev": -0.043,
     "value_key": "H",
     "value_ev": -0.0344,
     "confidence": 55,
@@ -19099,6 +19162,13 @@
    "odds_close": {
     "H": 1.75,
     "A": 1.73
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 서울삼성 썬더스, 결과는 원주DB 프로미.",
+    "r": "발행 당시 이변 위험이 45로 이미 높았다. 추정 확률이 55%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -19123,8 +19193,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4769,
-     "A": 0.5231
+     "H": 0.4601,
+     "A": 0.5399
     },
     "p_betman": {
      "H": 0.5377,
@@ -19133,9 +19203,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5231,
+    "pick_prob": 0.5399,
     "pick_odds": 1.85,
-    "ev": -0.0323,
+    "ev": -0.0012,
     "value_key": "H",
     "value_ev": -0.1237,
     "confidence": 55,
@@ -19385,6 +19455,13 @@
    "odds_close": {
     "H": 1.64,
     "A": 1.85
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 원주DB 프로미 핸디 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -19443,8 +19520,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4862,
-     "U": 0.5138
+     "O": 0.4815,
+     "U": 0.5185
     },
     "p_betman": {
      "O": 0.5036,
@@ -19453,9 +19530,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5138,
+    "pick_prob": 0.5185,
     "pick_odds": 1.75,
-    "ev": -0.1008,
+    "ev": -0.0926,
     "value_key": "O",
     "value_ev": -0.1294,
     "confidence": 54,
@@ -19705,6 +19782,13 @@
    "odds_close": {
     "O": 1.73,
     "U": 1.75
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -19730,9 +19814,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5244,
-     "D": 0.236,
-     "A": 0.2396
+     "H": 0.5282,
+     "D": 0.2416,
+     "A": 0.2302
     },
     "p_betman": {
      "H": 0.5064,
@@ -19746,9 +19830,9 @@
      "A": 0.2499
     },
     "pick": "H",
-    "pick_prob": 0.5244,
+    "pick_prob": 0.5282,
     "pick_odds": 1.79,
-    "ev": -0.0613,
+    "ev": -0.0544,
     "value_key": "H",
     "value_ev": -0.0881,
     "confidence": 55,
@@ -20045,9 +20129,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2367,
-     "D": 0.2461,
-     "A": 0.5172
+     "H": 0.2268,
+     "D": 0.2516,
+     "A": 0.5216
     },
     "p_betman": {
      "H": 0.2711,
@@ -20057,9 +20141,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5172,
+    "pick_prob": 0.5216,
     "pick_odds": 1.77,
-    "ev": -0.0846,
+    "ev": -0.0768,
     "value_key": "A",
     "value_ev": -0.1149,
     "confidence": 55,
@@ -20312,8 +20396,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.3932,
-     "U": 0.6068
+     "O": 0.3813,
+     "U": 0.6187
     },
     "p_betman": {
      "O": 0.4324,
@@ -20322,9 +20406,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.6068,
+    "pick_prob": 0.6187,
     "pick_odds": 1.57,
-    "ev": -0.0474,
+    "ev": -0.0286,
     "value_key": "U",
     "value_ev": -0.1205,
     "confidence": 55,
@@ -20574,8 +20658,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.8354,
-     "A": 0.1646
+     "H": 0.8097,
+     "A": 0.1903
     },
     "p_betman": {
      "H": 0.9371,
@@ -20584,9 +20668,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.8354,
+    "pick_prob": 0.8097,
     "pick_odds": 1.04,
-    "ev": -0.1312,
+    "ev": -0.158,
     "value_key": "H",
     "value_ev": -0.0958,
     "confidence": 55,
@@ -20728,7 +20812,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.04,
+    "A": 5.32
+   }
   },
   {
    "id": "betman:G101:260147:8668",
@@ -20786,8 +20874,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.496,
-     "A": 0.504
+     "H": 0.4955,
+     "A": 0.5045
     },
     "p_betman": {
      "H": 0.4964,
@@ -20796,9 +20884,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.504,
+    "pick_prob": 0.5045,
     "pick_odds": 1.73,
-    "ev": -0.1281,
+    "ev": -0.1273,
     "value_key": "A",
     "value_ev": -0.1293,
     "confidence": 54,
@@ -20941,7 +21029,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.75,
+    "A": 1.73
+   }
   },
   {
    "id": "betman:G101:260147:8669",
@@ -20965,8 +21057,8 @@
    "single": false,
    "analysis": {
     "p": {
-     "O": 0.5087,
-     "U": 0.4913
+     "O": 0.5144,
+     "U": 0.4856
     },
     "p_betman": {
      "O": 0.5,
@@ -20975,9 +21067,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5087,
+    "pick_prob": 0.5144,
     "pick_odds": 1.74,
-    "ev": -0.1148,
+    "ev": -0.105,
     "value_key": "O",
     "value_ev": -0.13,
     "confidence": 53,
@@ -21120,7 +21212,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.74,
+    "U": 1.74
+   }
   },
   {
    "id": "betman:G101:260147:8671",
@@ -104982,6 +105078,33 @@
    "single": true,
    "dog": false,
    "kelly": 0.0015
+  },
+  {
+   "market_id": "betman:G101:260147:8585",
+   "match": "2026-12-12|콘사도레 삿포로|카탈레 도야마",
+   "league": "일본 J2리그",
+   "sport": "soccer",
+   "date": "2026-12-12",
+   "home": "콘사도레 삿포로",
+   "away": "카탈레 도야마",
+   "market": "1X2",
+   "line": null,
+   "game_no": 8585,
+   "round": "260147",
+   "kickoff": "2026-12-12T13:45+09:00",
+   "outcome": "D",
+   "p": 0.2952,
+   "odds": 3.4,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": 0.0036800000000001276,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 3.4,
+   "upset_risk": 62,
+   "single": false,
+   "dog": false,
+   "kelly": 0.0004
   }
  ],
  "upsets": [
@@ -105689,11 +105812,11 @@
   }
  ],
  "caution": [
+  "betman:G101:260147:8620",
+  "betman:G101:260147:8625",
   "betman:G101:260147:8606",
   "betman:G101:260147:8762",
-  "betman:G101:260147:8714",
-  "betman:G101:260147:8724",
-  "betman:G101:260147:8737"
+  "betman:G101:260147:8714"
  ],
  "odds_moves": [
   {
@@ -108432,7 +108555,19 @@
   "betman:G101:260147:8639": "U",
   "betman:G101:260147:8641": "D",
   "betman:G101:260147:8642": "A",
-  "betman:G101:260147:8643": "U"
+  "betman:G101:260147:8643": "U",
+  "betman:G101:260147:8645": "H",
+  "betman:G101:260147:8646": "D",
+  "betman:G101:260147:8647": "U",
+  "betman:G101:260147:8649": "A",
+  "betman:G101:260147:8651": "A",
+  "betman:G101:260147:8652": "O",
+  "betman:G101:260147:8654": "H",
+  "betman:G101:260147:8655": "H",
+  "betman:G101:260147:8656": "U",
+  "betman:G101:260147:8658": "A",
+  "betman:G101:260147:8660": "A",
+  "betman:G101:260147:8661": "U"
  },
  "headline": "오늘 프로토 59경기. 기준 경기는 풀럼 홈승(73%). 이후 42경기도 미리 분석했습니다."
 }
