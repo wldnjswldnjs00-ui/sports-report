@@ -6,8 +6,8 @@
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "6개 수집",
-  "odds_api": "6개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "6개 마켓",
   "bbook": "0개 마켓",
   "selfcheck": {
@@ -2722,5 +2722,6 @@
   "combos": 1
  },
  "outcomes": {},
- "headline": "오늘 프로토 2경기 분석 완료."
+ "headline": "오늘 프로토 2경기 분석 완료.",
+ "last_attempt": "2026-12-14T08:01:32+09:00"
 }
