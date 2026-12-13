@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "generated_at": "2026-12-13T19:01:15+09:00",
- "updated_at": "2026-12-13T19:01:15+09:00",
+ "updated_at": "2026-12-13T22:01:20+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.1,
  "demo": false,
@@ -2044,7 +2044,9 @@
       "xo": 2.48,
       "upset_risk": 42,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.18
      },
      {
       "market_id": "betman:G101:260147:9075",
@@ -2070,7 +2072,9 @@
       "xo": 3.15,
       "upset_risk": 30,
       "single": true,
-      "dog": true
+      "dog": true,
+      "result": null,
+      "odds_now": 2.97
      }
     ],
     "size": 2,
@@ -2084,7 +2088,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260147:9075:A+betman:G101:260147:9079:H",
     "strategy": "upset",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 6.47
    }
   ],
   "lotto": []

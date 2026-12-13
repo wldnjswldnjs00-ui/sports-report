@@ -649,6 +649,32 @@
    "raw": "179:0",
    "code": "2",
    "market": "OU"
+  },
+  "betman:G101:260147:8908": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "1:6",
+   "code": "2",
+   "market": "1X2",
+   "home_score": 1.0,
+   "away_score": 6.0
+  },
+  "betman:G101:260147:8909": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "0:6",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260147:8910": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "7:0",
+   "code": "2",
+   "market": "OU"
   }
  }
 }
