@@ -2192,6 +2192,13 @@
    "odds_close": {
     "H": 1.29,
     "A": 2.67
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 창원LG 세이커스 선택이 맞았다.",
+    "r": "추정 확률 63%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -2505,6 +2512,13 @@
    "odds_close": {
     "H": 1.84,
     "A": 1.65
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 서울삼성 썬더스 핸디, 결과는 창원LG 세이커스 핸디.",
+    "r": "발행 당시 이변 위험이 49로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -2825,6 +2839,13 @@
    "odds_close": {
     "O": 1.68,
     "U": 1.8
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -3156,6 +3177,13 @@
    "odds_close": {
     "H": 1.52,
     "A": 2.03
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. BNK 썸 선택이 맞았다.",
+    "r": "추정 확률 58%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -3474,6 +3502,13 @@
    "odds_close": {
     "H": 1.74,
     "A": 1.74
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. BNK 썸 핸디 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -3792,6 +3827,13 @@
    "odds_close": {
     "O": 1.69,
     "U": 1.79
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 50%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -23035,7 +23077,7 @@
       "upset_risk": 41,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.52
      }
     ],
@@ -23051,8 +23093,8 @@
     "key": "betman:G101:260148:9088:H",
     "strategy": "single",
     "rank": 1,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 15200,
     "total_now": 1.52
    }
   ],
@@ -23159,7 +23201,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.52
      },
      {
@@ -23215,7 +23257,7 @@
       "upset_risk": 33,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.29
      }
     ],
@@ -23702,7 +23744,7 @@
       "upset_risk": 38,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.52
      },
      {
@@ -23994,7 +24036,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.7
      },
      {
@@ -24312,7 +24354,7 @@
       "upset_risk": 48,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.74
      }
     ],
@@ -24328,8 +24370,8 @@
     "key": "betman:G101:260148:9075:H+betman:G101:260148:9090:A+betman:G101:260148:9100:O+betman:G101:260148:9104:A+betman:G101:260148:9111:U",
     "strategy": "aggressive",
     "rank": 3,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 8.6
    },
    {
@@ -24415,7 +24457,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.7
      },
      {
@@ -24443,7 +24485,7 @@
       "upset_risk": 48,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.74
      }
     ],
@@ -24709,7 +24751,7 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.7
      },
      {
@@ -24765,7 +24807,7 @@
       "upset_risk": 48,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.74
      }
     ],
@@ -26189,7 +26231,13 @@
   "betman:G101:260148:9076": "A",
   "betman:G101:260148:9077": "U",
   "betman:G101:260148:9079": "A",
-  "betman:G101:260148:9080": "A"
+  "betman:G101:260148:9080": "A",
+  "betman:G101:260148:9083": "H",
+  "betman:G101:260148:9085": "H",
+  "betman:G101:260148:9086": "U",
+  "betman:G101:260148:9088": "H",
+  "betman:G101:260148:9090": "H",
+  "betman:G101:260148:9091": "U"
  },
  "headline": "오늘 8경기 분석 완료. 가장 단단한 선택은 헐 시티 홈승, 추정 75%. 이후 15경기도 미리 분석했습니다.",
  "last_attempt": "2026-12-14T22:01:20+09:00"
