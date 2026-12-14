@@ -6,8 +6,8 @@
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "47개 수집",
-  "odds_api": "33개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "47개 마켓",
   "bbook": "14개 마켓",
   "selfcheck": {
@@ -18446,7 +18446,8 @@
    "upset_risk": 27,
    "single": false,
    "dog": true,
-   "kelly": 0.0073
+   "kelly": 0.0073,
+   "result": null
   },
   {
    "market_id": "betman:G101:260148:9130",
@@ -18473,7 +18474,8 @@
    "upset_risk": 22,
    "single": false,
    "dog": true,
-   "kelly": 0.0055
+   "kelly": 0.0055,
+   "result": null
   },
   {
    "market_id": "betman:G101:260148:9154",
@@ -18500,7 +18502,8 @@
    "upset_risk": 36,
    "single": true,
    "dog": true,
-   "kelly": 0.0011
+   "kelly": 0.0011,
+   "result": null
   }
  ],
  "upsets": [
@@ -19346,5 +19349,6 @@
   "combos": 38
  },
  "outcomes": {},
- "headline": "오늘 프로토 13경기. 기준 경기는 보스턴 셀틱스 홈승(76%). 이후 2경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 13경기. 기준 경기는 보스턴 셀틱스 홈승(76%). 이후 2경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-15T07:01:22+09:00"
 }
