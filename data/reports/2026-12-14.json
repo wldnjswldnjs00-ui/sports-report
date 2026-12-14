@@ -6,8 +6,8 @@
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "75개 수집",
-  "odds_api": "33개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "75개 마켓",
   "bbook": "37개 마켓",
   "selfcheck": {
@@ -24813,7 +24813,8 @@
    "upset_risk": 30,
    "single": true,
    "dog": true,
-   "kelly": 0.0144
+   "kelly": 0.0144,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260148:9076",
@@ -24840,7 +24841,8 @@
    "upset_risk": 42,
    "single": true,
    "dog": false,
-   "kelly": 0.0111
+   "kelly": 0.0111,
+   "result": "hit"
   }
  ],
  "upsets": [
@@ -26189,5 +26191,6 @@
   "betman:G101:260148:9079": "A",
   "betman:G101:260148:9080": "A"
  },
- "headline": "오늘 8경기 분석 완료. 가장 단단한 선택은 헐 시티 홈승, 추정 75%. 이후 15경기도 미리 분석했습니다."
+ "headline": "오늘 8경기 분석 완료. 가장 단단한 선택은 헐 시티 홈승, 추정 75%. 이후 15경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-14T22:01:20+09:00"
 }
