@@ -6,8 +6,8 @@
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "65개 수집",
-  "odds_api": "6개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "65개 마켓",
   "bbook": "26개 마켓",
   "selfcheck": {
@@ -24915,7 +24915,8 @@
    "upset_risk": 27,
    "single": false,
    "dog": true,
-   "kelly": 0.0073
+   "kelly": 0.0073,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:260148:9130",
@@ -24942,7 +24943,8 @@
    "upset_risk": 22,
    "single": false,
    "dog": true,
-   "kelly": 0.0055
+   "kelly": 0.0055,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260148:9156",
@@ -24969,7 +24971,8 @@
    "upset_risk": 43,
    "single": true,
    "dog": false,
-   "kelly": 0.0008
+   "kelly": 0.0008,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -25912,5 +25915,6 @@
   "betman:G101:260148:9159": "H",
   "betman:G101:260148:9160": "U"
  },
- "headline": "오늘 프로토 17경기. 기준 경기는 무승부 (58%). 이후 4경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 17경기. 기준 경기는 무승부 (58%). 이후 4경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-15T22:01:17+09:00"
 }
