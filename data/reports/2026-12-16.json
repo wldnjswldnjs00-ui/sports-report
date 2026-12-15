@@ -1,13 +1,13 @@
 {
  "date": "2026-12-16",
  "generated_at": "2026-12-15T19:01:13+09:00",
- "updated_at": "2026-12-15T19:01:13+09:00",
+ "updated_at": "2026-12-15T23:06:14+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "실패: ConnectTimeout",
-  "odds_api": "0개 매칭",
+  "betman": "12개 수집",
+  "odds_api": "6개 매칭",
   "form": "12개 마켓",
   "bbook": "6개 마켓",
   "selfcheck": {
@@ -38,12 +38,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.3694,
-     "A": 0.6306
+     "A": 0.6306,
+     "H": 0.3694
     },
     "h2h_odds": {
-     "H": 2.68,
-     "A": 1.57
+     "A": 1.57,
+     "H": 2.68
     },
     "spread": [
      4.5,
@@ -56,8 +56,8 @@
    },
    "ref_event": "e57194a2289b9f9bbc6466242a468a0b",
    "ref_odds": {
-    "H": 2.68,
-    "A": 1.57
+    "A": 1.57,
+    "H": 2.68
    },
    "ref_kind": "직접",
    "analysis": {
@@ -70,8 +70,8 @@
      "A": 0.6634
     },
     "p_ref": {
-     "H": 0.3694,
-     "A": 0.6306
+     "A": 0.6306,
+     "H": 0.3694
     },
     "p_elo": {
      "H": 0.2679,
@@ -118,12 +118,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "H": 2.68,
-     "A": 1.57
+     "A": 1.57,
+     "H": 2.68
     },
     "x_odds": {
-     "H": 2.68,
-     "A": 1.57
+     "A": 1.57,
+     "H": 2.68
     },
     "x_kind": "직접",
     "elo": {
@@ -358,12 +358,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.3694,
-     "A": 0.6306
+     "A": 0.6306,
+     "H": 0.3694
     },
     "h2h_odds": {
-     "H": 2.68,
-     "A": 1.57
+     "A": 1.57,
+     "H": 2.68
     },
     "spread": [
      4.5,
@@ -666,12 +666,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.3694,
-     "A": 0.6306
+     "A": 0.6306,
+     "H": 0.3694
     },
     "h2h_odds": {
-     "H": 2.68,
-     "A": 1.57
+     "A": 1.57,
+     "H": 2.68
     },
     "spread": [
      4.5,
@@ -974,12 +974,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.4573,
-     "A": 0.5427
+     "A": 0.5427,
+     "H": 0.4573
     },
     "h2h_odds": {
-     "H": 2.16,
-     "A": 1.82
+     "A": 1.82,
+     "H": 2.16
     },
     "spread": [
      1.5,
@@ -992,8 +992,8 @@
    },
    "ref_event": "bade1318616ed803656414ff90a37fb5",
    "ref_odds": {
-    "H": 2.16,
-    "A": 1.82
+    "A": 1.82,
+    "H": 2.16
    },
    "ref_kind": "직접",
    "analysis": {
@@ -1006,8 +1006,8 @@
      "A": 0.5501
     },
     "p_ref": {
-     "H": 0.4573,
-     "A": 0.5427
+     "A": 0.5427,
+     "H": 0.4573
     },
     "p_elo": {
      "H": 0.6257,
@@ -1056,12 +1056,12 @@
     },
     "intl": null,
     "ref_odds": {
-     "H": 2.16,
-     "A": 1.82
+     "A": 1.82,
+     "H": 2.16
     },
     "x_odds": {
-     "H": 2.16,
-     "A": 1.82
+     "A": 1.82,
+     "H": 2.16
     },
     "x_kind": "직접",
     "elo": {
@@ -1314,12 +1314,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.4573,
-     "A": 0.5427
+     "A": 0.5427,
+     "H": 0.4573
     },
     "h2h_odds": {
-     "H": 2.16,
-     "A": 1.82
+     "A": 1.82,
+     "H": 2.16
     },
     "spread": [
      1.5,
@@ -1640,12 +1640,12 @@
    "single": true,
    "x": {
     "h2h": {
-     "H": 0.4573,
-     "A": 0.5427
+     "A": 0.5427,
+     "H": 0.4573
     },
     "h2h_odds": {
-     "H": 2.16,
-     "A": 1.82
+     "A": 1.82,
+     "H": 2.16
     },
     "spread": [
      1.5,
@@ -1958,23 +1958,54 @@
    "market": "1X2",
    "line": null,
    "odds": {
-    "H": 2.27,
-    "D": 3.1,
-    "A": 2.5
+    "H": 2.32,
+    "D": 2.95,
+    "A": 2.55
    },
    "venue": "메루카리스타디움",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612151910",
+    "from": {
+     "H": 2.27,
+     "D": 3.1,
+     "A": 2.5
+    },
+    "to": {
+     "H": 2.32,
+     "D": 2.95,
+     "A": 2.55
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 2.27,
+       "D": 3.1,
+       "A": 2.5
+      }
+     ],
+     [
+      "202612151910",
+      {
+       "H": 2.32,
+       "D": 2.95,
+       "A": 2.55
+      }
+     ]
+    ]
+   },
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3831,
-     "D": 0.2871,
-     "A": 0.3298
+     "H": 0.3817,
+     "D": 0.2926,
+     "A": 0.3257
     },
     "p_betman": {
-     "H": 0.386,
-     "D": 0.2688,
-     "A": 0.3451
+     "H": 0.3769,
+     "D": 0.2853,
+     "A": 0.3378
     },
     "p_ref": null,
     "p_elo": {
@@ -1983,13 +2014,13 @@
      "A": 0.3973
     },
     "pick": "H",
-    "pick_prob": 0.3831,
-    "pick_odds": 2.27,
-    "ev": -0.1304,
+    "pick_prob": 0.3817,
+    "pick_odds": 2.32,
+    "ev": -0.1145,
     "value_key": "A",
-    "value_ev": -0.1062,
+    "value_ev": -0.1003,
     "confidence": 55,
-    "upset_risk": 63,
+    "upset_risk": 64,
     "data_score": 85,
     "sources": [
      "베트맨 배당(해외 배당 없음)",
@@ -2001,7 +2032,7 @@
      "혼전",
      "이변 주의"
     ],
-    "payout_rate": 0.8598,
+    "payout_rate": 0.8605,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -2013,9 +2044,9 @@
      "away": 1667
     },
     "bhist": {
-     "hit": 0.4124,
-     "n": 97,
-     "imp": 0.3788,
+     "hit": 0.4184,
+     "n": 98,
+     "imp": 0.3709,
      "group": "J리그"
     }
    },
@@ -2027,10 +2058,10 @@
    "oreo": {
     "o1": "가시마 앤틀러스 승 예측(38%). 박빙이다.",
     "r": "해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시마 앤틀러스는 최근 10경기 4승 3패, 상대는 6승 0패.",
-    "e": "베트맨 배당이 비슷했던 J리그 97경기 중 41%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 98경기 중 42%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "가시마 앤틀러스 승 예측(38%). 박빙이다. 해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시마 앤틀러스는 최근 10경기 4승 3패, 상대는 6승 0패. 베트맨 배당이 비슷했던 J리그 97경기 중 41%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "가시마 앤틀러스 승 예측(38%). 박빙이다. 해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시마 앤틀러스는 최근 10경기 4승 3패, 상대는 6승 0패. 베트맨 배당이 비슷했던 J리그 98경기 중 42%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -2252,9 +2283,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.1706,
-     "D": 0.2321,
-     "A": 0.5973
+     "H": 0.1694,
+     "D": 0.2338,
+     "A": 0.5969
     },
     "p_betman": {
      "H": 0.1483,
@@ -2264,9 +2295,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5973,
+    "pick_prob": 0.5969,
     "pick_odds": 1.45,
-    "ev": -0.134,
+    "ev": -0.1345,
     "value_key": "A",
     "value_ev": -0.1006,
     "confidence": 55,
@@ -2288,8 +2319,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.5545,
-     "n": 101,
+     "hit": 0.5534,
+     "n": 103,
      "imp": 0.5935,
      "group": "J리그"
     }
@@ -2302,10 +2333,10 @@
    "oreo": {
     "o1": "FC마치다 젤비아 핸디승 예측(60%).",
     "r": "FC마치다 젤비아는 최근 10경기 6승 0패, 상대는 4승 3패.",
-    "e": "베트맨 배당이 비슷했던 J리그 101경기 중 55%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 103경기 중 55%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
     "o2": "한쪽으로 크게 기울지 않아 밸런스형에 어울린다."
    },
-   "narrative": "FC마치다 젤비아 핸디승 예측(60%). FC마치다 젤비아는 최근 10경기 6승 0패, 상대는 4승 3패. 베트맨 배당이 비슷했던 J리그 101경기 중 55%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 한쪽으로 크게 기울지 않아 밸런스형에 어울린다.",
+   "narrative": "FC마치다 젤비아 핸디승 예측(60%). FC마치다 젤비아는 최근 10경기 6승 0패, 상대는 4승 3패. 베트맨 배당이 비슷했던 J리그 103경기 중 55%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 한쪽으로 크게 기울지 않아 밸런스형에 어울린다.",
    "form": {
     "home": {
      "games": [
@@ -2526,8 +2557,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4605,
-     "U": 0.5395
+     "O": 0.46,
+     "U": 0.54
     },
     "p_betman": {
      "O": 0.4499,
@@ -2536,9 +2567,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5395,
+    "pick_prob": 0.54,
     "pick_odds": 1.61,
-    "ev": -0.1314,
+    "ev": -0.1305,
     "value_key": "U",
     "value_ev": -0.1232,
     "confidence": 55,
@@ -2561,8 +2592,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.5301,
-     "n": 183,
+     "hit": 0.5316,
+     "n": 190,
      "imp": 0.54,
      "group": "J리그"
     }
@@ -2574,10 +2605,10 @@
    "oreo": {
     "o1": "기준점 2.5 언더 예측. 54%로 크게 앞서지는 않는다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
-    "e": "베트맨 배당이 비슷했던 J리그 183경기 중 53%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 190경기 중 53%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패.",
     "o2": "뒤집힐 여지가 꽤 있다. 넣는다면 폴더 수와 금액을 줄인다."
    },
-   "narrative": "기준점 2.5 언더 예측. 54%로 크게 앞서지는 않는다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 J리그 183경기 중 53%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 뒤집힐 여지가 꽤 있다. 넣는다면 폴더 수와 금액을 줄인다.",
+   "narrative": "기준점 2.5 언더 예측. 54%로 크게 앞서지는 않는다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 J리그 190경기 중 53%가 이렇게 끝났다. 최근 맞대결은 가시마 앤틀러스 기준 0승 0패. 뒤집힐 여지가 꽤 있다. 넣는다면 폴더 수와 금액을 줄인다.",
    "form": {
     "home": {
      "games": [
@@ -2799,9 +2830,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2636,
-     "D": 0.2544,
-     "A": 0.482
+     "H": 0.2645,
+     "D": 0.26,
+     "A": 0.4754
     },
     "p_betman": {
      "H": 0.2469,
@@ -2815,9 +2846,9 @@
      "A": 0.4437
     },
     "pick": "A",
-    "pick_prob": 0.482,
+    "pick_prob": 0.4754,
     "pick_odds": 1.74,
-    "ev": -0.1613,
+    "ev": -0.1728,
     "value_key": "H",
     "value_ev": -0.0994,
     "confidence": 55,
@@ -2845,8 +2876,8 @@
      "away": 1641
     },
     "bhist": {
-     "hit": 0.4848,
-     "n": 66,
+     "hit": 0.4638,
+     "n": 69,
      "imp": 0.494,
      "group": "J리그"
     }
@@ -2859,10 +2890,10 @@
    "oreo": {
     "o1": "가시와 레이솔 승 예측. 다만 48%라 거의 반반이다.",
     "r": "해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시와 레이솔은 최근 10경기 8승 1패, 상대는 3승 3패.",
-    "e": "베트맨 배당이 비슷했던 J리그 66경기 중 48%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 69경기 중 46%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "가시와 레이솔 승 예측. 다만 48%라 거의 반반이다. 해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시와 레이솔은 최근 10경기 8승 1패, 상대는 3승 3패. 베트맨 배당이 비슷했던 J리그 66경기 중 48%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "가시와 레이솔 승 예측. 다만 48%라 거의 반반이다. 해외 배당이 없는 경기라 팀 레이팅으로만 봤다. 가시와 레이솔은 최근 10경기 8승 1패, 상대는 3승 3패. 베트맨 배당이 비슷했던 J리그 69경기 중 46%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -3081,31 +3112,62 @@
    "line": 1.0,
    "odds": {
     "H": 1.8,
-    "D": 3.45,
-    "A": 3.15
+    "D": 3.3,
+    "A": 3.3
    },
    "venue": "파나소닉스타디움스이타",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612151911",
+    "from": {
+     "H": 1.8,
+     "D": 3.45,
+     "A": 3.15
+    },
+    "to": {
+     "H": 1.8,
+     "D": 3.3,
+     "A": 3.3
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.8,
+       "D": 3.45,
+       "A": 3.15
+      }
+     ],
+     [
+      "202612151911",
+      {
+       "H": 1.8,
+       "D": 3.3,
+       "A": 3.3
+      }
+     ]
+    ]
+   },
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4727,
-     "D": 0.249,
-     "A": 0.2783
+     "H": 0.4732,
+     "D": 0.2609,
+     "A": 0.266
     },
     "p_betman": {
-     "H": 0.5031,
-     "D": 0.2352,
-     "A": 0.2616
+     "H": 0.5036,
+     "D": 0.2482,
+     "A": 0.2482
     },
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.4727,
+    "pick_prob": 0.4732,
     "pick_odds": 1.8,
-    "ev": -0.1492,
+    "ev": -0.1482,
     "value_key": "H",
-    "value_ev": -0.1157,
+    "value_ev": -0.115,
     "confidence": 55,
     "upset_risk": 50,
     "data_score": 35,
@@ -3118,7 +3180,7 @@
      "혼전",
      "이변 주의"
     ],
-    "payout_rate": 0.8599,
+    "payout_rate": 0.8609,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -3127,9 +3189,9 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.4091,
-     "n": 44,
-     "imp": 0.4777,
+     "hit": 0.413,
+     "n": 46,
+     "imp": 0.4783,
      "group": "J리그"
     }
    },
@@ -3141,10 +3203,10 @@
    "oreo": {
     "o1": "감바 오사카 핸디승 예측. 47%로 크게 앞서지는 않는다.",
     "r": "감바 오사카는 최근 10경기 3승 3패, 상대는 8승 1패.",
-    "e": "베트맨 배당이 비슷했던 J리그 44경기 중 41%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 46경기 중 41%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "감바 오사카 핸디승 예측. 47%로 크게 앞서지는 않는다. 감바 오사카는 최근 10경기 3승 3패, 상대는 8승 1패. 베트맨 배당이 비슷했던 J리그 44경기 중 41%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "감바 오사카 핸디승 예측. 47%로 크게 앞서지는 않는다. 감바 오사카는 최근 10경기 3승 3패, 상대는 8승 1패. 베트맨 배당이 비슷했던 J리그 46경기 중 41%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -3370,8 +3432,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5622,
-     "U": 0.4378
+     "O": 0.5611,
+     "U": 0.4389
     },
     "p_betman": {
      "O": 0.5814,
@@ -3380,9 +3442,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5622,
+    "pick_prob": 0.5611,
     "pick_odds": 1.54,
-    "ev": -0.1342,
+    "ev": -0.1359,
     "value_key": "O",
     "value_ev": -0.1185,
     "confidence": 55,
@@ -3404,8 +3466,8 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.5432,
-     "n": 81,
+     "hit": 0.5402,
+     "n": 87,
      "imp": 0.565,
      "group": "J리그"
     }
@@ -3417,10 +3479,10 @@
    "oreo": {
     "o1": "기준점 2.5 오버 예측(56%). 박빙이다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
-    "e": "베트맨 배당이 비슷했던 J리그 81경기 중 54%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
+    "e": "베트맨 배당이 비슷했던 J리그 87경기 중 54%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패.",
     "o2": "확신보다는 비중을 나눠 담을 경기."
    },
-   "narrative": "기준점 2.5 오버 예측(56%). 박빙이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 J리그 81경기 중 54%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 확신보다는 비중을 나눠 담을 경기.",
+   "narrative": "기준점 2.5 오버 예측(56%). 박빙이다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 J리그 87경기 중 54%가 이렇게 끝났다. 최근 맞대결은 감바 오사카 기준 0승 0패. 확신보다는 비중을 나눠 담을 경기.",
    "form": {
     "home": {
      "games": [
@@ -3655,7 +3717,8 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.54
      }
     ],
     "size": 1,
@@ -3671,7 +3734,8 @@
     "strategy": "single",
     "rank": 1,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 1.54
    }
   ],
   "balanced": [
@@ -3702,7 +3766,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.45
      },
      {
       "market_id": "betman:G101:260148:9189",
@@ -3729,7 +3794,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.38
      },
      {
       "market_id": "betman:G101:260148:9203",
@@ -3756,7 +3822,8 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.54
      }
     ],
     "size": 3,
@@ -3772,7 +3839,8 @@
     "strategy": "balanced",
     "rank": 1,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 3.08
    }
   ],
   "aggressive": [
@@ -3803,7 +3871,8 @@
       "upset_risk": 48,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 1.89
      },
      {
       "market_id": "betman:G101:260148:9190",
@@ -3830,7 +3899,8 @@
       "upset_risk": 49,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.74
      },
      {
       "market_id": "betman:G101:260148:9198",
@@ -3857,7 +3927,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.45
      },
      {
       "market_id": "betman:G101:260148:9203",
@@ -3884,7 +3955,8 @@
       "upset_risk": 43,
       "single": true,
       "dog": false,
-      "result": null
+      "result": null,
+      "odds_now": 1.54
      }
     ],
     "size": 4,
@@ -3900,7 +3972,8 @@
     "strategy": "aggressive",
     "rank": 1,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 7.34
    }
   ],
   "upset": [
@@ -3931,7 +4004,8 @@
       "upset_risk": 48,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 1.89
      },
      {
       "market_id": "betman:G101:260148:9189",
@@ -3958,7 +4032,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.35
      }
     ],
     "size": 2,
@@ -3974,7 +4049,8 @@
     "strategy": "upset",
     "rank": 1,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 4.44
    },
    {
     "legs": [
@@ -4003,7 +4079,8 @@
       "upset_risk": 48,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 1.89
      },
      {
       "market_id": "betman:G101:260148:9197",
@@ -4030,7 +4107,8 @@
       "upset_risk": 63,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.55
      }
     ],
     "size": 2,
@@ -4046,7 +4124,8 @@
     "strategy": "upset",
     "rank": 2,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 4.82
    },
    {
     "legs": [
@@ -4075,7 +4154,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.35
      },
      {
       "market_id": "betman:G101:260148:9197",
@@ -4102,7 +4182,8 @@
       "upset_risk": 63,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.55
      }
     ],
     "size": 2,
@@ -4118,7 +4199,8 @@
     "strategy": "upset",
     "rank": 3,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 5.99
    },
    {
     "legs": [
@@ -4147,7 +4229,8 @@
       "upset_risk": 48,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 1.89
      },
      {
       "market_id": "betman:G101:260148:9201",
@@ -4174,7 +4257,8 @@
       "upset_risk": 51,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 3.3
      }
     ],
     "size": 2,
@@ -4190,7 +4274,8 @@
     "strategy": "upset",
     "rank": 4,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 6.24
    },
    {
     "legs": [
@@ -4219,7 +4304,8 @@
       "upset_risk": 36,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.35
      },
      {
       "market_id": "betman:G101:260148:9201",
@@ -4246,7 +4332,8 @@
       "upset_risk": 51,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 3.3
      }
     ],
     "size": 2,
@@ -4262,7 +4349,8 @@
     "strategy": "upset",
     "rank": 5,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 7.75
    },
    {
     "legs": [
@@ -4291,7 +4379,8 @@
       "upset_risk": 63,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 2.55
      },
      {
       "market_id": "betman:G101:260148:9201",
@@ -4318,7 +4407,8 @@
       "upset_risk": 51,
       "single": true,
       "dog": true,
-      "result": null
+      "result": null,
+      "odds_now": 3.3
      }
     ],
     "size": 2,
@@ -4334,7 +4424,8 @@
     "strategy": "upset",
     "rank": 6,
     "result": "pending",
-    "return": null
+    "return": null,
+    "total_now": 8.41
    }
   ],
   "lotto": []
@@ -4386,17 +4477,17 @@
    "round": "260148",
    "kickoff": "2026-12-16T19:00+09:00",
    "outcome": "A",
-   "p": 0.3298,
-   "odds": 2.5,
+   "p": 0.3257,
+   "odds": 2.55,
    "x_odds": null,
    "x_kind": null,
-   "ev": -0.1755,
+   "ev": -0.1694650000000001,
    "confidence": 55,
    "xev": 0.0,
-   "xo": 2.5,
-   "upset_risk": 63,
+   "xo": 2.55,
+   "upset_risk": 64,
    "single": true,
-   "score": 0.2324,
+   "score": 0.2344,
    "reasons": [
     "팀 레이팅은 40%로 해외 시장보다 높게 봄"
    ]
@@ -4415,17 +4506,17 @@
    "round": "260148",
    "kickoff": "2026-12-16T19:00+09:00",
    "outcome": "H",
-   "p": 0.2636,
+   "p": 0.2645,
    "odds": 3.3,
    "x_odds": null,
    "x_kind": null,
-   "ev": -0.13012,
+   "ev": -0.12714999999999999,
    "confidence": 55,
    "xev": 0.0,
    "xo": 3.3,
    "upset_risk": 51,
    "single": true,
-   "score": 0.1793,
+   "score": 0.1788,
    "reasons": [
     "팀 레이팅은 31%로 해외 시장보다 높게 봄"
    ]
@@ -4614,11 +4705,11 @@
    "round": "260148",
    "kickoff": "2026-12-16T19:00+09:00",
    "outcome": "A",
-   "p": 0.5973,
+   "p": 0.5969,
    "odds": 1.45,
    "x_odds": null,
    "x_kind": null,
-   "ev": -0.1339149999999999,
+   "ev": -0.13449500000000003,
    "confidence": 55,
    "xev": 0.0,
    "xo": 1.45,
@@ -4640,11 +4731,11 @@
    "round": "260148",
    "kickoff": "2026-12-16T19:00+09:00",
    "outcome": "O",
-   "p": 0.5622,
+   "p": 0.5611,
    "odds": 1.54,
    "x_odds": null,
    "x_kind": null,
-   "ev": -0.1342119999999999,
+   "ev": -0.13590599999999986,
    "confidence": 55,
    "xev": 0.0,
    "xo": 1.54,
@@ -4657,8 +4748,88 @@
   "betman:G101:260148:9189",
   "betman:G101:260148:9198"
  ],
- "odds_moves": [],
+ "odds_moves": [
+  {
+   "market_id": "betman:G101:260148:9197",
+   "home": "가시마 앤틀러스",
+   "away": "FC마치다 젤비아",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "D",
+   "from": 3.1,
+   "to": 2.95,
+   "chg": -0.0484,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260148:9202",
+   "home": "감바 오사카",
+   "away": "가시와 레이솔",
+   "market": "HANDICAP",
+   "line": 1.0,
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "D",
+   "from": 3.45,
+   "to": 3.3,
+   "chg": -0.0435,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260148:9197",
+   "home": "가시마 앤틀러스",
+   "away": "FC마치다 젤비아",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "A",
+   "from": 2.5,
+   "to": 2.55,
+   "chg": 0.02,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260148:9197",
+   "home": "가시마 앤틀러스",
+   "away": "FC마치다 젤비아",
+   "market": "1X2",
+   "line": null,
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "H",
+   "from": 2.27,
+   "to": 2.32,
+   "chg": 0.022,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260148:9202",
+   "home": "감바 오사카",
+   "away": "가시와 레이솔",
+   "market": "HANDICAP",
+   "line": 1.0,
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "A",
+   "from": 3.15,
+   "to": 3.3,
+   "chg": 0.0476,
+   "n": 1
+  }
+ ],
  "pending": [
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "클리블랜드 캐벌리어스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-16T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "포틀랜드 트레일블레이저스",
+   "away": "덴버 너게츠",
+   "kickoff": "2026-12-16T13:00+09:00"
+  },
   {
    "sport": "basketball",
    "league": "KBL",
@@ -4686,6 +4857,377 @@
    "home": "정관장 레드스파크스",
    "away": "흥국생명 핑크스파이더스",
    "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "가시마 앤틀러스",
+   "away": "FC마치다 젤비아",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "감바 오사카",
+   "away": "가시와 레이솔",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "부산KCC 이지스",
+   "away": "안양정관장 레드부스터스",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "우리은행 우리WON",
+   "away": "신한은행 에스버드",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "OK저축은행 읏맨",
+   "away": "KB손해보험 스타즈",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "정관장 레드스파크스",
+   "away": "흥국생명 핑크스파이더스",
+   "kickoff": "2026-12-16T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "FIFA 인터컨티넨탈컵",
+   "home": "파리 생제르맹",
+   "away": "마멜로디 선다운스",
+   "kickoff": "2026-12-17T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 리그컵",
+   "home": "크리스털 팰리스",
+   "away": "선덜랜드",
+   "kickoff": "2026-12-17T04:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 FA컵",
+   "home": "SSC나폴리",
+   "away": "ACF피오렌티나",
+   "kickoff": "2026-12-17T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 리그컵",
+   "home": "리버풀",
+   "away": "AFC본머스",
+   "kickoff": "2026-12-17T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "보스턴 셀틱스",
+   "away": "워싱턴 위저즈",
+   "kickoff": "2026-12-17T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-17T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "디트로이트 피스톤스",
+   "away": "피닉스 선즈",
+   "kickoff": "2026-12-17T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "인디애나 페이서스",
+   "away": "골든스테이트 워리어스",
+   "kickoff": "2026-12-17T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "올랜도 매직",
+   "away": "클리블랜드 캐벌리어스",
+   "kickoff": "2026-12-17T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "브루클린 네츠",
+   "away": "댈러스 매버릭스",
+   "kickoff": "2026-12-17T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "토론토 랩터스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-17T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "시카고 불스",
+   "away": "유타 재즈",
+   "kickoff": "2026-12-17T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "멤피스 그리즐리스",
+   "away": "마이애미 히트",
+   "kickoff": "2026-12-17T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "뉴올리언스 펠리컨스",
+   "away": "뉴욕 닉스",
+   "kickoff": "2026-12-17T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "오클라호마시티 썬더",
+   "away": "새크라멘토 킹스",
+   "kickoff": "2026-12-17T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "휴스턴 로케츠",
+   "away": "밀워키 벅스",
+   "kickoff": "2026-12-17T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "미네소타 팀버울브스",
+   "away": "LA 레이커스",
+   "kickoff": "2026-12-17T11:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "울산현대모비스 피버스",
+   "away": "원주DB 프로미",
+   "kickoff": "2026-12-17T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "삼성화재 블루팡스",
+   "away": "대한항공 점보스",
+   "kickoff": "2026-12-17T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "SOOP 수퍼스",
+   "away": "GS칼텍스 서울Kixx",
+   "kickoff": "2026-12-17T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "아탈란타BC",
+   "away": "미엘뷔AIF",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "SC브라가",
+   "away": "KF에그나티아",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "AFC아약스",
+   "away": "헤타페",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "AS모나코",
+   "away": "링컨 레드임프스",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "미트윌란",
+   "away": "HNK하이두크 스플리트",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "FK츠르베나 즈베즈다",
+   "away": "트라브존스포르",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "KAA헨트",
+   "away": "SK브란",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "파나티나이코스",
+   "away": "브라이턴&호브 앨비언",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "파포스FC",
+   "away": "하트오브 미들로디언",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "루가노",
+   "away": "신트 트라위던VV",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "트벤테",
+   "away": "카이라트 알마티",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "FK보라츠 바냐루카",
+   "away": "리가FC",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "우니베르시타테아 크라이오바",
+   "away": "코펜하겐",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "야블로네츠",
+   "away": "이베리아1999 트빌리시",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "노르셸란",
+   "away": "KuPS쿠오피오",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "인터클럽드 에스칼데스",
+   "away": "AGF오르후스",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "CSKA소피아",
+   "away": "FC툰",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "UEFA 컨퍼런스리그",
+   "home": "카우노 잘기리스",
+   "away": "SC프라이부르크",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 리그컵",
+   "home": "플리트우드 타운",
+   "away": "에버턴",
+   "kickoff": "2026-12-18T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "인디애나 페이서스",
+   "away": "포틀랜드 트레일블레이저스",
+   "kickoff": "2026-12-18T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "필라델피아 76s",
+   "away": "댈러스 매버릭스",
+   "kickoff": "2026-12-18T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "덴버 너게츠",
+   "away": "애틀랜타 호크스",
+   "kickoff": "2026-12-18T11:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "시드니FC",
+   "away": "퍼스 글로리",
+   "kickoff": "2026-12-18T17:40+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "서울삼성 썬더스",
+   "away": "고양소노 스카이거너스",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "삼성생명 블루밍스",
+   "away": "하나은행",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "한국전력 빅스톰",
+   "away": "우리카드 우리WON",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "IBK기업은행 알토스",
+   "away": "현대건설 힐스테이트",
+   "kickoff": "2026-12-18T19:00+09:00"
   }
  ],
  "stats": {
@@ -4696,6 +5238,5 @@
   "combos": 9
  },
  "outcomes": {},
- "headline": "오늘 프로토 4경기. 기준 경기는 샌안토니오 스퍼스 원정승(63%).",
- "last_attempt": "2026-12-15T22:02:52+09:00"
+ "headline": "오늘 프로토 4경기. 기준 경기는 샌안토니오 스퍼스 원정승(63%)."
 }
