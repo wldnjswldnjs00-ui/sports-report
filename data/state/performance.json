@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T07:00:52+09:00",
+ "updated": "2026-12-16T08:11:12+09:00",
  "picks": {
   "all": {
-   "n": 1532,
-   "hit_rate": 0.6273,
-   "expected": 0.6582,
-   "brier": 0.2263,
-   "logloss": 0.6435
+   "n": 1535,
+   "hit_rate": 0.6274,
+   "expected": 0.6584,
+   "brier": 0.2264,
+   "logloss": 0.6438
   },
   "30d": {
-   "n": 1510,
+   "n": 1513,
    "hit_rate": 0.6272,
-   "expected": 0.6579,
-   "brier": 0.2266,
-   "logloss": 0.6443
+   "expected": 0.6581,
+   "brier": 0.2267,
+   "logloss": 0.6446
   }
  },
  "calibration": [
@@ -25,15 +25,15 @@
   },
   {
    "bucket": "40-50%",
-   "n": 566,
-   "expected": 0.4473,
-   "actual": 0.424
+   "n": 568,
+   "expected": 0.4474,
+   "actual": 0.4243
   },
   {
    "bucket": "50-60%",
-   "n": 1886,
+   "n": 1887,
    "expected": 0.5412,
-   "actual": 0.5366
+   "actual": 0.5368
   },
   {
    "bucket": "60-70%",
@@ -49,9 +49,9 @@
   },
   {
    "bucket": "80-90%",
-   "n": 175,
+   "n": 177,
    "expected": 0.8451,
-   "actual": 0.8171
+   "actual": 0.8136
   },
   {
    "bucket": "90-100%",
@@ -63,16 +63,16 @@
  "strategies": {
   "safe": {
    "all": {
-    "n": 213,
+    "n": 215,
     "win_rate": 0.493,
-    "expected": 0.5468,
-    "roi": -0.2619
+    "expected": 0.5465,
+    "roi": -0.2629
    },
    "30d": {
-    "n": 211,
-    "win_rate": 0.4882,
-    "expected": 0.5452,
-    "roi": -0.2665
+    "n": 213,
+    "win_rate": 0.4883,
+    "expected": 0.5449,
+    "roi": -0.2674
    }
   },
   "single": {
@@ -91,16 +91,16 @@
   },
   "balanced": {
    "all": {
-    "n": 260,
-    "win_rate": 0.1885,
-    "expected": 0.2214,
-    "roi": -0.368
+    "n": 262,
+    "win_rate": 0.1947,
+    "expected": 0.2213,
+    "roi": -0.3522
    },
    "30d": {
-    "n": 256,
-    "win_rate": 0.1914,
-    "expected": 0.2201,
-    "roi": -0.3582
+    "n": 258,
+    "win_rate": 0.1977,
+    "expected": 0.22,
+    "roi": -0.3421
    }
   },
   "aggressive": {
@@ -299,8 +299,8 @@
   },
   {
    "date": "2026-12-15",
-   "n": 16,
-   "hit": 9
+   "n": 19,
+   "hit": 11
   }
  ]
 }
