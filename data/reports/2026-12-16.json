@@ -6,8 +6,8 @@
  "calibration_alpha": 0.09,
  "demo": false,
  "sources": {
-  "betman": "12개 수집",
-  "odds_api": "6개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "12개 마켓",
   "bbook": "6개 마켓",
   "selfcheck": {
@@ -5238,5 +5238,6 @@
   "combos": 9
  },
  "outcomes": {},
- "headline": "오늘 프로토 4경기. 기준 경기는 샌안토니오 스퍼스 원정승(63%)."
+ "headline": "오늘 프로토 4경기. 기준 경기는 샌안토니오 스퍼스 원정승(63%).",
+ "last_attempt": "2026-12-16T06:01:23+09:00"
 }
