@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "generated_at": "2026-12-14T19:01:11+09:00",
- "updated_at": "2026-12-15T09:31:05+09:00",
+ "updated_at": "2026-12-15T13:01:02+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.09,
  "demo": false,
@@ -4544,7 +4544,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 3.24,
+    "A": 1.19
+   }
   },
   {
    "id": "betman:G101:260148:9135",
@@ -4879,7 +4883,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.82,
+    "A": 1.67
+   }
   },
   {
    "id": "betman:G101:260148:9136",
@@ -5221,7 +5229,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.72,
+    "U": 1.76
+   }
   },
   {
    "id": "betman:G101:260148:9138",
@@ -5541,7 +5553,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.22,
+    "A": 3.03
+   }
   },
   {
    "id": "betman:G101:260148:9139",
@@ -5849,7 +5865,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.68,
+    "A": 1.8
+   }
   },
   {
    "id": "betman:G101:260148:9140",
@@ -6191,7 +6211,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.73,
+    "U": 1.75
+   }
   },
   {
    "id": "betman:G101:260148:9142",
@@ -6536,7 +6560,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.94,
+    "A": 1.58
+   }
   },
   {
    "id": "betman:G101:260148:9143",
@@ -6867,7 +6895,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.71,
+    "A": 1.77
+   }
   },
   {
    "id": "betman:G101:260148:9144",
@@ -7198,7 +7230,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.72,
+    "U": 1.76
+   }
   },
   {
    "id": "betman:G101:260148:9146",
@@ -7219,15 +7255,15 @@
    },
    "venue": "도요타센터",
    "flow": {
-    "changes": 1,
-    "at": "202612150740",
+    "changes": 3,
+    "at": "202612151022",
     "from": {
      "H": 1.36,
      "A": 2.41
     },
     "to": {
-     "H": 1.52,
-     "A": 2.03
+     "H": 1.66,
+     "A": 1.83
     },
     "pts": [
      [
@@ -7242,6 +7278,20 @@
       {
        "H": 1.52,
        "A": 2.03
+      }
+     ],
+     [
+      "202612150959",
+      {
+       "H": 1.57,
+       "A": 1.95
+      }
+     ],
+     [
+      "202612151022",
+      {
+       "H": 1.66,
+       "A": 1.83
       }
      ]
     ]
@@ -7545,7 +7595,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.66,
+    "A": 1.83
+   }
   },
   {
    "id": "betman:G101:260148:9147",
@@ -7566,8 +7620,8 @@
    },
    "venue": "도요타센터",
    "flow": {
-    "changes": 1,
-    "at": "202612150740",
+    "changes": 2,
+    "at": "202612151022",
     "from": {
      "H": 1.71,
      "A": 1.77
@@ -7586,6 +7640,13 @@
      ],
      [
       "202612150740",
+      {
+       "H": 1.71,
+       "A": 1.77
+      }
+     ],
+     [
+      "202612151022",
       {
        "H": 1.71,
        "A": 1.77
@@ -7887,7 +7948,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.71,
+    "A": 1.77
+   }
   },
   {
    "id": "betman:G101:260148:9148",
@@ -8229,7 +8294,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.73,
+    "U": 1.75
+   }
   },
   {
    "id": "betman:G101:260148:9150",
@@ -8578,7 +8647,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.59,
+    "A": 1.92
+   }
   },
   {
    "id": "betman:G101:260148:9151",
@@ -8913,7 +8986,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.79,
+    "A": 1.69
+   }
   },
   {
    "id": "betman:G101:260148:9152",
@@ -9221,7 +9298,11 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.74,
+    "U": 1.74
+   }
   },
   {
    "id": "betman:G101:260148:9154",
@@ -9586,7 +9667,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 2.52,
+    "A": 1.33
+   }
   },
   {
    "id": "betman:G101:260148:9155",
@@ -9912,7 +9997,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.78,
+    "A": 1.7
+   }
   },
   {
    "id": "betman:G101:260148:9156",
@@ -10270,7 +10359,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.72,
+    "U": 1.76
+   }
   },
   {
    "id": "betman:G101:260148:9158",
@@ -10608,7 +10701,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.22,
+    "A": 3.03
+   }
   },
   {
    "id": "betman:G101:260148:9159",
@@ -10934,7 +11031,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.69,
+    "A": 1.79
+   }
   },
   {
    "id": "betman:G101:260148:9160",
@@ -11294,7 +11395,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.73,
+    "U": 1.75
+   }
   },
   {
    "id": "betman:G101:260148:9162",
@@ -14288,31 +14393,58 @@
    "market": "OU",
    "line": 180.5,
    "odds": {
-    "O": 1.74,
-    "U": 1.74
+    "O": 1.69,
+    "U": 1.79
    },
    "venue": "김천실내체육관",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612151238",
+    "from": {
+     "U": 1.74,
+     "O": 1.74
+    },
+    "to": {
+     "U": 1.79,
+     "O": 1.69
+    },
+    "pts": [
+     [
+      "",
+      {
+       "U": 1.74,
+       "O": 1.74
+      }
+     ],
+     [
+      "202612151238",
+      {
+       "U": 1.79,
+       "O": 1.69
+      }
+     ]
+    ]
+   },
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4822,
-     "U": 0.5178
+     "O": 0.4946,
+     "U": 0.5054
     },
     "p_betman": {
-     "O": 0.5,
-     "U": 0.5
+     "O": 0.518,
+     "U": 0.482
     },
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5178,
-    "pick_odds": 1.74,
-    "ev": -0.0991,
+    "pick_prob": 0.5054,
+    "pick_odds": 1.79,
+    "ev": -0.0953,
     "value_key": "O",
-    "value_ev": -0.13,
-    "confidence": 53,
-    "upset_risk": 50,
+    "value_ev": -0.1276,
+    "confidence": 54,
+    "upset_risk": 48,
     "data_score": 35,
     "sources": [
      "베트맨 배당(해외 배당 없음)",
@@ -14322,7 +14454,7 @@
      "해외 배당 없음",
      "이변 주의"
     ],
-    "payout_rate": 0.87,
+    "payout_rate": 0.8693,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -14333,7 +14465,7 @@
     "bhist": {
      "hit": 0.5745,
      "n": 47,
-     "imp": 0.5,
+     "imp": 0.4856,
      "group": "KOVO 여자"
     }
    },
@@ -14342,12 +14474,12 @@
     "U": 1.74
    },
    "oreo": {
-    "o1": "기준점 180.5 언더 예측. 52%로 크게 앞서지는 않는다.",
+    "o1": "기준점 180.5 언더 예측. 51%로 크게 앞서지는 않는다.",
     "r": "해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다.",
     "e": "베트맨 배당이 비슷했던 KOVO 여자 47경기 중 57%가 이렇게 끝났다. 최근 맞대결은 한국도로공사 하이패스 기준 2승 0패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "기준점 180.5 언더 예측. 52%로 크게 앞서지는 않는다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 KOVO 여자 47경기 중 57%가 이렇게 끝났다. 최근 맞대결은 한국도로공사 하이패스 기준 2승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "기준점 180.5 언더 예측. 51%로 크게 앞서지는 않는다. 해외 배당이 없어 베트맨 배당에서 발행처 몫을 걷어낸 확률로 봤다. 베트맨 배당이 비슷했던 KOVO 여자 47경기 중 57%가 이렇게 끝났다. 최근 맞대결은 한국도로공사 하이패스 기준 2승 0패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -22220,125 +22352,6 @@
  ],
  "upsets": [
   {
-   "market_id": "betman:G101:260148:9142",
-   "match": "2026-12-15|멤피스 그리즐리스|골든스테이트 워리어스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "멤피스 그리즐리스",
-   "away": "골든스테이트 워리어스",
-   "market": "WL",
-   "line": null,
-   "game_no": 9142,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "H",
-   "p": 0.5086,
-   "odds": 1.94,
-   "x_odds": 2.02,
-   "x_kind": "직접",
-   "ev": -0.013315999999999883,
-   "confidence": 37,
-   "xev": 0.027372000000000174,
-   "xo": 2.02,
-   "upset_risk": 49,
-   "single": false,
-   "score": 0.4398,
-   "reasons": [
-    "팀 레이팅은 68%로 해외 시장보다 높게 봄",
-    "해외 기준 추정 확률 51%의 박빙"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260148:9150",
-   "match": "2026-12-15|피닉스 선즈|애틀랜타 호크스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "피닉스 선즈",
-   "away": "애틀랜타 호크스",
-   "market": "WL",
-   "line": null,
-   "game_no": 9150,
-   "round": "260148",
-   "kickoff": "2026-12-15T11:00+09:00",
-   "outcome": "A",
-   "p": 0.4686,
-   "odds": 1.92,
-   "x_odds": 2.2,
-   "x_kind": "직접",
-   "ev": -0.10028800000000004,
-   "confidence": 44,
-   "xev": 0.03092000000000006,
-   "xo": 2.2,
-   "upset_risk": 47,
-   "single": false,
-   "score": 0.3863,
-   "reasons": [
-    "팀 레이팅은 60%로 해외 시장보다 높게 봄",
-    "해외 기준 추정 확률 47%의 박빙"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260148:9134",
-   "match": "2026-12-15|시카고 불스|마이애미 히트",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "시카고 불스",
-   "away": "마이애미 히트",
-   "market": "WL",
-   "line": null,
-   "game_no": 9134,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "H",
-   "p": 0.3063,
-   "odds": 3.24,
-   "x_odds": 3.65,
-   "x_kind": "직접",
-   "ev": -0.007587999999999928,
-   "confidence": 51,
-   "xev": 0.11799500000000007,
-   "xo": 3.65,
-   "upset_risk": 29,
-   "single": false,
-   "score": 0.3153,
-   "reasons": [
-    "팀 레이팅은 43%로 해외 시장보다 높게 봄"
-   ]
-  },
-  {
-   "market_id": "betman:G101:260148:9146",
-   "match": "2026-12-15|휴스턴 로케츠|뉴욕 닉스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "휴스턴 로케츠",
-   "away": "뉴욕 닉스",
-   "market": "WL",
-   "line": null,
-   "game_no": 9146,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:30+09:00",
-   "outcome": "A",
-   "p": 0.4033,
-   "odds": 2.03,
-   "x_odds": 2.56,
-   "x_kind": "직접",
-   "ev": -0.18130100000000005,
-   "confidence": 58,
-   "xev": 0.03244800000000003,
-   "xo": 2.56,
-   "upset_risk": 40,
-   "single": false,
-   "score": 0.3148,
-   "reasons": [
-    "해외 배당이 비슷했던 NBA 607경기에서 실제 43% 적중(해외 배당 확률 39%)",
-    "해외 기준 추정 확률 40%의 박빙"
-   ]
-  },
-  {
    "market_id": "betman:G101:260148:9197",
    "match": "2026-12-16|가시마 앤틀러스|FC마치다 젤비아",
    "league": "일본 J1리그",
@@ -22395,348 +22408,68 @@
    "reasons": [
     "팀 레이팅은 37%로 해외 시장보다 높게 봄"
    ]
-  }
- ],
- "handi_picks": [
-  {
-   "market_id": "betman:G101:260148:9143",
-   "match": "2026-12-15|멤피스 그리즐리스|골든스테이트 워리어스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "멤피스 그리즐리스",
-   "away": "골든스테이트 워리어스",
-   "market": "HANDICAP",
-   "line": 2.5,
-   "game_no": 9143,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "H",
-   "p": 0.537,
-   "odds": 1.71,
-   "x_odds": 1.83,
-   "x_kind": "환산",
-   "ev": -0.08172999999999997,
-   "confidence": 61,
-   "xev": -0.017289999999999917,
-   "xo": 1.83,
-   "upset_risk": 46,
-   "single": false,
-   "hist_hit": 0.5282,
-   "hist_n": 354,
-   "score": 0.5278
   },
   {
-   "market_id": "betman:G101:260148:9147",
-   "match": "2026-12-15|휴스턴 로케츠|뉴욕 닉스",
-   "league": "NBA",
-   "sport": "basketball",
+   "market_id": "betman:G101:260148:9171",
+   "match": "2026-12-15|현대캐피탈 스카이워커스|우리카드 우리WON",
+   "league": "KOVO 남자",
+   "sport": "volleyball",
    "date": "2026-12-15",
-   "home": "휴스턴 로케츠",
-   "away": "뉴욕 닉스",
-   "market": "HANDICAP",
-   "line": -2.5,
-   "game_no": 9147,
+   "home": "현대캐피탈 스카이워커스",
+   "away": "우리카드 우리WON",
+   "market": "WL",
+   "line": null,
+   "game_no": 9171,
    "round": "260148",
-   "kickoff": "2026-12-15T10:30+09:00",
-   "outcome": "H",
-   "p": 0.5383,
-   "odds": 1.71,
-   "x_odds": 1.81,
-   "x_kind": "환산",
-   "ev": -0.079507,
-   "confidence": 58,
-   "xev": -0.02567699999999995,
-   "xo": 1.81,
-   "upset_risk": 46,
-   "single": false,
-   "hist_hit": 0.5189,
-   "hist_n": 607,
-   "score": 0.5216
-  },
-  {
-   "market_id": "betman:G101:260148:9135",
-   "match": "2026-12-15|시카고 불스|마이애미 히트",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "시카고 불스",
-   "away": "마이애미 히트",
-   "market": "HANDICAP",
-   "line": 7.5,
-   "game_no": 9135,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
+   "kickoff": "2026-12-15T19:00+09:00",
    "outcome": "A",
-   "p": 0.5105,
-   "odds": 1.67,
-   "x_odds": 1.95,
-   "x_kind": "환산",
-   "ev": -0.14746500000000007,
-   "confidence": 62,
-   "xev": -0.004525000000000112,
-   "xo": 1.95,
-   "upset_risk": 49,
-   "single": false,
-   "hist_hit": 0.5124,
-   "hist_n": 769,
-   "score": 0.5109
-  },
-  {
-   "market_id": "betman:G101:260148:9159",
-   "match": "2026-12-15|LA 레이커스|뉴올리언스 펠리컨스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "LA 레이커스",
-   "away": "뉴올리언스 펠리컨스",
-   "market": "HANDICAP",
-   "line": -6.5,
-   "game_no": 9159,
-   "round": "260148",
-   "kickoff": "2026-12-15T12:00+09:00",
-   "outcome": "A",
-   "p": 0.5008,
-   "odds": 1.79,
-   "x_odds": 2.01,
-   "x_kind": "환산",
-   "ev": -0.103568,
-   "confidence": 59,
-   "xev": 0.006607999999999947,
-   "xo": 2.01,
-   "upset_risk": 50,
-   "single": true,
-   "hist_hit": 0.5128,
-   "hist_n": 663,
-   "score": 0.5091
-  },
-  {
-   "market_id": "betman:G101:260148:9155",
-   "match": "2026-12-15|유타 재즈|미네소타 팀버울브스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "유타 재즈",
-   "away": "미네소타 팀버울브스",
-   "market": "HANDICAP",
-   "line": 5.5,
-   "game_no": 9155,
-   "round": "260148",
-   "kickoff": "2026-12-15T11:00+09:00",
-   "outcome": "H",
-   "p": 0.5121,
-   "odds": 1.78,
-   "x_odds": 1.93,
-   "x_kind": "환산",
-   "ev": -0.08846200000000004,
-   "confidence": 59,
-   "xev": -0.011647000000000074,
-   "xo": 1.93,
-   "upset_risk": 49,
-   "single": true,
-   "hist_hit": 0.4989,
-   "hist_n": 451,
-   "score": 0.502
-  },
-  {
-   "market_id": "betman:G101:260148:9139",
-   "match": "2026-12-15|댈러스 매버릭스|밀워키 벅스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "댈러스 매버릭스",
-   "away": "밀워키 벅스",
-   "market": "HANDICAP",
-   "line": -6.5,
-   "game_no": 9139,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "H",
-   "p": 0.5182,
-   "odds": 1.68,
-   "x_odds": 1.88,
-   "x_kind": "환산",
-   "ev": -0.1294240000000001,
+   "p": 0.2615,
+   "odds": 3.16,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.17365999999999993,
    "confidence": 55,
-   "xev": -0.02578400000000003,
-   "xo": 1.88,
-   "upset_risk": 48,
-   "single": false,
-   "hist_hit": 0.4872,
-   "hist_n": 663,
-   "score": 0.4952
-  }
- ],
- "ou_picks": [
-  {
-   "market_id": "betman:G101:260148:9156",
-   "match": "2026-12-15|유타 재즈|미네소타 팀버울브스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "유타 재즈",
-   "away": "미네소타 팀버울브스",
-   "market": "OU",
-   "line": 228.5,
-   "game_no": 9156,
-   "round": "260148",
-   "kickoff": "2026-12-15T11:00+09:00",
-   "outcome": "U",
-   "p": 0.5696,
-   "odds": 1.76,
-   "x_odds": 1.74,
-   "x_kind": "환산",
-   "ev": 0.0024960000000000537,
-   "confidence": 65,
-   "xev": -0.008896000000000015,
-   "xo": 1.74,
-   "upset_risk": 43,
+   "xev": 0.0,
+   "xo": 3.16,
+   "upset_risk": 27,
    "single": true,
-   "hist_hit": 0.5846,
-   "hist_n": 12952,
-   "score": 0.574
+   "score": 0.1862,
+   "reasons": [
+    "팀 레이팅은 32%로 해외 시장보다 높게 봄"
+   ]
   },
   {
-   "market_id": "betman:G101:260148:9148",
-   "match": "2026-12-15|휴스턴 로케츠|뉴욕 닉스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "휴스턴 로케츠",
-   "away": "뉴욕 닉스",
-   "market": "OU",
-   "line": 214.5,
-   "game_no": 9148,
+   "market_id": "betman:G101:260148:9201",
+   "match": "2026-12-16|감바 오사카|가시와 레이솔",
+   "league": "일본 J1리그",
+   "sport": "soccer",
+   "date": "2026-12-16",
+   "home": "감바 오사카",
+   "away": "가시와 레이솔",
+   "market": "1X2",
+   "line": null,
+   "game_no": 9201,
    "round": "260148",
-   "kickoff": "2026-12-15T10:30+09:00",
-   "outcome": "U",
-   "p": 0.5317,
-   "odds": 1.75,
-   "x_odds": 1.87,
-   "x_kind": "환산",
-   "ev": -0.06952500000000006,
-   "confidence": 63,
-   "xev": -0.005721000000000087,
-   "xo": 1.87,
-   "upset_risk": 47,
-   "single": false,
-   "hist_hit": 0.5384,
-   "hist_n": 12952,
-   "score": 0.5336
-  },
-  {
-   "market_id": "betman:G101:260148:9140",
-   "match": "2026-12-15|댈러스 매버릭스|밀워키 벅스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "댈러스 매버릭스",
-   "away": "밀워키 벅스",
-   "market": "OU",
-   "line": 232.5,
-   "game_no": 9140,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "U",
-   "p": 0.5253,
-   "odds": 1.75,
-   "x_odds": 1.89,
-   "x_kind": "환산",
-   "ev": -0.08072500000000005,
-   "confidence": 63,
-   "xev": -0.0071830000000000505,
-   "xo": 1.89,
-   "upset_risk": 47,
-   "single": false,
-   "hist_hit": 0.5263,
-   "hist_n": 12952,
-   "score": 0.5238
-  },
-  {
-   "market_id": "betman:G101:260148:9144",
-   "match": "2026-12-15|멤피스 그리즐리스|골든스테이트 워리어스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "멤피스 그리즐리스",
-   "away": "골든스테이트 워리어스",
-   "market": "OU",
-   "line": 224.5,
-   "game_no": 9144,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "U",
-   "p": 0.5092,
-   "odds": 1.76,
-   "x_odds": 1.97,
-   "x_kind": "환산",
-   "ev": -0.10380800000000001,
-   "confidence": 61,
-   "xev": 0.0031239999999999046,
-   "xo": 1.97,
-   "upset_risk": 49,
-   "single": false,
-   "hist_hit": 0.5147,
-   "hist_n": 12952,
-   "score": 0.5122
-  },
-  {
-   "market_id": "betman:G101:260148:9152",
-   "match": "2026-12-15|피닉스 선즈|애틀랜타 호크스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "피닉스 선즈",
-   "away": "애틀랜타 호크스",
-   "market": "OU",
-   "line": 223.5,
-   "game_no": 9152,
-   "round": "260148",
-   "kickoff": "2026-12-15T11:00+09:00",
-   "outcome": "U",
-   "p": 0.503,
-   "odds": 1.74,
-   "x_odds": 1.98,
-   "x_kind": "환산",
-   "ev": -0.12478,
-   "confidence": 61,
-   "xev": -0.0040599999999999525,
-   "xo": 1.98,
-   "upset_risk": 50,
-   "single": false,
-   "hist_hit": 0.5015,
-   "hist_n": 12952,
-   "score": 0.5017
-  },
-  {
-   "market_id": "betman:G101:260148:9136",
-   "match": "2026-12-15|시카고 불스|마이애미 히트",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "시카고 불스",
-   "away": "마이애미 히트",
-   "market": "OU",
-   "line": 234.5,
-   "game_no": 9136,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "U",
-   "p": 0.502,
-   "odds": 1.76,
-   "x_odds": 1.99,
-   "x_kind": "환산",
-   "ev": -0.11648000000000003,
-   "confidence": 62,
-   "xev": -0.0010200000000000209,
-   "xo": 1.99,
-   "upset_risk": 50,
-   "single": false,
-   "hist_hit": 0.5015,
-   "hist_n": 12952,
-   "score": 0.5014
+   "kickoff": "2026-12-16T19:00+09:00",
+   "outcome": "H",
+   "p": 0.2636,
+   "odds": 3.3,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.13012,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 3.3,
+   "upset_risk": 51,
+   "single": true,
+   "score": 0.1793,
+   "reasons": [
+    "팀 레이팅은 31%로 해외 시장보다 높게 봄"
+   ]
   }
  ],
+ "handi_picks": [],
+ "ou_picks": [],
  "top_pick": {
   "market_id": "betman:G101:260148:9171",
   "match": "2026-12-15|현대캐피탈 스카이워커스|우리카드 우리WON",
@@ -22787,58 +22520,6 @@
    "xev": 0.0,
    "xo": 1.2,
    "upset_risk": 27,
-   "single": true,
-   "dog": false
-  },
-  {
-   "market_id": "betman:G101:260148:9138",
-   "match": "2026-12-15|댈러스 매버릭스|밀워키 벅스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "댈러스 매버릭스",
-   "away": "밀워키 벅스",
-   "market": "WL",
-   "line": null,
-   "game_no": 9138,
-   "round": "260148",
-   "kickoff": "2026-12-15T10:00+09:00",
-   "outcome": "H",
-   "p": 0.7006,
-   "odds": 1.22,
-   "x_odds": 1.39,
-   "x_kind": "직접",
-   "ev": -0.14526800000000006,
-   "confidence": 67,
-   "xev": -0.026166000000000023,
-   "xo": 1.39,
-   "upset_risk": 29,
-   "single": false,
-   "dog": false
-  },
-  {
-   "market_id": "betman:G101:260148:9158",
-   "match": "2026-12-15|LA 레이커스|뉴올리언스 펠리컨스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-15",
-   "home": "LA 레이커스",
-   "away": "뉴올리언스 펠리컨스",
-   "market": "WL",
-   "line": null,
-   "game_no": 9158,
-   "round": "260148",
-   "kickoff": "2026-12-15T12:00+09:00",
-   "outcome": "H",
-   "p": 0.6939,
-   "odds": 1.22,
-   "x_odds": 1.41,
-   "x_kind": "직접",
-   "ev": -0.15344200000000008,
-   "confidence": 60,
-   "xev": -0.021601000000000092,
-   "xo": 1.41,
-   "upset_risk": 29,
    "single": true,
    "dog": false
   },
@@ -22895,28 +22576,80 @@
    "dog": false
   },
   {
-   "market_id": "betman:G101:260148:9154",
-   "match": "2026-12-15|유타 재즈|미네소타 팀버울브스",
-   "league": "NBA",
+   "market_id": "betman:G101:260148:9166",
+   "match": "2026-12-15|서울SK 나이츠|수원KT 소닉붐",
+   "league": "KBL",
    "sport": "basketball",
    "date": "2026-12-15",
-   "home": "유타 재즈",
-   "away": "미네소타 팀버울브스",
+   "home": "서울SK 나이츠",
+   "away": "수원KT 소닉붐",
    "market": "WL",
    "line": null,
-   "game_no": 9154,
+   "game_no": 9166,
    "round": "260148",
-   "kickoff": "2026-12-15T11:00+09:00",
-   "outcome": "A",
-   "p": 0.6295,
-   "odds": 1.33,
-   "x_odds": 1.55,
-   "x_kind": "직접",
-   "ev": -0.16276500000000005,
-   "confidence": 70,
-   "xev": -0.024275000000000047,
-   "xo": 1.55,
-   "upset_risk": 36,
+   "kickoff": "2026-12-15T19:00+09:00",
+   "outcome": "H",
+   "p": 0.6062,
+   "odds": 1.49,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.09676200000000001,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 1.49,
+   "upset_risk": 39,
+   "single": true,
+   "dog": false
+  },
+  {
+   "market_id": "betman:G101:260148:9164",
+   "match": "2026-12-15|애들레이드 유나이티드|브리즈번 로어",
+   "league": "호주 A리그",
+   "sport": "soccer",
+   "date": "2026-12-15",
+   "home": "애들레이드 유나이티드",
+   "away": "브리즈번 로어",
+   "market": "OU",
+   "line": 3.5,
+   "game_no": 9164,
+   "round": "260148",
+   "kickoff": "2026-12-15T17:30+09:00",
+   "outcome": "U",
+   "p": 0.6016,
+   "odds": 1.52,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.08556799999999998,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 1.52,
+   "upset_risk": 42,
+   "single": true,
+   "dog": false
+  },
+  {
+   "market_id": "betman:G101:260148:9187",
+   "match": "2026-12-16|맨체스터 시티|브래드퍼드 시티",
+   "league": "잉글랜드 리그컵",
+   "sport": "soccer",
+   "date": "2026-12-16",
+   "home": "맨체스터 시티",
+   "away": "브래드퍼드 시티",
+   "market": "OU",
+   "line": 3.5,
+   "game_no": 9187,
+   "round": "260148",
+   "kickoff": "2026-12-16T05:00+09:00",
+   "outcome": "O",
+   "p": 0.5842,
+   "odds": 1.5,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.12369999999999992,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 1.5,
+   "upset_risk": 41,
    "single": true,
    "dog": false
   }
@@ -22951,9 +22684,9 @@
    "kickoff": "2026-12-15T10:30+09:00",
    "outcome": "A",
    "from": 2.41,
-   "to": 2.03,
-   "chg": -0.1577,
-   "n": 1
+   "to": 1.83,
+   "chg": -0.2407,
+   "n": 3
   },
   {
    "market_id": "betman:G101:260148:9118",
@@ -23047,6 +22780,19 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260148:9177",
+   "home": "한국도로공사 하이패스",
+   "away": "현대건설 힐스테이트",
+   "market": "OU",
+   "line": 180.5,
+   "kickoff": "2026-12-15T19:00+09:00",
+   "outcome": "O",
+   "from": 1.74,
+   "to": 1.69,
+   "chg": -0.0287,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260148:9131",
    "home": "보스턴 셀틱스",
    "away": "워싱턴 위저즈",
@@ -23083,6 +22829,19 @@
    "from": 1.13,
    "to": 1.16,
    "chg": 0.0265,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260148:9177",
+   "home": "한국도로공사 하이패스",
+   "away": "현대건설 힐스테이트",
+   "market": "OU",
+   "line": 180.5,
+   "kickoff": "2026-12-15T19:00+09:00",
+   "outcome": "U",
+   "from": 1.74,
+   "to": 1.79,
+   "chg": 0.0287,
    "n": 1
   },
   {
@@ -23164,19 +22923,6 @@
    "n": 1
   },
   {
-   "market_id": "betman:G101:260148:9146",
-   "home": "휴스턴 로케츠",
-   "away": "뉴욕 닉스",
-   "market": "WL",
-   "line": null,
-   "kickoff": "2026-12-15T10:30+09:00",
-   "outcome": "H",
-   "from": 1.36,
-   "to": 1.52,
-   "chg": 0.1176,
-   "n": 1
-  },
-  {
    "market_id": "betman:G101:260148:9130",
    "home": "보스턴 셀틱스",
    "away": "워싱턴 위저즈",
@@ -23187,6 +22933,19 @@
    "from": 1.04,
    "to": 1.19,
    "chg": 0.1442,
+   "n": 3
+  },
+  {
+   "market_id": "betman:G101:260148:9146",
+   "home": "휴스턴 로케츠",
+   "away": "뉴욕 닉스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-15T10:30+09:00",
+   "outcome": "H",
+   "from": 1.36,
+   "to": 1.66,
+   "chg": 0.2206,
    "n": 3
   }
  ],
