@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "generated_at": "2026-12-17T19:01:17+09:00",
- "updated_at": "2026-12-17T22:01:29+09:00",
+ "updated_at": "2026-12-17T23:06:09+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.09,
  "demo": false,
@@ -2915,7 +2915,7 @@
      "games": [
       {
        "d": "08.09",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "4:2",
        "m": 2.0,
        "h": false
@@ -2964,7 +2964,7 @@
       },
       {
        "d": "11.21",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "0:0",
        "m": 0.0,
        "h": false
@@ -3005,7 +3005,7 @@
      "games": [
       {
        "d": "04.25",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "2:1",
        "m": 1.0,
        "h": true
@@ -3019,7 +3019,7 @@
       },
       {
        "d": "10.23",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "1:2",
        "m": -1.0,
        "h": false
@@ -3165,7 +3165,7 @@
      "games": [
       {
        "d": "08.09",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "4:2",
        "m": 2.0,
        "h": false
@@ -3214,7 +3214,7 @@
       },
       {
        "d": "11.21",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "0:0",
        "m": 0.0,
        "h": false
@@ -3255,7 +3255,7 @@
      "games": [
       {
        "d": "04.25",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "2:1",
        "m": 1.0,
        "h": true
@@ -3269,7 +3269,7 @@
       },
       {
        "d": "10.23",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "1:2",
        "m": -1.0,
        "h": false
@@ -3410,7 +3410,7 @@
      "games": [
       {
        "d": "08.09",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "4:2",
        "m": 2.0,
        "h": false
@@ -3459,7 +3459,7 @@
       },
       {
        "d": "11.21",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "0:0",
        "m": 0.0,
        "h": false
@@ -3500,7 +3500,7 @@
      "games": [
       {
        "d": "04.25",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "2:1",
        "m": 1.0,
        "h": true
@@ -3514,7 +3514,7 @@
       },
       {
        "d": "10.23",
-       "o": "브리즈번 로어",
+       "o": "브리즈번로어",
        "s": "1:2",
        "m": -1.0,
        "h": false
@@ -4572,6 +4572,34 @@
  "pending": [
   {
    "sport": "basketball",
+   "league": "NBA",
+   "home": "인디애나 페이서스",
+   "away": "포틀랜드 트레일블레이저스",
+   "kickoff": "2026-12-18T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "필라델피아 76s",
+   "away": "댈러스 매버릭스",
+   "kickoff": "2026-12-18T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "덴버 너게츠",
+   "away": "애틀랜타 호크스",
+   "kickoff": "2026-12-18T11:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "시드니FC",
+   "away": "퍼스 글로리",
+   "kickoff": "2026-12-18T17:40+09:00"
+  },
+  {
+   "sport": "basketball",
    "league": "KBL",
    "home": "서울삼성 썬더스",
    "away": "고양소노 스카이거너스",
@@ -4597,6 +4625,370 @@
    "home": "IBK기업은행 알토스",
    "away": "현대건설 힐스테이트",
    "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "서울삼성 썬더스",
+   "away": "고양소노 스카이거너스",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "삼성생명 블루밍스",
+   "away": "하나은행",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "한국전력 빅스톰",
+   "away": "우리카드 우리WON",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "IBK기업은행 알토스",
+   "away": "현대건설 힐스테이트",
+   "kickoff": "2026-12-18T19:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "프랑스 FA컵",
+   "home": "OGC니스",
+   "away": "툴루즈",
+   "kickoff": "2026-12-19T02:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "프로시노네",
+   "away": "SS라치오",
+   "kickoff": "2026-12-19T02:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "네덜란드 에레디비시",
+   "home": "텔스타",
+   "away": "빌럼II",
+   "kickoff": "2026-12-19T04:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "독일 분데스리가",
+   "home": "바이에른 뮌헨",
+   "away": "베르더 브레멘",
+   "kickoff": "2026-12-19T04:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "US레체",
+   "away": "인테르나치오날레 밀라노",
+   "kickoff": "2026-12-19T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "웨스트브로미치 앨비언",
+   "away": "셰필드 유나이티드",
+   "kickoff": "2026-12-19T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "오클라호마시티 썬더",
+   "kickoff": "2026-12-19T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "워싱턴 위저즈",
+   "away": "뉴욕 닉스",
+   "kickoff": "2026-12-19T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "토론토 랩터스",
+   "away": "골든스테이트 워리어스",
+   "kickoff": "2026-12-19T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "보스턴 셀틱스",
+   "away": "유타 재즈",
+   "kickoff": "2026-12-19T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "브루클린 네츠",
+   "away": "올랜도 매직",
+   "kickoff": "2026-12-19T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "디트로이트 피스톤스",
+   "away": "클리블랜드 캐벌리어스",
+   "kickoff": "2026-12-19T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "마이애미 히트",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "멤피스 그리즐리스",
+   "away": "휴스턴 로케츠",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "밀워키 벅스",
+   "away": "피닉스 선즈",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "미네소타 팀버울브스",
+   "away": "LA 레이커스",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "뉴올리언스 펠리컨스",
+   "away": "새크라멘토 킹스",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샌안토니오 스퍼스",
+   "away": "시카고 불스",
+   "kickoff": "2026-12-19T10:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "미국 메이저리그사커",
+   "home": "밴쿠버 화이트캡스FC",
+   "away": "뉴잉글랜드 레벌루션",
+   "kickoff": "2026-12-19T11:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "웰링턴 피닉스",
+   "away": "오클랜드FC",
+   "kickoff": "2026-12-19T13:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "제프 유나이티드",
+   "away": "세레소 오사카",
+   "kickoff": "2026-12-19T13:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "교토 상가FC",
+   "away": "파지아노 오카야마",
+   "kickoff": "2026-12-19T13:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "미토 홀리호크",
+   "away": "FC도쿄",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "나고야 그램퍼스",
+   "away": "산프레체 히로시마",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "부산KCC 이지스",
+   "away": "울산현대모비스 피버스",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "서울SK 나이츠",
+   "away": "원주DB 프로미",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "우리은행 우리WON",
+   "away": "BNK 썸",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "현대캐피탈 스카이워커스",
+   "away": "KB손해보험 스타즈",
+   "kickoff": "2026-12-19T14:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "아비스파 후쿠오카",
+   "away": "시미즈 에스펄스",
+   "kickoff": "2026-12-19T14:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "V바렌 나가사키",
+   "away": "우라와 레드",
+   "kickoff": "2026-12-19T14:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "브리즈번 로어",
+   "away": "웨스턴시드니 원더러스",
+   "kickoff": "2026-12-19T15:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "가시마 앤틀러스",
+   "away": "도쿄 베르디",
+   "kickoff": "2026-12-19T15:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "비셀 고베",
+   "away": "요코하마 F마리노스",
+   "kickoff": "2026-12-19T15:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "가와사키 프론탈레",
+   "away": "가시와 레이솔",
+   "kickoff": "2026-12-19T16:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 J1리그",
+   "home": "감바 오사카",
+   "away": "FC마치다 젤비아",
+   "kickoff": "2026-12-19T16:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "신한은행 에스버드",
+   "away": "KB 스타즈",
+   "kickoff": "2026-12-19T16:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "한국도로공사 하이패스",
+   "away": "흥국생명 핑크스파이더스",
+   "kickoff": "2026-12-19T16:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "수원KT 소닉붐",
+   "away": "창원LG 세이커스",
+   "kickoff": "2026-12-19T16:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "멜버른 시티",
+   "away": "멜버른 빅토리",
+   "kickoff": "2026-12-19T17:40+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "버밍엄 시티",
+   "away": "웨스트햄 유나이티드",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "브리스틀 시티",
+   "away": "카디프 시티",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "밀월",
+   "away": "찰턴 애슬레틱",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "스완지 시티",
+   "away": "프레스턴 노스엔드",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "왓포드",
+   "away": "볼턴 원더러스",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "브렌트퍼드",
+   "away": "뉴캐슬 유나이티드",
+   "kickoff": "2026-12-19T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "스페인 라리가",
+   "home": "세비야",
+   "away": "라싱 산탄데르",
+   "kickoff": "2026-12-19T22:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "US사수올로",
+   "away": "파르마",
+   "kickoff": "2026-12-19T23:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "독일 분데스리가",
+   "home": "바이어04 레버쿠젠",
+   "away": "프랑크푸르트",
+   "kickoff": "2026-12-19T23:30+09:00"
   }
  ],
  "stats": {
