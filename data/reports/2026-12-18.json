@@ -90534,7 +90534,7 @@
       "upset_risk": 32,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.28
      },
      {
@@ -90712,7 +90712,7 @@
       "upset_risk": 32,
       "single": true,
       "dog": false,
-      "result": "hit",
+      "result": null,
       "odds_now": 1.28
      }
     ],
@@ -90728,8 +90728,8 @@
     "key": "betman:G101:260150:9400:H+betman:G101:260150:9426:H",
     "strategy": "safe",
     "rank": 5,
-    "result": "win",
-    "return": 15700,
+    "result": "pending",
+    "return": null,
     "total_now": 1.57
    },
    {
@@ -92408,7 +92408,8 @@
    "upset_risk": 40,
    "single": true,
    "dog": true,
-   "kelly": 0.0028
+   "kelly": 0.0028,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:260150:9412",
@@ -92435,7 +92436,8 @@
    "upset_risk": 47,
    "single": true,
    "dog": true,
-   "kelly": 0.0022
+   "kelly": 0.0022,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -94842,7 +94844,6 @@
   "betman:G101:260150:9422": "H",
   "betman:G101:260150:9423": "H",
   "betman:G101:260150:9424": "U",
-  "betman:G101:260150:9426": "H",
   "betman:G101:260150:9427": "H",
   "betman:G101:260150:9428": "U"
  },

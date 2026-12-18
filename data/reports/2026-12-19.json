@@ -6,8 +6,8 @@
  "calibration_alpha": 0.08,
  "demo": false,
  "sources": {
-  "betman": "273개 수집",
-  "odds_api": "56개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "273개 마켓",
   "bbook": "217개 마켓",
   "selfcheck": {
@@ -83128,7 +83128,8 @@
    "upset_risk": 34,
    "single": true,
    "dog": true,
-   "kelly": 0.0059
+   "kelly": 0.0059,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9506",
@@ -83155,7 +83156,8 @@
    "upset_risk": 18,
    "single": true,
    "dog": true,
-   "kelly": 0.0045
+   "kelly": 0.0045,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9470",
@@ -83182,7 +83184,8 @@
    "upset_risk": 34,
    "single": false,
    "dog": true,
-   "kelly": 0.008
+   "kelly": 0.008,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9466",
@@ -83209,7 +83212,8 @@
    "upset_risk": 19,
    "single": false,
    "dog": true,
-   "kelly": 0.0041
+   "kelly": 0.0041,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9494",
@@ -83236,7 +83240,8 @@
    "upset_risk": 35,
    "single": false,
    "dog": true,
-   "kelly": 0.0072
+   "kelly": 0.0072,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9474",
@@ -83263,7 +83268,8 @@
    "upset_risk": 17,
    "single": false,
    "dog": true,
-   "kelly": 0.0025
+   "kelly": 0.0025,
+   "result": null
   }
  ],
  "upsets": [
@@ -84739,5 +84745,6 @@
   "combos": 52
  },
  "outcomes": {},
- "headline": "오늘 프로토 57경기. 기준 경기는 마이애미 히트 홈승(79%). 이후 24경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 57경기. 기준 경기는 마이애미 히트 홈승(79%). 이후 24경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-18T23:06:26+09:00"
 }
