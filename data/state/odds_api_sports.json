@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "keys": [
   "americanfootball_ncaaf",
   "americanfootball_ncaaf_championship_winner",
@@ -52,7 +52,6 @@
   "soccer_greece_super_league",
   "soccer_italy_serie_a",
   "soccer_italy_serie_b",
-  "soccer_japan_j_league",
   "soccer_netherlands_eredivisie",
   "soccer_portugal_primeira_liga",
   "soccer_saudi_arabia_pro_league",
@@ -63,8 +62,7 @@
   "soccer_turkey_super_league",
   "soccer_uefa_champs_league",
   "soccer_uefa_europa_league",
-  "soccer_uefa_nations_league",
-  "soccer_usa_mls"
+  "soccer_uefa_nations_league"
  ],
  "titles": {
   "americanfootball_ncaaf": "NCAAF",
@@ -118,7 +116,6 @@
   "soccer_greece_super_league": "Super League - Greece",
   "soccer_italy_serie_a": "Serie A - Italy",
   "soccer_italy_serie_b": "Serie B - Italy",
-  "soccer_japan_j_league": "J League",
   "soccer_netherlands_eredivisie": "Dutch Eredivisie",
   "soccer_portugal_primeira_liga": "Primeira Liga - Portugal",
   "soccer_saudi_arabia_pro_league": "Saudi Pro League",
@@ -129,7 +126,6 @@
   "soccer_turkey_super_league": "Turkey Super League",
   "soccer_uefa_champs_league": "UEFA Champions League",
   "soccer_uefa_europa_league": "UEFA Europa League",
-  "soccer_uefa_nations_league": "UEFA Nations League",
-  "soccer_usa_mls": "MLS"
+  "soccer_uefa_nations_league": "UEFA Nations League"
  }
 }
