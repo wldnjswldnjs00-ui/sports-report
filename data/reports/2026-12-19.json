@@ -39585,7 +39585,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. US사수올로 선택이 맞았다.",
+    "r": "추정 확률 49%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9627",
@@ -39862,7 +39869,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 파르마 핸디, 결과는 US사수올로 핸디.",
+    "r": "발행 당시 이변 위험이 52로 이미 높았다. 추정 확률이 49%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9628",
@@ -40134,7 +40148,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 53%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9630",
@@ -40404,7 +40425,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 바이어04 레버쿠젠 선택이 맞았다.",
+    "r": "추정 확률 63%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9631",
@@ -40668,7 +40696,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 바이어04 레버쿠젠 핸디 선택이 맞았다.",
+    "r": "추정 확률 44%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9632",
@@ -40930,7 +40965,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 프랑크푸르트 핸디, 결과는 바이어04 레버쿠젠 핸디.",
+    "r": "발행 당시 이변 위험이 44로 이미 높았다. 추정 확률이 54%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9633",
@@ -41188,7 +41230,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9635",
@@ -41489,7 +41538,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 아우크스부르크 선택이 맞았다.",
+    "r": "추정 확률 61%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9636",
@@ -41784,7 +41840,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 아우크스부르크 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 60로 이미 높았다. 추정 확률이 38%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9637",
@@ -42077,7 +42140,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 파더보른07 핸디 선택이 맞았다.",
+    "r": "추정 확률 60%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9638",
@@ -42336,7 +42406,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9640",
@@ -42608,7 +42685,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 FSV마인츠05, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 52로 이미 높았다. 추정 확률이 48%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9641",
@@ -42902,7 +42986,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 쾰른 핸디 선택이 맞았다.",
+    "r": "추정 확률 53%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9642",
@@ -43164,7 +43255,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 쾰른 핸디 선택이 맞았다.",
+    "r": "추정 확률 74%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9643",
@@ -43422,7 +43520,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "추정 확률 60%는 40%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260150:9645",
@@ -43724,7 +43829,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 엘버스베르크, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 46로 이미 높았다. 추정 확률이 52%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9646",
@@ -44019,7 +44131,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 함부르크 핸디 선택이 맞았다.",
+    "r": "추정 확률 43%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9647",
@@ -44312,7 +44431,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 함부르크 핸디 선택이 맞았다.",
+    "r": "추정 확률 67%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9648",
@@ -44597,7 +44723,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 58%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9650",
@@ -44869,7 +45002,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 번리, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 61로 이미 높았다. 추정 확률이 36%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9651",
@@ -45131,7 +45271,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 스토크 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 63%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9652",
@@ -45390,7 +45537,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9654",
@@ -45680,7 +45834,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 더비 카운티, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 57로 이미 높았다. 추정 확률이 42%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9655",
@@ -45991,7 +46152,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 링컨 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 61%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9656",
@@ -46268,7 +46436,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 54%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9658",
@@ -46538,7 +46713,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 미들즈브러 선택이 맞았다.",
+    "r": "추정 확률 64%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9659",
@@ -46802,7 +46984,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 미들즈브러 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 58로 이미 높았다. 추정 확률이 43%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9660",
@@ -47064,7 +47253,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 포츠머스 핸디 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9661",
@@ -47322,7 +47518,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 포츠머스 핸디 선택이 맞았다.",
+    "r": "추정 확률 92%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9662",
@@ -47580,7 +47783,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 44로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9664",
@@ -47852,7 +48062,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 울버햄튼 원더러스, 결과는 노리치 시티.",
+    "r": "발행 당시 이변 위험이 59로 이미 높았다. 추정 확률이 41%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9665",
@@ -48114,7 +48331,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 노리치 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 57%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9666",
@@ -48372,7 +48596,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 56%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9668",
@@ -48673,7 +48904,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 사우샘프턴 선택이 맞았다.",
+    "r": "추정 확률 57%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9669",
@@ -48968,7 +49206,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 블랙번 로버스 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 61로 이미 높았다. 추정 확률이 39%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9670",
@@ -49226,7 +49471,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "추정 확률 63%는 37%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260150:9672",
@@ -49529,7 +49781,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 렉섬 선택이 맞았다.",
+    "r": "추정 확률 42%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9673",
@@ -49791,7 +50050,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 퀸즈파크 레인저스 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 41로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9674",
@@ -50049,7 +50315,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 43로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9676",
@@ -50319,7 +50592,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 AFC본머스, 결과는 무승부.",
+    "r": "추정 확률 69%는 31%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260150:9677",
@@ -50583,7 +50863,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 AFC본머스 핸디, 결과는 코번트리 시티 핸디.",
+    "r": "발행 당시 이변 위험이 55로 이미 높았다. 추정 확률이 45%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9678",
@@ -50846,7 +51133,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 코번트리 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 53%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9679",
@@ -51104,7 +51398,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9681",
@@ -52798,7 +53099,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 맨체스터 시티 선택이 맞았다.",
+    "r": "추정 확률 73%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9687",
@@ -53091,7 +53399,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 맨체스터 시티 핸디, 결과는 핸디 무.",
+    "r": "발행 당시 이변 위험이 43로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9688",
@@ -53355,7 +53670,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 헐 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 42%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9689",
@@ -53613,7 +53935,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 헐 시티 핸디 선택이 맞았다.",
+    "r": "추정 확률 82%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9690",
@@ -53872,7 +54201,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 53%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9692",
@@ -54183,7 +54519,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 발렌시아, 결과는 RCD에스파뇰.",
+    "r": "발행 당시 이변 위험이 56로 이미 높았다. 추정 확률이 43%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9693",
@@ -54445,7 +54788,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. RCD에스파뇰 핸디 선택이 맞았다.",
+    "r": "추정 확률 57%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9694",
@@ -54703,7 +55053,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 56%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9696",
@@ -54975,7 +55332,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. AZ알크마르 선택이 맞았다.",
+    "r": "추정 확률 46%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9697",
@@ -55239,7 +55603,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 엑셀시오르 로테르담 핸디, 결과는 AZ알크마르 핸디.",
+    "r": "발행 당시 이변 위험이 53로 이미 높았다. 추정 확률이 46%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9698",
@@ -55497,7 +55868,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "추정 확률 59%는 41%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260150:9700",
@@ -55769,7 +56147,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 AC밀란, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 61로 이미 높았다. 추정 확률이 38%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9701",
@@ -56031,7 +56416,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 코모1907 핸디 선택이 맞았다.",
+    "r": "추정 확률 63%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9702",
@@ -56316,7 +56708,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 42로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9704",
@@ -58178,7 +58577,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 비야레알 선택이 맞았다.",
+    "r": "추정 확률 42%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9710",
@@ -58440,7 +58846,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오사수나 핸디, 결과는 비야레알 핸디.",
+    "r": "발행 당시 이변 위험이 41로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9711",
@@ -58698,7 +59111,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 56%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9713",
@@ -59017,7 +59437,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. RB라이프치히 선택이 맞았다.",
+    "r": "추정 확률 48%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9714",
@@ -59328,7 +59755,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 도르트문트 핸디, 결과는 RB라이프치히 핸디.",
+    "r": "발행 당시 이변 위험이 53로 이미 높았다. 추정 확률이 45%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9715",
@@ -59637,7 +60071,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 도르트문트 핸디, 결과는 핸디 무.",
+    "r": "추정 확률 67%는 33%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
+   }
   },
   {
    "id": "betman:G101:260150:9716",
@@ -59929,7 +60370,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오버, 결과는 언더.",
+    "r": "발행 당시 이변 위험이 44로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9718",
@@ -60219,7 +60667,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 포르튀나 시타르트, 결과는 스파르타 로테르담.",
+    "r": "발행 당시 이변 위험이 55로 이미 높았다. 추정 확률이 42%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9719",
@@ -60530,7 +60985,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 스파르타 로테르담 핸디 선택이 맞았다.",
+    "r": "추정 확률 65%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9720",
@@ -60833,7 +61295,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 65%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9722",
@@ -61136,7 +61605,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 AS로마, 결과는 유벤투스.",
+    "r": "발행 당시 이변 위험이 53로 이미 높았다. 추정 확률이 48%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9723",
@@ -61430,7 +61906,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 유벤투스 핸디 선택이 맞았다.",
+    "r": "추정 확률 55%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9724",
@@ -61688,7 +62171,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 57%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9726",
@@ -61989,7 +62479,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 바르셀로나 선택이 맞았다.",
+    "r": "추정 확률 83%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9727",
@@ -62282,7 +62779,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 바르셀로나 핸디 선택이 맞았다.",
+    "r": "추정 확률 66%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9728",
@@ -62576,7 +63080,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 바르셀로나 핸디 선택이 맞았다.",
+    "r": "추정 확률 49%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9729",
@@ -62861,7 +63372,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 레알 소시에다드 핸디 선택이 맞았다.",
+    "r": "추정 확률 63%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9730",
@@ -63147,7 +63665,14 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9732",
@@ -63432,7 +63957,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 SC헤이렌베인, 결과는 무승부.",
+    "r": "발행 당시 이변 위험이 56로 이미 높았다. 추정 확률이 43%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260150:9733",
@@ -63738,7 +64270,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 위트레흐트 핸디 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9734",
@@ -64036,7 +64575,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 59%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260150:9736",
@@ -91388,7 +91934,7 @@
       "upset_risk": 28,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.16
      },
      {
@@ -91432,8 +91978,8 @@
     "key": "betman:G101:260150:9610:A+betman:G101:260150:9686:H",
     "strategy": "safe",
     "rank": 1,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 12000,
     "total_now": 1.17
    },
    {
@@ -91463,7 +92009,7 @@
       "upset_risk": 24,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.25
      },
      {
@@ -91507,8 +92053,8 @@
     "key": "betman:G101:260150:9610:A+betman:G101:260150:9642:A",
     "strategy": "safe",
     "rank": 2,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 12600,
     "total_now": 1.26
    },
    {
@@ -91566,7 +92112,7 @@
       "upset_risk": 14,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.09
      }
     ],
@@ -91582,8 +92128,8 @@
     "key": "betman:G101:260150:9619:A+betman:G101:260150:9726:H",
     "strategy": "safe",
     "rank": 3,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 13200,
     "total_now": 1.35
    },
    {
@@ -91613,7 +92159,7 @@
       "upset_risk": 25,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.34
      },
      {
@@ -91641,7 +92187,7 @@
       "upset_risk": 14,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.11
      }
     ],
@@ -91657,8 +92203,8 @@
     "key": "betman:G101:260150:9689:A+betman:G101:260150:9715:A",
     "strategy": "safe",
     "rank": 4,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.49
    },
    {
@@ -91688,7 +92234,7 @@
       "upset_risk": 24,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.25
      },
      {
@@ -91791,7 +92337,7 @@
       "upset_risk": 31,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.31
      }
     ],
@@ -91838,7 +92384,7 @@
       "upset_risk": 25,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.34
      },
      {
@@ -91882,8 +92428,8 @@
     "key": "betman:G101:260150:9706:A+betman:G101:260150:9715:A",
     "strategy": "safe",
     "rank": 7,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.74
    },
    {
@@ -91941,7 +92487,7 @@
       "upset_risk": 29,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.34
      }
     ],
@@ -91988,7 +92534,7 @@
       "upset_risk": 27,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.36
      },
      {
@@ -92016,7 +92562,7 @@
       "upset_risk": 29,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.34
      }
     ],
@@ -92032,8 +92578,8 @@
     "key": "betman:G101:260150:9647:A+betman:G101:260150:9727:H",
     "strategy": "safe",
     "rank": 9,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 17500,
     "total_now": 1.82
    },
    {
@@ -92063,7 +92609,7 @@
       "upset_risk": 27,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.36
      },
      {
@@ -92091,7 +92637,7 @@
       "upset_risk": 31,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.31
      },
      {
@@ -92119,7 +92665,7 @@
       "upset_risk": 14,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.11
      }
     ],
@@ -92135,8 +92681,8 @@
     "key": "betman:G101:260150:9676:H+betman:G101:260150:9689:A+betman:G101:260150:9727:H",
     "strategy": "safe",
     "rank": 10,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.98
    }
   ],
@@ -92339,7 +92885,7 @@
       "upset_risk": 31,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.31
      },
      {
@@ -92395,7 +92941,7 @@
       "upset_risk": 36,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.47
      }
     ],
@@ -92411,8 +92957,8 @@
     "key": "betman:G101:260150:9551:U+betman:G101:260150:9651:A+betman:G101:260150:9676:H",
     "strategy": "balanced",
     "rank": 2,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 2.68
    },
    {
@@ -92442,7 +92988,7 @@
       "upset_risk": 27,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.36
      },
      {
@@ -92470,7 +93016,7 @@
       "upset_risk": 38,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.46
      },
      {
@@ -92514,8 +93060,8 @@
     "key": "betman:G101:260150:9609:A+betman:G101:260150:9670:U+betman:G101:260150:9727:H",
     "strategy": "balanced",
     "rank": 3,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 2.92
    },
    {
@@ -92573,7 +93119,7 @@
       "upset_risk": 36,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.47
      },
      {
@@ -92617,8 +93163,8 @@
     "key": "betman:G101:260150:9551:U+betman:G101:260150:9609:A+betman:G101:260150:9651:A",
     "strategy": "balanced",
     "rank": 4,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 30000,
     "total_now": 3.0
    },
    {
@@ -92676,7 +93222,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.48
      },
      {
@@ -92704,7 +93250,7 @@
       "upset_risk": 37,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.42
      }
     ],
@@ -92720,8 +93266,8 @@
     "key": "betman:G101:260150:9592:A+betman:G101:260150:9701:A+betman:G101:260150:9719:A",
     "strategy": "balanced",
     "rank": 5,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 31900,
     "total_now": 3.05
    },
    {
@@ -92751,7 +93297,7 @@
       "upset_risk": 27,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.36
      },
      {
@@ -92823,8 +93369,8 @@
     "key": "betman:G101:260150:9471:H+betman:G101:260150:9561:H+betman:G101:260150:9727:H",
     "strategy": "balanced",
     "rank": 6,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 33800,
     "total_now": 3.51
    },
    {
@@ -92910,7 +93456,7 @@
       "upset_risk": 37,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.42
      }
     ],
@@ -92926,8 +93472,8 @@
     "key": "betman:G101:260150:9495:H+betman:G101:260150:9551:U+betman:G101:260150:9719:A",
     "strategy": "balanced",
     "rank": 7,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 35800,
     "total_now": 3.41
    },
    {
@@ -93060,7 +93606,7 @@
       "upset_risk": 29,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.34
      },
      {
@@ -93088,7 +93634,7 @@
       "upset_risk": 38,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.46
      },
      {
@@ -93160,8 +93706,8 @@
     "key": "betman:G101:260150:9430:H+betman:G101:260150:9609:A+betman:G101:260150:9647:A+betman:G101:260150:9670:U",
     "strategy": "balanced",
     "rank": 9,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 4.06
    },
    {
@@ -93191,7 +93737,7 @@
       "upset_risk": 29,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.34
      },
      {
@@ -93247,7 +93793,7 @@
       "upset_risk": 36,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.47
      },
      {
@@ -93275,7 +93821,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.48
      }
     ],
@@ -93291,8 +93837,8 @@
     "key": "betman:G101:260150:9592:A+betman:G101:260150:9647:A+betman:G101:260150:9651:A+betman:G101:260150:9701:A",
     "strategy": "balanced",
     "rank": 10,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 42200,
     "total_now": 4.23
    },
    {
@@ -93322,7 +93868,7 @@
       "upset_risk": 27,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.36
      },
      {
@@ -93378,7 +93924,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.48
      },
      {
@@ -93422,8 +93968,8 @@
     "key": "betman:G101:260150:9495:H+betman:G101:260150:9561:H+betman:G101:260150:9701:A+betman:G101:260150:9727:H",
     "strategy": "balanced",
     "rank": 11,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 50590,
     "total_now": 5.26
    },
    {
@@ -93537,7 +94083,7 @@
       "upset_risk": 37,
       "single": false,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.42
      }
     ],
@@ -93717,7 +94263,7 @@
       "upset_risk": 46,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.77
      },
      {
@@ -93745,7 +94291,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.67
      },
      {
@@ -93773,7 +94319,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.6
      }
     ],
@@ -93904,7 +94450,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.67
      }
     ],
@@ -94138,7 +94684,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.67
      },
      {
@@ -94166,7 +94712,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.6
      }
     ],
@@ -94746,7 +95292,7 @@
       "upset_risk": 46,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.77
      }
     ],
@@ -95525,7 +96071,7 @@
       "upset_risk": 61,
       "single": false,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 2.45
      }
     ],
@@ -95572,7 +96118,7 @@
       "upset_risk": 61,
       "single": false,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 2.45
      },
      {
@@ -95881,7 +96427,7 @@
       "upset_risk": 61,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 2.45
      }
     ],
@@ -101619,14 +102165,92 @@
   "betman:G101:260150:9622": "H",
   "betman:G101:260150:9623": "H",
   "betman:G101:260150:9624": "O",
+  "betman:G101:260150:9626": "H",
+  "betman:G101:260150:9627": "H",
+  "betman:G101:260150:9628": "O",
+  "betman:G101:260150:9630": "H",
+  "betman:G101:260150:9631": "H",
+  "betman:G101:260150:9632": "H",
+  "betman:G101:260150:9633": "O",
+  "betman:G101:260150:9635": "H",
+  "betman:G101:260150:9636": "D",
+  "betman:G101:260150:9637": "A",
+  "betman:G101:260150:9638": "O",
+  "betman:G101:260150:9640": "D",
+  "betman:G101:260150:9641": "A",
+  "betman:G101:260150:9642": "A",
+  "betman:G101:260150:9643": "O",
+  "betman:G101:260150:9645": "D",
+  "betman:G101:260150:9646": "A",
+  "betman:G101:260150:9647": "A",
+  "betman:G101:260150:9648": "U",
+  "betman:G101:260150:9650": "D",
+  "betman:G101:260150:9651": "A",
+  "betman:G101:260150:9652": "O",
+  "betman:G101:260150:9654": "D",
+  "betman:G101:260150:9655": "A",
+  "betman:G101:260150:9656": "U",
+  "betman:G101:260150:9658": "H",
+  "betman:G101:260150:9659": "D",
+  "betman:G101:260150:9660": "A",
+  "betman:G101:260150:9661": "A",
+  "betman:G101:260150:9662": "U",
+  "betman:G101:260150:9664": "H",
+  "betman:G101:260150:9665": "H",
+  "betman:G101:260150:9666": "O",
+  "betman:G101:260150:9668": "H",
+  "betman:G101:260150:9669": "D",
+  "betman:G101:260150:9670": "O",
+  "betman:G101:260150:9672": "H",
+  "betman:G101:260150:9673": "D",
+  "betman:G101:260150:9674": "O",
+  "betman:G101:260150:9676": "D",
+  "betman:G101:260150:9677": "A",
+  "betman:G101:260150:9678": "A",
+  "betman:G101:260150:9679": "U",
   "betman:G101:260150:9681": "H",
   "betman:G101:260150:9682": "H",
   "betman:G101:260150:9683": "H",
   "betman:G101:260150:9684": "O",
+  "betman:G101:260150:9686": "H",
+  "betman:G101:260150:9687": "D",
+  "betman:G101:260150:9688": "A",
+  "betman:G101:260150:9689": "A",
+  "betman:G101:260150:9690": "U",
+  "betman:G101:260150:9692": "A",
+  "betman:G101:260150:9693": "A",
+  "betman:G101:260150:9694": "U",
+  "betman:G101:260150:9696": "A",
+  "betman:G101:260150:9697": "A",
+  "betman:G101:260150:9698": "O",
+  "betman:G101:260150:9700": "D",
+  "betman:G101:260150:9701": "A",
+  "betman:G101:260150:9702": "U",
   "betman:G101:260150:9704": "H",
   "betman:G101:260150:9705": "D",
   "betman:G101:260150:9706": "A",
-  "betman:G101:260150:9707": "O"
+  "betman:G101:260150:9707": "O",
+  "betman:G101:260150:9709": "A",
+  "betman:G101:260150:9710": "A",
+  "betman:G101:260150:9711": "O",
+  "betman:G101:260150:9713": "H",
+  "betman:G101:260150:9714": "H",
+  "betman:G101:260150:9715": "D",
+  "betman:G101:260150:9716": "U",
+  "betman:G101:260150:9718": "A",
+  "betman:G101:260150:9719": "A",
+  "betman:G101:260150:9720": "U",
+  "betman:G101:260150:9722": "A",
+  "betman:G101:260150:9723": "A",
+  "betman:G101:260150:9724": "O",
+  "betman:G101:260150:9726": "H",
+  "betman:G101:260150:9727": "H",
+  "betman:G101:260150:9728": "H",
+  "betman:G101:260150:9729": "A",
+  "betman:G101:260150:9730": "U",
+  "betman:G101:260150:9732": "D",
+  "betman:G101:260150:9733": "H",
+  "betman:G101:260150:9734": "U"
  },
  "headline": "오늘 프로토 65경기. 기준 경기는 풀럼 원정승(70%). 이후 27경기도 미리 분석했습니다."
 }
