@@ -6,8 +6,8 @@
  "calibration_alpha": 0.08,
  "demo": false,
  "sources": {
-  "betman": "141개 수집",
-  "odds_api": "38개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "141개 마켓",
   "bbook": "94개 마켓",
   "selfcheck": {
@@ -48283,7 +48283,8 @@
    "upset_risk": 57,
    "single": true,
    "dog": false,
-   "kelly": 0.0167
+   "kelly": 0.0167,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9901",
@@ -48310,7 +48311,8 @@
    "upset_risk": 16,
    "single": false,
    "dog": true,
-   "kelly": 0.0066
+   "kelly": 0.0066,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9897",
@@ -48337,7 +48339,8 @@
    "upset_risk": 29,
    "single": false,
    "dog": true,
-   "kelly": 0.0065
+   "kelly": 0.0065,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9779",
@@ -48364,7 +48367,8 @@
    "upset_risk": 47,
    "single": true,
    "dog": true,
-   "kelly": 0.0096
+   "kelly": 0.0096,
+   "result": null
   },
   {
    "market_id": "betman:G101:260150:9740",
@@ -48391,7 +48395,8 @@
    "upset_risk": 41,
    "single": false,
    "dog": true,
-   "kelly": 0.0025
+   "kelly": 0.0025,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -50226,5 +50231,6 @@
   "betman:G101:260150:9758": "H",
   "betman:G101:260150:9759": "U"
  },
- "headline": "오늘 프로토 37경기. 기준 경기는 크리스털 팰리스 원정승(80%). 이후 6경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 37경기. 기준 경기는 크리스털 팰리스 원정승(80%). 이후 6경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-20T19:01:30+09:00"
 }
