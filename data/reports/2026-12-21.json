@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "35개 수집",
-  "odds_api": "19개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "35개 마켓",
   "bbook": "16개 마켓",
   "selfcheck": {
@@ -12423,7 +12423,8 @@
    "upset_risk": 25,
    "single": true,
    "dog": true,
-   "kelly": 0.003
+   "kelly": 0.003,
+   "result": null
   },
   {
    "market_id": "betman:G101:260151:9939",
@@ -12450,7 +12451,8 @@
    "upset_risk": 55,
    "single": true,
    "dog": false,
-   "kelly": 0.0014
+   "kelly": 0.0014,
+   "result": null
   },
   {
    "market_id": "betman:G101:260151:9929",
@@ -12477,7 +12479,8 @@
    "upset_risk": 46,
    "single": true,
    "dog": true,
-   "kelly": 0.0031
+   "kelly": 0.0031,
+   "result": null
   }
  ],
  "upsets": [
@@ -13389,5 +13392,6 @@
   "combos": 20
  },
  "outcomes": {},
- "headline": "오늘 프로토 10경기. 기준 경기는 샌안토니오 스퍼스 원정승(78%). 이후 1경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 10경기. 기준 경기는 샌안토니오 스퍼스 원정승(78%). 이후 1경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-21T09:31:25+09:00"
 }
