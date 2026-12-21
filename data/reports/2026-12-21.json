@@ -22792,7 +22792,8 @@
    "upset_risk": 43,
    "single": true,
    "dog": true,
-   "kelly": 0.0188
+   "kelly": 0.0188,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260151:9913",
@@ -22819,7 +22820,8 @@
    "upset_risk": 25,
    "single": true,
    "dog": true,
-   "kelly": 0.003
+   "kelly": 0.003,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -23976,7 +23978,6 @@
   "betman:G101:260151:9923": "O",
   "betman:G101:260151:9925": "A",
   "betman:G101:260151:9926": "A",
-  "betman:G101:260151:9927": "O",
   "betman:G101:260151:9929": "A",
   "betman:G101:260151:9931": "H",
   "betman:G101:260151:9932": "O",
