@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "21개 수집",
-  "odds_api": "9개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "21개 마켓",
   "bbook": "12개 마켓",
   "selfcheck": {
@@ -8299,7 +8299,8 @@
    "upset_risk": 42,
    "single": true,
    "dog": true,
-   "kelly": 0.0569
+   "kelly": 0.0569,
+   "result": null
   },
   {
    "market_id": "betman:G101:260151:16",
@@ -8326,7 +8327,8 @@
    "upset_risk": 31,
    "single": true,
    "dog": false,
-   "kelly": 0.0645
+   "kelly": 0.0645,
+   "result": null
   },
   {
    "market_id": "betman:G101:260151:17",
@@ -8353,7 +8355,8 @@
    "upset_risk": 36,
    "single": true,
    "dog": false,
-   "kelly": 0.0387
+   "kelly": 0.0387,
+   "result": null
   }
  ],
  "upsets": [
@@ -9172,5 +9175,6 @@
   "combos": 21
  },
  "outcomes": {},
- "headline": "오늘 프로토 7경기. 기준 경기는 댈러스 매버릭스 원정승(67%)."
+ "headline": "오늘 프로토 7경기. 기준 경기는 댈러스 매버릭스 원정승(67%).",
+ "last_attempt": "2026-12-23T08:21:44+09:00"
 }
