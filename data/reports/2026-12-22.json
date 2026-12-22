@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "54개 수집",
-  "odds_api": "30개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "54개 마켓",
   "bbook": "24개 마켓",
   "selfcheck": {
@@ -21968,7 +21968,8 @@
    "upset_risk": 18,
    "single": false,
    "dog": true,
-   "kelly": 0.0043
+   "kelly": 0.0043,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -22676,5 +22677,6 @@
   "betman:G101:260151:9978": "H",
   "betman:G101:260151:9979": "U"
  },
- "headline": "오늘 14경기 분석 완료. 가장 단단한 선택은 대한항공 점보스 홈승, 추정 64%. 이후 4경기도 미리 분석했습니다."
+ "headline": "오늘 14경기 분석 완료. 가장 단단한 선택은 대한항공 점보스 홈승, 추정 64%. 이후 4경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-22T18:01:24+09:00"
 }
