@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "generated_at": "2026-12-22T19:01:14+09:00",
- "updated_at": "2026-12-23T09:31:05+09:00",
+ "updated_at": "2026-12-23T13:01:07+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.07,
  "demo": false,
@@ -310,7 +310,7 @@
       },
       {
        "d": "12.14",
-       "o": "오클라호마시티썬더",
+       "o": "오클라호마시티 썬더",
        "s": "110:116",
        "m": -6.0,
        "h": false
@@ -386,7 +386,18 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 워싱턴 위저즈 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 53% 적중했다. 기록과 같은 결과다.",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   },
+   "odds_close": {
+    "H": 1.71,
+    "A": 1.86
+   }
   },
   {
    "id": "betman:G101:260152:8",
@@ -668,7 +679,7 @@
       },
       {
        "d": "12.14",
-       "o": "오클라호마시티썬더",
+       "o": "오클라호마시티 썬더",
        "s": "110:116",
        "m": -6.0,
        "h": false
@@ -744,7 +755,18 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 토론토 랩터스 핸디, 결과는 워싱턴 위저즈 핸디.",
+    "r": "발행 당시 이변 위험이 49로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 50% 적중했다. 이번은 나머지 50%에 해당한다.",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   },
+   "odds_close": {
+    "H": 1.81,
+    "A": 1.75
+   }
   },
   {
    "id": "betman:G101:260152:9",
@@ -999,7 +1021,7 @@
       },
       {
        "d": "12.14",
-       "o": "오클라호마시티썬더",
+       "o": "오클라호마시티 썬더",
        "s": "110:116",
        "m": -6.0,
        "h": false
@@ -1075,7 +1097,18 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 51%대로 나온 결과다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 51% 적중했다. 기록과 같은 결과다.",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   },
+   "odds_close": {
+    "O": 1.78,
+    "U": 1.78
+   }
   },
   {
    "id": "betman:G101:260152:11",
@@ -1095,7 +1128,34 @@
     "A": 1.99
    },
    "venue": "페이컴센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612230951",
+    "from": {
+     "H": 1.61,
+     "A": 1.99
+    },
+    "to": {
+     "H": 1.64,
+     "A": 1.95
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.61,
+       "A": 1.99
+      }
+     ],
+     [
+      "202612230951",
+      {
+       "H": 1.64,
+       "A": 1.95
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -1397,7 +1457,18 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오클라호마시티 썬더, 결과는 디트로이트 피스톤스.",
+    "r": "발행 당시 이변 위험이 47로 이미 높았다. 추정 확률이 53%에 그친 박빙 경기였다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 53% 적중했다. 이번은 나머지 47%에 해당한다.",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   },
+   "odds_close": {
+    "H": 1.64,
+    "A": 1.95
+   }
   },
   {
    "id": "betman:G101:260152:12",
@@ -1417,7 +1488,34 @@
     "A": 1.75
    },
    "venue": "페이컴센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612230951",
+    "from": {
+     "H": 1.81,
+     "A": 1.75
+    },
+    "to": {
+     "H": 1.84,
+     "A": 1.72
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.81,
+       "A": 1.75
+      }
+     ],
+     [
+      "202612230951",
+      {
+       "H": 1.84,
+       "A": 1.72
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -1705,7 +1803,18 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 디트로이트 피스톤스 핸디 선택이 맞았다.",
+    "r": "추정 확률 53%대로 나온 결과다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 52% 적중했다. 기록과 같은 결과다.",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   },
+   "odds_close": {
+    "H": 1.84,
+    "A": 1.72
+   }
   },
   {
    "id": "betman:G101:260152:13",
@@ -2013,7 +2122,18 @@
     },
     "h2h": null
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 52%에 그친 박빙 경기였다.",
+    "e": "해외 배당이 비슷했던 NBA 경기에서는 53% 적중했다. 이번은 나머지 47%에 해당한다.",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   },
+   "odds_close": {
+    "O": 1.78,
+    "U": 1.78
+   }
   },
   {
    "id": "betman:G101:260152:15",
@@ -2033,7 +2153,34 @@
     "A": 1.61
    },
    "venue": "체이스센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612231038",
+    "from": {
+     "H": 1.99,
+     "A": 1.61
+    },
+    "to": {
+     "H": 2.07,
+     "A": 1.56
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.99,
+       "A": 1.61
+      }
+     ],
+     [
+      "202612231038",
+      {
+       "H": 2.07,
+       "A": 1.56
+      }
+     ]
+    ]
+   },
    "single": true,
    "x": {
     "h2h": {
@@ -2351,7 +2498,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 2.07,
+    "A": 1.56
+   }
   },
   {
    "id": "betman:G101:260152:16",
@@ -2371,7 +2522,41 @@
     "A": 1.8
    },
    "venue": "체이스센터",
-   "flow": null,
+   "flow": {
+    "changes": 2,
+    "at": "202612231211",
+    "from": {
+     "H": 1.76,
+     "A": 1.8
+    },
+    "to": {
+     "H": 1.87,
+     "A": 1.7
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.76,
+       "A": 1.8
+      }
+     ],
+     [
+      "202612231038",
+      {
+       "H": 1.81,
+       "A": 1.75
+      }
+     ],
+     [
+      "202612231211",
+      {
+       "H": 1.87,
+       "A": 1.7
+      }
+     ]
+    ]
+   },
    "single": true,
    "x": {
     "h2h": {
@@ -2677,7 +2862,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "H": 1.87,
+    "A": 1.7
+   }
   },
   {
    "id": "betman:G101:260152:17",
@@ -2697,7 +2886,34 @@
     "U": 1.8
    },
    "venue": "체이스센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612231038",
+    "from": {
+     "U": 1.8,
+     "O": 1.76
+    },
+    "to": {
+     "U": 1.86,
+     "O": 1.71
+    },
+    "pts": [
+     [
+      "",
+      {
+       "U": 1.8,
+       "O": 1.76
+      }
+     ],
+     [
+      "202612231038",
+      {
+       "U": 1.86,
+       "O": 1.71
+      }
+     ]
+    ]
+   },
    "single": true,
    "x": {
     "h2h": {
@@ -3003,7 +3219,11 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "odds_close": {
+    "O": 1.71,
+    "U": 1.86
+   }
   },
   {
    "id": "betman:G101:260152:19",
@@ -10532,22 +10752,22 @@
    "home": "사우스 고비 브롱코스",
    "away": "알바르크 도쿄",
    "market": "HANDICAP",
-   "line": 8.5,
+   "line": 9.5,
    "odds": {
-    "H": 1.82,
-    "A": 1.74
+    "H": 1.78,
+    "A": 1.78
    },
    "venue": "M뱅크아레나",
    "flow": {
-    "changes": 1,
-    "at": "202612230831",
+    "changes": 2,
+    "at": "202612230954",
     "from": {
      "H": 1.77,
      "A": 1.79
     },
     "to": {
-     "H": 1.82,
-     "A": 1.74
+     "H": 1.78,
+     "A": 1.78
     },
     "pts": [
      [
@@ -10563,29 +10783,36 @@
        "H": 1.82,
        "A": 1.74
       }
+     ],
+     [
+      "202612230954",
+      {
+       "H": 1.78,
+       "A": 1.78
+      }
      ]
     ]
    },
    "single": false,
    "analysis": {
     "p": {
-     "H": 0.4938,
-     "A": 0.5062
+     "H": 0.5039,
+     "A": 0.4961
     },
     "p_betman": {
-     "H": 0.4865,
-     "A": 0.5135
+     "H": 0.5,
+     "A": 0.5
     },
     "p_ref": null,
     "p_elo": null,
-    "pick": "A",
-    "pick_prob": 0.5062,
-    "pick_odds": 1.74,
-    "ev": -0.1193,
-    "value_key": "A",
-    "value_ev": -0.1086,
-    "confidence": 54,
-    "upset_risk": 49,
+    "pick": "H",
+    "pick_prob": 0.5039,
+    "pick_odds": 1.78,
+    "ev": -0.1031,
+    "value_key": "H",
+    "value_ev": -0.11,
+    "confidence": 53,
+    "upset_risk": 50,
     "data_score": 35,
     "sources": [
      "베트맨 배당(해외 배당 없음)",
@@ -10595,7 +10822,7 @@
      "해외 배당 없음",
      "이변 주의"
     ],
-    "payout_rate": 0.8896,
+    "payout_rate": 0.89,
     "hist": null,
     "pair": null,
     "intl": null,
@@ -10604,9 +10831,9 @@
     "x_kind": null,
     "elo": null,
     "bhist": {
-     "hit": 0.4948,
-     "n": 97,
-     "imp": 0.5112,
+     "hit": 0.511,
+     "n": 182,
+     "imp": 0.5,
      "group": "국제 농구"
     }
    },
@@ -10615,12 +10842,12 @@
     "A": 1.74
    },
    "oreo": {
-    "o1": "알바르크 도쿄 핸디승 예측(51%). 박빙이다.",
-    "r": "알바르크 도쿄는 최근 3경기 1승 2패, 상대는 0승 2패.",
-    "e": "베트맨 배당이 비슷했던 국제 농구 97경기 중 49%가 이렇게 끝났다. 최근 맞대결은 사우스 고비 브롱코스 기준 0승 1패.",
+    "o1": "사우스 고비 브롱코스 핸디승 예측(50%). 박빙이다.",
+    "r": "사우스 고비 브롱코스는 최근 2경기 0승 2패, 상대는 1승 2패.",
+    "e": "베트맨 배당이 비슷했던 국제 농구 182경기 중 51%가 이렇게 끝났다. 최근 맞대결은 사우스 고비 브롱코스 기준 0승 1패.",
     "o2": "이변이 자주 나오는 구도라 무리하지 않는 게 좋다."
    },
-   "narrative": "알바르크 도쿄 핸디승 예측(51%). 박빙이다. 알바르크 도쿄는 최근 3경기 1승 2패, 상대는 0승 2패. 베트맨 배당이 비슷했던 국제 농구 97경기 중 49%가 이렇게 끝났다. 최근 맞대결은 사우스 고비 브롱코스 기준 0승 1패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
+   "narrative": "사우스 고비 브롱코스 핸디승 예측(50%). 박빙이다. 사우스 고비 브롱코스는 최근 2경기 0승 2패, 상대는 1승 2패. 베트맨 배당이 비슷했던 국제 농구 182경기 중 51%가 이렇게 끝났다. 최근 맞대결은 사우스 고비 브롱코스 기준 0승 1패. 이변이 자주 나오는 구도라 무리하지 않는 게 좋다.",
    "form": {
     "home": {
      "games": [
@@ -11435,7 +11662,9 @@
       "xo": 1.16,
       "upset_risk": 20,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.16
      },
      {
       "market_id": "betman:G101:260152:40",
@@ -11461,7 +11690,9 @@
       "xo": 1.25,
       "upset_risk": 29,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.25
      }
     ],
     "size": 2,
@@ -11475,7 +11706,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:40:H+betman:G101:260152:57:A",
     "strategy": "safe",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.45
    },
    {
     "legs": [
@@ -11503,7 +11737,9 @@
       "xo": 1.16,
       "upset_risk": 20,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.16
      },
      {
       "market_id": "betman:G101:260152:25",
@@ -11529,7 +11765,9 @@
       "xo": 1.4,
       "upset_risk": 35,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.4
      }
     ],
     "size": 2,
@@ -11543,7 +11781,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:25:U+betman:G101:260152:57:A",
     "strategy": "safe",
-    "rank": 2
+    "rank": 2,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.62
    },
    {
     "legs": [
@@ -11571,7 +11812,9 @@
       "xo": 1.3,
       "upset_risk": 34,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.3
      },
      {
       "market_id": "betman:G101:260152:25",
@@ -11597,7 +11840,9 @@
       "xo": 1.4,
       "upset_risk": 35,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.4
      }
     ],
     "size": 2,
@@ -11611,7 +11856,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:25:U+betman:G101:260152:49:A",
     "strategy": "safe",
-    "rank": 3
+    "rank": 3,
+    "result": "pending",
+    "return": null,
+    "total_now": 1.82
    }
   ],
   "single": [
@@ -13560,7 +13808,9 @@
       "xo": 1.99,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.8
      },
      {
       "market_id": "betman:G101:260152:46",
@@ -13586,7 +13836,9 @@
       "xo": 1.46,
       "upset_risk": 37,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.46
      },
      {
       "market_id": "betman:G101:260152:23",
@@ -13612,7 +13864,9 @@
       "xo": 1.65,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.65
      },
      {
       "market_id": "betman:G101:260152:38",
@@ -13638,7 +13892,9 @@
       "xo": 1.78,
       "upset_risk": 50,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.78
      },
      {
       "market_id": "betman:G101:260152:59",
@@ -13664,7 +13920,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:63",
@@ -13690,7 +13948,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:50",
@@ -13716,7 +13976,9 @@
       "xo": 1.66,
       "upset_risk": 46,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      }
     ],
     "size": 7,
@@ -13730,7 +13992,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:16:A+betman:G101:260152:23:H+betman:G101:260152:38:O+betman:G101:260152:46:H+betman:G101:260152:50:A+betman:G101:260152:59:O+betman:G101:260152:63:O",
     "strategy": "lotto",
-    "rank": 1
+    "rank": 1,
+    "result": "pending",
+    "return": null,
+    "total_now": 40.14
    },
    {
     "legs": [
@@ -13758,7 +14023,9 @@
       "xo": 1.99,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.8
      },
      {
       "market_id": "betman:G101:260152:12",
@@ -13784,7 +14051,9 @@
       "xo": 2.18,
       "upset_risk": 47,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "miss",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:8",
@@ -13810,7 +14079,9 @@
       "xo": 2.08,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "hit",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:46",
@@ -13836,7 +14107,9 @@
       "xo": 1.46,
       "upset_risk": 37,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.46
      },
      {
       "market_id": "betman:G101:260152:20",
@@ -13862,7 +14135,9 @@
       "xo": 1.56,
       "upset_risk": 40,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.56
      },
      {
       "market_id": "betman:G101:260152:38",
@@ -13888,7 +14163,9 @@
       "xo": 1.78,
       "upset_risk": 50,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.78
      },
      {
       "market_id": "betman:G101:260152:59",
@@ -13914,7 +14191,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      }
     ],
     "size": 7,
@@ -13928,7 +14207,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:12:H+betman:G101:260152:16:A+betman:G101:260152:20:A+betman:G101:260152:38:O+betman:G101:260152:46:H+betman:G101:260152:59:O+betman:G101:260152:8:H",
     "strategy": "lotto",
-    "rank": 2
+    "rank": 2,
+    "result": "lose",
+    "return": 0,
+    "total_now": 42.32
    },
    {
     "legs": [
@@ -13956,7 +14238,9 @@
       "xo": 2.18,
       "upset_risk": 47,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "miss",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:8",
@@ -13982,7 +14266,9 @@
       "xo": 2.08,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "hit",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:20",
@@ -14008,7 +14294,9 @@
       "xo": 1.56,
       "upset_risk": 40,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.56
      },
      {
       "market_id": "betman:G101:260152:59",
@@ -14034,7 +14322,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:63",
@@ -14060,7 +14350,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:43",
@@ -14086,7 +14378,9 @@
       "xo": 1.76,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260152:50",
@@ -14112,7 +14406,9 @@
       "xo": 1.66,
       "upset_risk": 46,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      }
     ],
     "size": 7,
@@ -14126,7 +14422,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:12:H+betman:G101:260152:20:A+betman:G101:260152:43:O+betman:G101:260152:50:A+betman:G101:260152:59:O+betman:G101:260152:63:O+betman:G101:260152:8:H",
     "strategy": "lotto",
-    "rank": 3
+    "rank": 3,
+    "result": "lose",
+    "return": 0,
+    "total_now": 46.78
    },
    {
     "legs": [
@@ -14154,7 +14453,9 @@
       "xo": 1.46,
       "upset_risk": 37,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.46
      },
      {
       "market_id": "betman:G101:260152:20",
@@ -14180,7 +14481,9 @@
       "xo": 1.56,
       "upset_risk": 40,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.56
      },
      {
       "market_id": "betman:G101:260152:23",
@@ -14206,7 +14509,9 @@
       "xo": 1.65,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.65
      },
      {
       "market_id": "betman:G101:260152:32",
@@ -14232,7 +14537,9 @@
       "xo": 1.63,
       "upset_risk": 43,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.63
      },
      {
       "market_id": "betman:G101:260152:63",
@@ -14258,7 +14565,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:43",
@@ -14284,7 +14593,9 @@
       "xo": 1.76,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260152:50",
@@ -14310,7 +14621,9 @@
       "xo": 1.66,
       "upset_risk": 46,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      },
      {
       "market_id": "betman:G101:260152:27",
@@ -14336,7 +14649,9 @@
       "xo": 1.63,
       "upset_risk": 46,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.63
      }
     ],
     "size": 8,
@@ -14350,7 +14665,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:20:A+betman:G101:260152:23:H+betman:G101:260152:27:A+betman:G101:260152:32:H+betman:G101:260152:43:O+betman:G101:260152:46:H+betman:G101:260152:50:A+betman:G101:260152:63:O",
     "strategy": "lotto",
-    "rank": 4
+    "rank": 4,
+    "result": "pending",
+    "return": null,
+    "total_now": 51.63
    },
    {
     "legs": [
@@ -14378,7 +14696,9 @@
       "xo": 1.99,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.8
      },
      {
       "market_id": "betman:G101:260152:12",
@@ -14404,7 +14724,9 @@
       "xo": 2.18,
       "upset_risk": 47,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "miss",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:8",
@@ -14430,7 +14752,9 @@
       "xo": 2.08,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "hit",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:20",
@@ -14456,7 +14780,9 @@
       "xo": 1.56,
       "upset_risk": 40,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.56
      },
      {
       "market_id": "betman:G101:260152:23",
@@ -14482,7 +14808,9 @@
       "xo": 1.65,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.65
      },
      {
       "market_id": "betman:G101:260152:38",
@@ -14508,7 +14836,9 @@
       "xo": 1.78,
       "upset_risk": 50,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.78
      },
      {
       "market_id": "betman:G101:260152:63",
@@ -14534,7 +14864,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:43",
@@ -14560,7 +14892,9 @@
       "xo": 1.76,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.76
      }
     ],
     "size": 8,
@@ -14574,7 +14908,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:12:H+betman:G101:260152:16:A+betman:G101:260152:20:A+betman:G101:260152:23:H+betman:G101:260152:38:O+betman:G101:260152:43:O+betman:G101:260152:63:O+betman:G101:260152:8:H",
     "strategy": "lotto",
-    "rank": 5
+    "rank": 5,
+    "result": "lose",
+    "return": 0,
+    "total_now": 84.17
    },
    {
     "legs": [
@@ -14602,7 +14939,9 @@
       "xo": 1.99,
       "upset_risk": 48,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.8
      },
      {
       "market_id": "betman:G101:260152:12",
@@ -14628,7 +14967,9 @@
       "xo": 2.18,
       "upset_risk": 47,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "miss",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:8",
@@ -14654,7 +14995,9 @@
       "xo": 2.08,
       "upset_risk": 49,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": "hit",
+      "odds_now": 1.81
      },
      {
       "market_id": "betman:G101:260152:23",
@@ -14680,7 +15023,9 @@
       "xo": 1.65,
       "upset_risk": 44,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.65
      },
      {
       "market_id": "betman:G101:260152:38",
@@ -14706,7 +15051,9 @@
       "xo": 1.78,
       "upset_risk": 50,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.78
      },
      {
       "market_id": "betman:G101:260152:59",
@@ -14732,7 +15079,9 @@
       "xo": 1.77,
       "upset_risk": 50,
       "single": false,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.77
      },
      {
       "market_id": "betman:G101:260152:43",
@@ -14758,7 +15107,9 @@
       "xo": 1.76,
       "upset_risk": 49,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.76
      },
      {
       "market_id": "betman:G101:260152:50",
@@ -14784,7 +15135,9 @@
       "xo": 1.66,
       "upset_risk": 46,
       "single": true,
-      "dog": false
+      "dog": false,
+      "result": null,
+      "odds_now": 1.66
      }
     ],
     "size": 8,
@@ -14798,7 +15151,10 @@
     "kelly": 0.0,
     "key": "betman:G101:260152:12:H+betman:G101:260152:16:A+betman:G101:260152:23:H+betman:G101:260152:38:O+betman:G101:260152:43:O+betman:G101:260152:50:A+betman:G101:260152:59:O+betman:G101:260152:8:H",
     "strategy": "lotto",
-    "rank": 6
+    "rank": 6,
+    "result": "lose",
+    "return": 0,
+    "total_now": 89.56
    }
   ]
  },
@@ -14890,36 +15246,6 @@
    ]
   },
   {
-   "market_id": "betman:G101:260152:15",
-   "match": "2026-12-23|골든스테이트 워리어스|댈러스 매버릭스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-23",
-   "home": "골든스테이트 워리어스",
-   "away": "댈러스 매버릭스",
-   "market": "WL",
-   "line": null,
-   "game_no": 15,
-   "round": "260152",
-   "kickoff": "2026-12-23T12:30+09:00",
-   "outcome": "H",
-   "p": 0.4245,
-   "odds": 1.99,
-   "x_odds": 2.28,
-   "x_kind": "직접",
-   "ev": -0.15524500000000008,
-   "confidence": 52,
-   "xev": -0.03214000000000006,
-   "xo": 2.28,
-   "upset_risk": 42,
-   "single": true,
-   "score": 0.3024,
-   "reasons": [
-    "팀 레이팅은 52%로 해외 시장보다 높게 봄",
-    "해외 기준 추정 확률 42%의 박빙"
-   ]
-  },
-  {
    "market_id": "betman:G101:260152:49",
    "match": "2026-12-23|현대건설 힐스테이트|IBK기업은행 알토스",
    "league": "KOVO 여자",
@@ -15008,151 +15334,37 @@
    ]
   },
   {
-   "market_id": "betman:G101:260152:11",
-   "match": "2026-12-23|오클라호마시티 썬더|디트로이트 피스톤스",
-   "league": "NBA",
+   "market_id": "betman:G101:260152:53",
+   "match": "2026-12-23|나가사키 벨카|타이베이 푸본브레이브스",
+   "league": "동아시아 슈퍼리그",
    "sport": "basketball",
    "date": "2026-12-23",
-   "home": "오클라호마시티 썬더",
-   "away": "디트로이트 피스톤스",
+   "home": "나가사키 벨카",
+   "away": "타이베이 푸본브레이브스",
    "market": "WL",
    "line": null,
-   "game_no": 11,
+   "game_no": 53,
    "round": "260152",
-   "kickoff": "2026-12-23T10:00+09:00",
+   "kickoff": "2026-12-23T19:10+09:00",
    "outcome": "A",
-   "p": 0.4689,
-   "odds": 1.99,
-   "x_odds": 2.06,
-   "x_kind": "직접",
-   "ev": -0.06688900000000009,
-   "confidence": 57,
-   "xev": -0.03406600000000004,
-   "xo": 2.06,
-   "upset_risk": 47,
+   "p": 0.4003,
+   "odds": 2.26,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": -0.09532200000000013,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 2.26,
+   "upset_risk": 39,
    "single": false,
-   "score": 0.2344,
+   "score": 0.2001,
    "reasons": [
-    "해외 기준 추정 확률 47%의 박빙"
+    "해외 기준 추정 확률 40%의 박빙"
    ]
   }
  ],
- "handi_picks": [
-  {
-   "market_id": "betman:G101:260152:16",
-   "match": "2026-12-23|골든스테이트 워리어스|댈러스 매버릭스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-23",
-   "home": "골든스테이트 워리어스",
-   "away": "댈러스 매버릭스",
-   "market": "HANDICAP",
-   "line": 2.5,
-   "game_no": 16,
-   "round": "260152",
-   "kickoff": "2026-12-23T12:30+09:00",
-   "outcome": "A",
-   "p": 0.5186,
-   "odds": 1.8,
-   "x_odds": 1.99,
-   "x_kind": "환산",
-   "ev": -0.06652000000000002,
-   "confidence": 58,
-   "xev": 0.03201399999999999,
-   "xo": 1.99,
-   "upset_risk": 48,
-   "single": true,
-   "hist_hit": 0.5317,
-   "hist_n": 489,
-   "score": 0.5331
-  },
-  {
-   "market_id": "betman:G101:260152:12",
-   "match": "2026-12-23|오클라호마시티 썬더|디트로이트 피스톤스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-23",
-   "home": "오클라호마시티 썬더",
-   "away": "디트로이트 피스톤스",
-   "market": "HANDICAP",
-   "line": -2.5,
-   "game_no": 12,
-   "round": "260152",
-   "kickoff": "2026-12-23T10:00+09:00",
-   "outcome": "A",
-   "p": 0.5251,
-   "odds": 1.75,
-   "x_odds": 1.85,
-   "x_kind": "환산",
-   "ev": -0.08107500000000001,
-   "confidence": 59,
-   "xev": -0.02856499999999995,
-   "xo": 1.85,
-   "upset_risk": 47,
-   "single": false,
-   "hist_hit": 0.516,
-   "hist_n": 469,
-   "score": 0.5127
-  }
- ],
- "ou_picks": [
-  {
-   "market_id": "betman:G101:260152:17",
-   "match": "2026-12-23|골든스테이트 워리어스|댈러스 매버릭스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-23",
-   "home": "골든스테이트 워리어스",
-   "away": "댈러스 매버릭스",
-   "market": "OU",
-   "line": 222.5,
-   "game_no": 17,
-   "round": "260152",
-   "kickoff": "2026-12-23T12:30+09:00",
-   "outcome": "U",
-   "p": 0.5228,
-   "odds": 1.8,
-   "x_odds": 1.92,
-   "x_kind": "환산",
-   "ev": -0.0589599999999999,
-   "confidence": 62,
-   "xev": 0.0037760000000000016,
-   "xo": 1.92,
-   "upset_risk": 48,
-   "single": true,
-   "hist_hit": 0.5263,
-   "hist_n": 12952,
-   "score": 0.5255
-  },
-  {
-   "market_id": "betman:G101:260152:13",
-   "match": "2026-12-23|오클라호마시티 썬더|디트로이트 피스톤스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-23",
-   "home": "오클라호마시티 썬더",
-   "away": "디트로이트 피스톤스",
-   "market": "OU",
-   "line": 219.5,
-   "game_no": 13,
-   "round": "260152",
-   "kickoff": "2026-12-23T10:00+09:00",
-   "outcome": "U",
-   "p": 0.5243,
-   "odds": 1.78,
-   "x_odds": 1.91,
-   "x_kind": "환산",
-   "ev": -0.06674599999999997,
-   "confidence": 63,
-   "xev": 0.0014129999999998866,
-   "xo": 1.91,
-   "upset_risk": 48,
-   "single": false,
-   "hist_hit": 0.5263,
-   "hist_n": 12952,
-   "score": 0.5252
-  }
- ],
+ "handi_picks": [],
+ "ou_picks": [],
  "top_pick": {
   "market_id": "betman:G101:260152:40",
   "match": "2026-12-23|KB 스타즈|BNK 썸",
@@ -15346,16 +15558,68 @@
  ],
  "odds_moves": [
   {
-   "market_id": "betman:G101:260152:58",
-   "home": "사우스 고비 브롱코스",
-   "away": "알바르크 도쿄",
+   "market_id": "betman:G101:260152:16",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
    "market": "HANDICAP",
-   "line": 8.5,
-   "kickoff": "2026-12-23T20:10+09:00",
+   "line": 2.5,
+   "kickoff": "2026-12-23T12:30+09:00",
    "outcome": "A",
-   "from": 1.79,
-   "to": 1.74,
-   "chg": -0.0279,
+   "from": 1.8,
+   "to": 1.7,
+   "chg": -0.0556,
+   "n": 2
+  },
+  {
+   "market_id": "betman:G101:260152:15",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-23T12:30+09:00",
+   "outcome": "A",
+   "from": 1.61,
+   "to": 1.56,
+   "chg": -0.0311,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:17",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
+   "market": "OU",
+   "line": 222.5,
+   "kickoff": "2026-12-23T12:30+09:00",
+   "outcome": "O",
+   "from": 1.76,
+   "to": 1.71,
+   "chg": -0.0284,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:11",
+   "home": "오클라호마시티 썬더",
+   "away": "디트로이트 피스톤스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-23T10:00+09:00",
+   "outcome": "A",
+   "from": 1.99,
+   "to": 1.95,
+   "chg": -0.0201,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:12",
+   "home": "오클라호마시티 썬더",
+   "away": "디트로이트 피스톤스",
+   "market": "HANDICAP",
+   "line": -2.5,
+   "kickoff": "2026-12-23T10:00+09:00",
+   "outcome": "A",
+   "from": 1.75,
+   "to": 1.72,
+   "chg": -0.0171,
    "n": 1
   },
   {
@@ -15385,6 +15649,45 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260152:58",
+   "home": "사우스 고비 브롱코스",
+   "away": "알바르크 도쿄",
+   "market": "HANDICAP",
+   "line": 9.5,
+   "kickoff": "2026-12-23T20:10+09:00",
+   "outcome": "A",
+   "from": 1.79,
+   "to": 1.78,
+   "chg": -0.0056,
+   "n": 2
+  },
+  {
+   "market_id": "betman:G101:260152:58",
+   "home": "사우스 고비 브롱코스",
+   "away": "알바르크 도쿄",
+   "market": "HANDICAP",
+   "line": 9.5,
+   "kickoff": "2026-12-23T20:10+09:00",
+   "outcome": "H",
+   "from": 1.77,
+   "to": 1.78,
+   "chg": 0.0056,
+   "n": 2
+  },
+  {
+   "market_id": "betman:G101:260152:12",
+   "home": "오클라호마시티 썬더",
+   "away": "디트로이트 피스톤스",
+   "market": "HANDICAP",
+   "line": -2.5,
+   "kickoff": "2026-12-23T10:00+09:00",
+   "outcome": "H",
+   "from": 1.81,
+   "to": 1.84,
+   "chg": 0.0166,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260152:8",
    "home": "워싱턴 위저즈",
    "away": "토론토 랩터스",
@@ -15411,17 +15714,56 @@
    "n": 1
   },
   {
-   "market_id": "betman:G101:260152:58",
-   "home": "사우스 고비 브롱코스",
-   "away": "알바르크 도쿄",
-   "market": "HANDICAP",
-   "line": 8.5,
-   "kickoff": "2026-12-23T20:10+09:00",
+   "market_id": "betman:G101:260152:11",
+   "home": "오클라호마시티 썬더",
+   "away": "디트로이트 피스톤스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-23T10:00+09:00",
    "outcome": "H",
-   "from": 1.77,
-   "to": 1.82,
-   "chg": 0.0282,
+   "from": 1.61,
+   "to": 1.64,
+   "chg": 0.0186,
    "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:17",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
+   "market": "OU",
+   "line": 222.5,
+   "kickoff": "2026-12-23T12:30+09:00",
+   "outcome": "U",
+   "from": 1.8,
+   "to": 1.86,
+   "chg": 0.0333,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:15",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-23T12:30+09:00",
+   "outcome": "H",
+   "from": 1.99,
+   "to": 2.07,
+   "chg": 0.0402,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:16",
+   "home": "골든스테이트 워리어스",
+   "away": "댈러스 매버릭스",
+   "market": "HANDICAP",
+   "line": 2.5,
+   "kickoff": "2026-12-23T12:30+09:00",
+   "outcome": "H",
+   "from": 1.76,
+   "to": 1.87,
+   "chg": 0.0625,
+   "n": 2
   }
  ],
  "pending": [
@@ -15608,6 +15950,13 @@
   "legs": 42,
   "combos": 30
  },
- "outcomes": {},
+ "outcomes": {
+  "betman:G101:260152:7": "H",
+  "betman:G101:260152:8": "H",
+  "betman:G101:260152:9": "U",
+  "betman:G101:260152:11": "A",
+  "betman:G101:260152:12": "A",
+  "betman:G101:260152:13": "O"
+ },
  "headline": "오늘 프로토 14경기. 기준 경기는 KB 스타즈 홈승(69%)."
 }
