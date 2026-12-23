@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "generated_at": "2026-12-23T19:01:14+09:00",
- "updated_at": "2026-12-23T22:01:15+09:00",
+ "updated_at": "2026-12-23T23:06:03+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.07,
  "demo": false,
@@ -4874,11 +4874,38 @@
    "market": "WL",
    "line": null,
    "odds": {
-    "H": 1.15,
-    "A": 3.94
+    "H": 1.18,
+    "A": 3.62
    },
    "venue": "카세야센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612232215",
+    "from": {
+     "H": 1.15,
+     "A": 3.94
+    },
+    "to": {
+     "H": 1.18,
+     "A": 3.62
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.15,
+       "A": 3.94
+      }
+     ],
+     [
+      "202612232215",
+      {
+       "H": 1.18,
+       "A": 3.62
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -4910,8 +4937,8 @@
      "A": 0.2673
     },
     "p_betman": {
-     "H": 0.8332,
-     "A": 0.1668
+     "H": 0.8085,
+     "A": 0.1915
     },
     "p_ref": {
      "H": 0.7533,
@@ -4923,10 +4950,10 @@
     },
     "pick": "H",
     "pick_prob": 0.7327,
-    "pick_odds": 1.15,
-    "ev": -0.1574,
+    "pick_odds": 1.18,
+    "ev": -0.1354,
     "value_key": "A",
-    "value_ev": 0.0533,
+    "value_ev": -0.0323,
     "confidence": 81,
     "upset_risk": 25,
     "data_score": 100,
@@ -4936,18 +4963,18 @@
      "Elo"
     ],
     "flags": [],
-    "payout_rate": 0.8902,
+    "payout_rate": 0.8899,
     "hist": {
      "H": {
       "hit": 0.7366,
       "n": 634,
-      "roi": -0.1529,
+      "roi": -0.1308,
       "bucket": "NBA"
      },
      "A": {
       "hit": 0.2634,
       "n": 634,
-      "roi": 0.0378,
+      "roi": -0.0465,
       "bucket": "NBA"
      }
     },
@@ -5879,11 +5906,38 @@
    "market": "WL",
    "line": null,
    "odds": {
-    "H": 1.2,
-    "A": 3.44
+    "H": 1.24,
+    "A": 3.15
    },
    "venue": "매디슨스퀘어가든",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612232215",
+    "from": {
+     "H": 1.2,
+     "A": 3.44
+    },
+    "to": {
+     "H": 1.24,
+     "A": 3.15
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.2,
+       "A": 3.44
+      }
+     ],
+     [
+      "202612232215",
+      {
+       "H": 1.24,
+       "A": 3.15
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -5915,8 +5969,8 @@
      "A": 0.2722
     },
     "p_betman": {
-     "H": 0.7927,
-     "A": 0.2073
+     "H": 0.7633,
+     "A": 0.2367
     },
     "p_ref": {
      "H": 0.7285,
@@ -5928,10 +5982,10 @@
     },
     "pick": "H",
     "pick_prob": 0.7278,
-    "pick_odds": 1.2,
-    "ev": -0.1266,
-    "value_key": "A",
-    "value_ev": -0.0637,
+    "pick_odds": 1.24,
+    "ev": -0.0975,
+    "value_key": "H",
+    "value_ev": -0.0975,
     "confidence": 71,
     "upset_risk": 26,
     "data_score": 100,
@@ -5946,13 +6000,13 @@
      "H": {
       "hit": 0.7375,
       "n": 541,
-      "roi": -0.115,
+      "roi": -0.0855,
       "bucket": "NBA"
      },
      "A": {
       "hit": 0.2625,
       "n": 541,
-      "roi": -0.097,
+      "roi": -0.1731,
       "bucket": "NBA"
      }
     },
@@ -14846,7 +14900,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.15
+      "odds_now": 1.18
      }
     ],
     "size": 2,
@@ -14863,7 +14917,7 @@
     "rank": 2,
     "result": "pending",
     "return": null,
-    "total_now": 1.3
+    "total_now": 1.33
    },
    {
     "legs": [
@@ -14921,7 +14975,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.2
+      "odds_now": 1.24
      }
     ],
     "size": 2,
@@ -14938,7 +14992,7 @@
     "rank": 3,
     "result": "pending",
     "return": null,
-    "total_now": 1.36
+    "total_now": 1.4
    },
    {
     "legs": [
@@ -14968,7 +15022,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.2
+      "odds_now": 1.24
      },
      {
       "market_id": "betman:G101:260152:97",
@@ -15013,7 +15067,7 @@
     "rank": 4,
     "result": "pending",
     "return": null,
-    "total_now": 1.46
+    "total_now": 1.51
    },
    {
     "legs": [
@@ -15043,7 +15097,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.15
+      "odds_now": 1.18
      },
      {
       "market_id": "betman:G101:260152:117",
@@ -15088,7 +15142,7 @@
     "rank": 5,
     "result": "pending",
     "return": null,
-    "total_now": 1.55
+    "total_now": 1.59
    },
    {
     "legs": [
@@ -15252,7 +15306,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.2
+      "odds_now": 1.24
      }
     ],
     "size": 3,
@@ -15269,7 +15323,7 @@
     "rank": 1,
     "result": "pending",
     "return": null,
-    "total_now": 2.5
+    "total_now": 2.59
    },
    {
     "legs": [
@@ -15383,7 +15437,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.15
+      "odds_now": 1.18
      }
     ],
     "size": 4,
@@ -15400,7 +15454,7 @@
     "rank": 2,
     "result": "pending",
     "return": null,
-    "total_now": 2.61
+    "total_now": 2.68
    },
    {
     "legs": [
@@ -15720,7 +15774,7 @@
       "single": false,
       "dog": false,
       "result": null,
-      "odds_now": 1.2
+      "odds_now": 1.24
      }
     ],
     "size": 4,
@@ -15737,7 +15791,7 @@
     "rank": 5,
     "result": "pending",
     "return": null,
-    "total_now": 3.15
+    "total_now": 3.26
    },
    {
     "legs": [
@@ -17624,7 +17678,7 @@
       "single": false,
       "dog": true,
       "result": null,
-      "odds_now": 3.94
+      "odds_now": 3.62
      }
     ],
     "size": 2,
@@ -17641,7 +17695,7 @@
     "rank": 6,
     "result": "pending",
     "return": null,
-    "total_now": 11.94
+    "total_now": 10.97
    },
    {
     "legs": [
@@ -17877,7 +17931,7 @@
       "single": false,
       "dog": true,
       "result": null,
-      "odds_now": 3.94
+      "odds_now": 3.62
      },
      {
       "market_id": "betman:G101:260152:113",
@@ -17922,7 +17976,7 @@
     "rank": 9,
     "result": "pending",
     "return": null,
-    "total_now": 22.35
+    "total_now": 20.53
    },
    {
     "legs": [
@@ -17952,7 +18006,7 @@
       "single": false,
       "dog": true,
       "result": null,
-      "odds_now": 3.94
+      "odds_now": 3.62
      },
      {
       "market_id": "betman:G101:260152:73",
@@ -18025,7 +18079,7 @@
     "rank": 10,
     "result": "pending",
     "return": null,
-    "total_now": 31.15
+    "total_now": 28.62
    }
   ],
   "lotto": [
@@ -19266,33 +19320,6 @@
    "kelly": 0.0105
   },
   {
-   "market_id": "betman:G101:260152:85",
-   "match": "2026-12-24|마이애미 히트|시카고 불스",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-24",
-   "home": "마이애미 히트",
-   "away": "시카고 불스",
-   "market": "WL",
-   "line": null,
-   "game_no": 85,
-   "round": "260152",
-   "kickoff": "2026-12-24T09:30+09:00",
-   "outcome": "A",
-   "p": 0.2673,
-   "odds": 3.94,
-   "x_odds": 4.0,
-   "x_kind": "직접",
-   "ev": 0.05316199999999993,
-   "confidence": 81,
-   "xev": 0.06919999999999993,
-   "xo": 4.0,
-   "upset_risk": 25,
-   "single": false,
-   "dog": true,
-   "kelly": 0.0045
-  },
-  {
    "market_id": "betman:G101:260152:97",
    "match": "2026-12-24|멤피스 그리즐리스|토론토 랩터스",
    "league": "NBA",
@@ -19960,10 +19987,10 @@
    "kickoff": "2026-12-24T09:30+09:00",
    "outcome": "H",
    "p": 0.7327,
-   "odds": 1.15,
+   "odds": 1.18,
    "x_odds": 1.31,
    "x_kind": "직접",
-   "ev": -0.15739500000000006,
+   "ev": -0.13541400000000003,
    "confidence": 81,
    "xev": -0.04016299999999995,
    "xo": 1.31,
@@ -19986,10 +20013,10 @@
    "kickoff": "2026-12-24T09:30+09:00",
    "outcome": "H",
    "p": 0.7278,
-   "odds": 1.2,
+   "odds": 1.24,
    "x_odds": 1.36,
    "x_kind": "직접",
-   "ev": -0.12663999999999997,
+   "ev": -0.09752799999999995,
    "confidence": 71,
    "xev": -0.010191999999999979,
    "xo": 1.36,
@@ -20072,6 +20099,45 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260152:89",
+   "home": "뉴욕 닉스",
+   "away": "유타 재즈",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-24T09:30+09:00",
+   "outcome": "A",
+   "from": 3.44,
+   "to": 3.15,
+   "chg": -0.0843,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:85",
+   "home": "마이애미 히트",
+   "away": "시카고 불스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-24T09:30+09:00",
+   "outcome": "A",
+   "from": 3.94,
+   "to": 3.62,
+   "chg": -0.0812,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:85",
+   "home": "마이애미 히트",
+   "away": "시카고 불스",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-24T09:30+09:00",
+   "outcome": "H",
+   "from": 1.15,
+   "to": 1.18,
+   "chg": 0.0261,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260152:77",
    "home": "보스턴 셀틱스",
    "away": "포틀랜드 트레일블레이저스",
@@ -20108,6 +20174,19 @@
    "from": 1.07,
    "to": 1.1,
    "chg": 0.028,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260152:89",
+   "home": "뉴욕 닉스",
+   "away": "유타 재즈",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-24T09:30+09:00",
+   "outcome": "H",
+   "from": 1.2,
+   "to": 1.24,
+   "chg": 0.0333,
    "n": 1
   }
  ],
