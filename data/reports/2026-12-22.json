@@ -13510,7 +13510,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 인테르나치오날레 밀라노, 결과는 SS라치오.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
+   }
   },
   {
    "id": "betman:G101:260151:4",
@@ -13831,7 +13838,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. SS라치오 핸디 선택이 맞았다.",
+    "r": "추정 확률 42%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260151:5",
@@ -14148,7 +14162,14 @@
      ]
     }
    },
-   "preview": false
+   "preview": false,
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 58%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
+   }
   },
   {
    "id": "betman:G101:260151:7",
@@ -20277,7 +20298,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      },
      {
@@ -20349,8 +20370,8 @@
     "key": "betman:G101:260151:5:U+betman:G101:260151:9965:H+betman:G101:260151:9973:A",
     "strategy": "balanced",
     "rank": 1,
-    "result": "pending",
-    "return": null,
+    "result": "win",
+    "return": 25400,
     "total_now": 2.66
    },
    {
@@ -20642,7 +20663,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      },
      {
@@ -20979,7 +21000,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      },
      {
@@ -21140,7 +21161,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -21271,7 +21292,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -21823,7 +21844,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -22743,7 +22764,7 @@
       "upset_risk": 48,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "hit",
       "odds_now": 3.85
      }
     ],
@@ -23110,7 +23131,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -23325,7 +23346,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -23942,7 +23963,7 @@
       "upset_risk": 39,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.54
      }
     ],
@@ -24981,7 +25002,10 @@
   "betman:G101:260151:9992": "O",
   "betman:G101:260151:9995": "H",
   "betman:G101:260151:9996": "O",
-  "betman:G101:260151:9999": "A"
+  "betman:G101:260151:9999": "A",
+  "betman:G101:260151:3": "A",
+  "betman:G101:260151:4": "A",
+  "betman:G101:260151:5": "U"
  },
  "headline": "오늘 14경기 분석 완료. 가장 단단한 선택은 무승부 , 추정 58%. 이후 7경기도 미리 분석했습니다."
 }
