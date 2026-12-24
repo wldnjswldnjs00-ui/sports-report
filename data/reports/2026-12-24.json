@@ -6,7 +6,7 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "73개 수집",
+  "betman": "실패: ConnectionError",
   "odds_api": "0개 매칭",
   "form": "73개 마켓",
   "bbook": "28개 마켓",
@@ -29104,7 +29104,8 @@
    "upset_risk": 34,
    "single": false,
    "dog": true,
-   "kelly": 0.0086
+   "kelly": 0.0086,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260152:90",
@@ -29131,7 +29132,8 @@
    "upset_risk": 40,
    "single": false,
    "dog": false,
-   "kelly": 0.0083
+   "kelly": 0.0083,
+   "result": "hit"
   }
  ],
  "upsets": [
@@ -29996,5 +29998,6 @@
   "betman:G101:260152:122": "H",
   "betman:G101:260152:123": "U"
  },
- "headline": "오늘 19경기 분석 완료. 가장 단단한 선택은 흥국생명 핑크스파이더스 홈승, 추정 73%. 이후 6경기도 미리 분석했습니다."
+ "headline": "오늘 19경기 분석 완료. 가장 단단한 선택은 흥국생명 핑크스파이더스 홈승, 추정 73%. 이후 6경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-24T22:01:34+09:00"
 }
