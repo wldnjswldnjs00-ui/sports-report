@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "45개 수집",
-  "odds_api": "17개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "45개 마켓",
   "bbook": "28개 마켓",
   "selfcheck": {
@@ -17725,7 +17725,8 @@
    "upset_risk": 44,
    "single": true,
    "dog": true,
-   "kelly": 0.0044
+   "kelly": 0.0044,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:386",
@@ -17752,7 +17753,8 @@
    "upset_risk": 49,
    "single": true,
    "dog": true,
-   "kelly": 0.0025
+   "kelly": 0.0025,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:338",
@@ -17779,7 +17781,8 @@
    "upset_risk": 25,
    "single": true,
    "dog": true,
-   "kelly": 0.0003
+   "kelly": 0.0003,
+   "result": null
   }
  ],
  "upsets": [
@@ -18927,5 +18930,6 @@
   "combos": 38
  },
  "outcomes": {},
- "headline": "오늘 프로토 12경기. 기준 경기는 멤피스 그리즐리스 원정승(73%). 이후 1경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 12경기. 기준 경기는 멤피스 그리즐리스 원정승(73%). 이후 1경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-26T23:06:21+09:00"
 }
