@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "generated_at": "2026-12-26T19:01:20+09:00",
- "updated_at": "2026-12-27T18:01:01+09:00",
+ "updated_at": "2026-12-27T19:01:07+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.07,
  "demo": false,
@@ -4322,9 +4322,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3941,
-     "D": 0.3175,
-     "A": 0.2884
+     "H": 0.3766,
+     "D": 0.3359,
+     "A": 0.2875
     },
     "p_betman": {
      "H": 0.4547,
@@ -4338,9 +4338,9 @@
      "A": 0.2727
     },
     "pick": "H",
-    "pick_prob": 0.3941,
+    "pick_prob": 0.3766,
     "pick_odds": 2.0,
-    "ev": -0.2119,
+    "ev": -0.2467,
     "value_key": "H",
     "value_ev": -0.0756,
     "confidence": 55,
@@ -4660,9 +4660,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.1718,
-     "D": 0.2421,
-     "A": 0.5862
+     "H": 0.1597,
+     "D": 0.2414,
+     "A": 0.5989
     },
     "p_betman": {
      "H": 0.2102,
@@ -4672,9 +4672,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5862,
+    "pick_prob": 0.5989,
     "pick_odds": 1.68,
-    "ev": -0.0152,
+    "ev": 0.0062,
     "value_key": "A",
     "value_ev": -0.0986,
     "confidence": 55,
@@ -4984,8 +4984,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5618,
-     "U": 0.4382
+     "O": 0.5613,
+     "U": 0.4387
     },
     "p_betman": {
      "O": 0.5717,
@@ -4994,9 +4994,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5618,
+    "pick_prob": 0.5613,
     "pick_odds": 1.59,
-    "ev": -0.1067,
+    "ev": -0.1076,
     "value_key": "O",
     "value_ev": -0.1036,
     "confidence": 55,
@@ -5276,8 +5276,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.652,
-     "A": 0.348
+     "H": 0.6461,
+     "A": 0.3539
     },
     "p_betman": {
      "H": 0.6803,
@@ -5289,9 +5289,9 @@
      "A": 0.2499
     },
     "pick": "H",
-    "pick_prob": 0.652,
+    "pick_prob": 0.6461,
     "pick_odds": 1.37,
-    "ev": -0.1068,
+    "ev": -0.1149,
     "value_key": "H",
     "value_ev": -0.0808,
     "confidence": 55,
@@ -5570,8 +5570,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4811,
-     "A": 0.5189
+     "H": 0.4721,
+     "A": 0.5279
     },
     "p_betman": {
      "H": 0.5169,
@@ -5580,9 +5580,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5189,
+    "pick_prob": 0.5279,
     "pick_odds": 1.83,
-    "ev": -0.0503,
+    "ev": -0.0339,
     "value_key": "H",
     "value_ev": -0.1084,
     "confidence": 54,
@@ -5885,8 +5885,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5078,
-     "U": 0.4922
+     "O": 0.5091,
+     "U": 0.4909
     },
     "p_betman": {
      "O": 0.5034,
@@ -5895,9 +5895,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5078,
+    "pick_prob": 0.5091,
     "pick_odds": 1.77,
-    "ev": -0.1011,
+    "ev": -0.099,
     "value_key": "O",
     "value_ev": -0.1096,
     "confidence": 54,
@@ -6200,8 +6200,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.6523,
-     "A": 0.3477
+     "H": 0.6417,
+     "A": 0.3583
     },
     "p_betman": {
      "H": 0.7424,
@@ -6213,9 +6213,9 @@
      "A": 0.3469
     },
     "pick": "H",
-    "pick_prob": 0.6523,
+    "pick_prob": 0.6417,
     "pick_odds": 1.27,
-    "ev": -0.1715,
+    "ev": -0.185,
     "value_key": "A",
     "value_ev": -0.0602,
     "confidence": 55,
@@ -6526,8 +6526,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5122,
-     "A": 0.4878
+     "H": 0.519,
+     "A": 0.481
     },
     "p_betman": {
      "H": 0.4899,
@@ -6536,9 +6536,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5122,
+    "pick_prob": 0.519,
     "pick_odds": 1.81,
-    "ev": -0.0729,
+    "ev": -0.0607,
     "value_key": "A",
     "value_ev": -0.1089,
     "confidence": 54,
@@ -6846,8 +6846,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5066,
-     "U": 0.4934
+     "O": 0.5083,
+     "U": 0.4917
     },
     "p_betman": {
      "O": 0.5,
@@ -6856,9 +6856,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5066,
+    "pick_prob": 0.5083,
     "pick_odds": 1.78,
-    "ev": -0.0983,
+    "ev": -0.0953,
     "value_key": "O",
     "value_ev": -0.11,
     "confidence": 53,
@@ -7173,8 +7173,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5223,
-     "A": 0.4777
+     "H": 0.523,
+     "A": 0.477
     },
     "p_betman": {
      "H": 0.5034,
@@ -7186,9 +7186,9 @@
      "A": 0.4298
     },
     "pick": "H",
-    "pick_prob": 0.5223,
+    "pick_prob": 0.523,
     "pick_odds": 1.77,
-    "ev": -0.0756,
+    "ev": -0.0744,
     "value_key": "H",
     "value_ev": -0.0798,
     "confidence": 55,
@@ -7507,8 +7507,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3323,
-     "A": 0.6677
+     "H": 0.334,
+     "A": 0.6659
     },
     "p_betman": {
      "H": 0.3081,
@@ -7517,9 +7517,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.6677,
+    "pick_prob": 0.6659,
     "pick_odds": 1.35,
-    "ev": -0.0986,
+    "ev": -0.101,
     "value_key": "A",
     "value_ev": -0.0892,
     "confidence": 55,
@@ -7799,8 +7799,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5304,
-     "U": 0.4696
+     "O": 0.5401,
+     "U": 0.4599
     },
     "p_betman": {
      "O": 0.5,
@@ -7809,9 +7809,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5304,
+    "pick_prob": 0.5401,
     "pick_odds": 1.78,
-    "ev": -0.0559,
+    "ev": -0.0386,
     "value_key": "O",
     "value_ev": -0.11,
     "confidence": 53,
@@ -8124,9 +8124,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5287,
-     "D": 0.2184,
-     "A": 0.2528
+     "H": 0.5203,
+     "D": 0.2172,
+     "A": 0.2625
     },
     "p_betman": {
      "H": 0.6211,
@@ -8140,9 +8140,9 @@
      "A": 0.282
     },
     "pick": "H",
-    "pick_prob": 0.5287,
+    "pick_prob": 0.5203,
     "pick_odds": 1.51,
-    "ev": -0.2016,
+    "ev": -0.2144,
     "value_key": "A",
     "value_ev": -0.01,
     "confidence": 55,
@@ -8446,8 +8446,8 @@
    "analysis": {
     "p": {
      "H": 0.3382,
-     "D": 0.2558,
-     "A": 0.406
+     "D": 0.2538,
+     "A": 0.408
     },
     "p_betman": {
      "H": 0.3386,
@@ -8457,9 +8457,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.406,
+    "pick_prob": 0.408,
     "pick_odds": 2.23,
-    "ev": -0.0946,
+    "ev": -0.0901,
     "value_key": "A",
     "value_ev": -0.1123,
     "confidence": 55,
@@ -8754,8 +8754,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5701,
-     "U": 0.4299
+     "O": 0.5667,
+     "U": 0.4333
     },
     "p_betman": {
      "O": 0.5939,
@@ -8764,9 +8764,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5701,
+    "pick_prob": 0.5667,
     "pick_odds": 1.54,
-    "ev": -0.122,
+    "ev": -0.1273,
     "value_key": "O",
     "value_ev": -0.1013,
     "confidence": 55,
@@ -9055,9 +9055,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4975,
-     "D": 0.2544,
-     "A": 0.2481
+     "H": 0.5102,
+     "D": 0.2522,
+     "A": 0.2376
     },
     "p_betman": {
      "H": 0.4904,
@@ -9071,9 +9071,9 @@
      "A": 0.3389
     },
     "pick": "H",
-    "pick_prob": 0.4975,
+    "pick_prob": 0.5102,
     "pick_odds": 1.87,
-    "ev": -0.0697,
+    "ev": -0.0459,
     "value_key": "A",
     "value_ev": -0.06,
     "confidence": 55,
@@ -9323,6 +9323,13 @@
     "H": 1.68,
     "D": 3.55,
     "A": 3.85
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 멜버른 시티 선택이 맞았다.",
+    "r": "추정 확률 50%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -9379,9 +9386,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2208,
-     "D": 0.2575,
-     "A": 0.5218
+     "H": 0.2143,
+     "D": 0.2604,
+     "A": 0.5253
     },
     "p_betman": {
      "H": 0.2394,
@@ -9391,9 +9398,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5218,
+    "pick_prob": 0.5253,
     "pick_odds": 1.77,
-    "ev": -0.0764,
+    "ev": -0.0702,
     "value_key": "A",
     "value_ev": -0.1007,
     "confidence": 55,
@@ -9638,6 +9645,13 @@
     "H": 2.95,
     "D": 3.4,
     "A": 1.99
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 오클랜드FC 핸디, 결과는 멜버른 시티 핸디.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 52%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -9689,8 +9703,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5199,
-     "U": 0.4801
+     "O": 0.5184,
+     "U": 0.4816
     },
     "p_betman": {
      "O": 0.5286,
@@ -9699,9 +9713,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5199,
+    "pick_prob": 0.5184,
     "pick_odds": 1.7,
-    "ev": -0.1162,
+    "ev": -0.1187,
     "value_key": "O",
     "value_ev": -0.1067,
     "confidence": 55,
@@ -9944,6 +9958,13 @@
    "odds_close": {
     "O": 1.68,
     "U": 1.89
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -10016,8 +10037,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5564,
-     "A": 0.4436
+     "H": 0.5367,
+     "A": 0.4633
     },
     "p_betman": {
      "H": 0.6687,
@@ -10029,9 +10050,9 @@
      "A": 0.3673
     },
     "pick": "H",
-    "pick_prob": 0.5564,
+    "pick_prob": 0.5367,
     "pick_odds": 1.39,
-    "ev": -0.2266,
+    "ev": -0.254,
     "value_key": "A",
     "value_ev": -0.095,
     "confidence": 55,
@@ -10294,6 +10315,13 @@
    "odds_close": {
     "H": 1.53,
     "A": 2.13
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. KB 스타즈 선택이 맞았다.",
+    "r": "추정 확률 56%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -10359,8 +10387,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.505,
-     "A": 0.495
+     "H": 0.5082,
+     "A": 0.4918
     },
     "p_betman": {
      "H": 0.4932,
@@ -10369,9 +10397,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.505,
+    "pick_prob": 0.5082,
     "pick_odds": 1.8,
-    "ev": -0.091,
+    "ev": -0.0852,
     "value_key": "A",
     "value_ev": -0.1092,
     "confidence": 54,
@@ -10631,6 +10659,13 @@
    "odds_close": {
     "H": 1.8,
     "A": 1.76
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. KB 스타즈 핸디 선택이 맞았다.",
+    "r": "추정 확률 50%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -10655,8 +10690,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.5017,
-     "U": 0.4983
+     "O": 0.5013,
+     "U": 0.4987
     },
     "p_betman": {
      "O": 0.5034,
@@ -10665,9 +10700,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "O",
-    "pick_prob": 0.5017,
+    "pick_prob": 0.5013,
     "pick_odds": 1.77,
-    "ev": -0.1119,
+    "ev": -0.1127,
     "value_key": "O",
     "value_ev": -0.1096,
     "confidence": 54,
@@ -10927,6 +10962,13 @@
    "odds_close": {
     "O": 1.77,
     "U": 1.79
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 오버 선택이 맞았다.",
+    "r": "추정 확률 50%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -10951,8 +10993,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.2691,
-     "A": 0.7309
+     "H": 0.254,
+     "A": 0.746
     },
     "p_betman": {
      "H": 0.2506,
@@ -10964,9 +11006,9 @@
      "A": 0.5808
     },
     "pick": "A",
-    "pick_prob": 0.7309,
+    "pick_prob": 0.746,
     "pick_odds": 1.26,
-    "ev": -0.0791,
+    "ev": -0.0601,
     "value_key": "H",
     "value_ev": -0.0063,
     "confidence": 55,
@@ -11219,6 +11261,13 @@
    "odds_close": {
     "H": 3.03,
     "A": 1.26
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 현대건설 힐스테이트, 결과는 SOOP 수퍼스.",
+    "r": "추정 확률 73%는 27%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
    }
   },
   {
@@ -11243,8 +11292,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4478,
-     "A": 0.5522
+     "H": 0.4511,
+     "A": 0.5489
     },
     "p_betman": {
      "H": 0.4318,
@@ -11253,9 +11302,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.5522,
+    "pick_prob": 0.5489,
     "pick_odds": 1.6,
-    "ev": -0.1164,
+    "ev": -0.1218,
     "value_key": "A",
     "value_ev": -0.1007,
     "confidence": 55,
@@ -11504,6 +11553,13 @@
    "odds_close": {
     "H": 2.01,
     "A": 1.6
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 현대건설 힐스테이트 핸디, 결과는 SOOP 수퍼스 핸디.",
+    "r": "발행 당시 이변 위험이 44로 이미 높았다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -11528,8 +11584,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.473,
-     "U": 0.527
+     "O": 0.464,
+     "U": 0.536
     },
     "p_betman": {
      "O": 0.5,
@@ -11538,9 +11594,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.527,
+    "pick_prob": 0.536,
     "pick_odds": 1.78,
-    "ev": -0.0619,
+    "ev": -0.046,
     "value_key": "O",
     "value_ev": -0.11,
     "confidence": 53,
@@ -11790,6 +11846,13 @@
    "odds_close": {
     "O": 1.78,
     "U": 1.78
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "발행 당시 이변 위험이 50로 이미 높았다. 추정 확률이 53%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -11869,8 +11932,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.4752,
-     "A": 0.5248
+     "H": 0.4808,
+     "A": 0.5192
     },
     "p_betman": {
      "H": 0.4015,
@@ -11882,9 +11945,9 @@
      "A": 0.4318
     },
     "pick": "A",
-    "pick_prob": 0.5248,
+    "pick_prob": 0.5192,
     "pick_odds": 1.53,
-    "ev": -0.197,
+    "ev": -0.2057,
     "value_key": "H",
     "value_ev": -0.0234,
     "confidence": 55,
@@ -12153,6 +12216,13 @@
    "odds_close": {
     "H": 2.54,
     "A": 1.37
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 고양소노 스카이거너스 선택이 맞았다.",
+    "r": "추정 확률 52%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -12232,8 +12302,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5088,
-     "A": 0.4912
+     "H": 0.5164,
+     "A": 0.4836
     },
     "p_betman": {
      "H": 0.4831,
@@ -12242,9 +12312,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "H",
-    "pick_prob": 0.5088,
+    "pick_prob": 0.5164,
     "pick_odds": 1.83,
-    "ev": -0.0689,
+    "ev": -0.0549,
     "value_key": "A",
     "value_ev": -0.1084,
     "confidence": 54,
@@ -12509,6 +12579,13 @@
    "odds_close": {
     "H": 1.83,
     "A": 1.73
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 창원LG 세이커스 핸디, 결과는 고양소노 스카이거너스 핸디.",
+    "r": "발행 당시 이변 위험이 48로 이미 높았다. 추정 확률이 51%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -12574,8 +12651,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4541,
-     "U": 0.5459
+     "O": 0.4404,
+     "U": 0.5596
     },
     "p_betman": {
      "O": 0.4932,
@@ -12584,9 +12661,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5459,
+    "pick_prob": 0.5596,
     "pick_odds": 1.76,
-    "ev": -0.0393,
+    "ev": -0.0151,
     "value_key": "U",
     "value_ev": -0.1093,
     "confidence": 54,
@@ -12851,6 +12928,13 @@
    "odds_close": {
     "O": 1.8,
     "U": 1.76
+   },
+   "review": {
+    "hit": true,
+    "o1": "적중. 언더 선택이 맞았다.",
+    "r": "추정 확률 55%대로 나온 결과다.",
+    "e": "",
+    "o2": "같은 조건의 경기에서 이 판단 기준을 유지한다."
    }
   },
   {
@@ -12876,9 +12960,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.5349,
-     "D": 0.2247,
-     "A": 0.2404
+     "H": 0.5477,
+     "D": 0.2211,
+     "A": 0.2313
     },
     "p_betman": {
      "H": 0.5592,
@@ -12892,9 +12976,9 @@
      "A": 0.3549
     },
     "pick": "H",
-    "pick_prob": 0.5349,
+    "pick_prob": 0.5477,
     "pick_odds": 1.66,
-    "ev": -0.1121,
+    "ev": -0.0909,
     "value_key": "A",
     "value_ev": -0.02,
     "confidence": 55,
@@ -13146,9 +13230,9 @@
    "single": true,
    "analysis": {
     "p": {
-     "H": 0.3298,
-     "D": 0.2446,
-     "A": 0.4256
+     "H": 0.3327,
+     "D": 0.2465,
+     "A": 0.4208
     },
     "p_betman": {
      "H": 0.3172,
@@ -13158,9 +13242,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "A",
-    "pick_prob": 0.4256,
+    "pick_prob": 0.4208,
     "pick_odds": 2.01,
-    "ev": -0.1446,
+    "ev": -0.1543,
     "value_key": "A",
     "value_ev": -0.1068,
     "confidence": 55,
@@ -13407,8 +13491,8 @@
    "single": true,
    "analysis": {
     "p": {
-     "O": 0.4643,
-     "U": 0.5357
+     "O": 0.4669,
+     "U": 0.5331
     },
     "p_betman": {
      "O": 0.4482,
@@ -13417,9 +13501,9 @@
     "p_ref": null,
     "p_elo": null,
     "pick": "U",
-    "pick_prob": 0.5357,
+    "pick_prob": 0.5331,
     "pick_odds": 1.64,
-    "ev": -0.1214,
+    "ev": -0.1258,
     "value_key": "U",
     "value_ev": -0.1043,
     "confidence": 55,
@@ -17150,14 +17234,14 @@
    "single": true,
    "x": {
     "h2h": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "h2h_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "spread": [
      1.25,
@@ -17170,9 +17254,9 @@
    },
    "ref_event": "66cb0f1b125af7ca4659af3183762b24",
    "ref_odds": {
+    "D": 5.2,
     "H": 8.8,
-    "A": 1.43,
-    "D": 5.2
+    "A": 1.43
    },
    "ref_kind": "직접",
    "analysis": {
@@ -17187,9 +17271,9 @@
      "A": 0.7078
     },
     "p_ref": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "p_elo": {
      "H": 0.266,
@@ -17244,14 +17328,14 @@
     },
     "intl": null,
     "ref_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "x_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "x_kind": "직접",
     "elo": {
@@ -17541,14 +17625,14 @@
    "single": true,
    "x": {
     "h2h": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "h2h_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "spread": [
      1.25,
@@ -17923,14 +18007,14 @@
    "single": true,
    "x": {
     "h2h": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "h2h_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "spread": [
      1.25,
@@ -18306,14 +18390,14 @@
    "single": true,
    "x": {
     "h2h": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "h2h_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "spread": [
      1.25,
@@ -18638,14 +18722,14 @@
    "single": true,
    "x": {
     "h2h": {
+     "D": 0.1913,
      "H": 0.113,
-     "A": 0.6957,
-     "D": 0.1913
+     "A": 0.6957
     },
     "h2h_odds": {
+     "D": 5.2,
      "H": 8.8,
-     "A": 1.43,
-     "D": 5.2
+     "A": 1.43
     },
     "spread": [
      1.25,
@@ -19955,11 +20039,38 @@
    "market": "WL",
    "line": null,
    "odds": {
-    "H": 1.07,
-    "A": 5.29
+    "H": 1.11,
+    "A": 4.49
    },
    "venue": "로켓아레나",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612271859",
+    "from": {
+     "H": 1.07,
+     "A": 5.29
+    },
+    "to": {
+     "H": 1.11,
+     "A": 4.49
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.07,
+       "A": 5.29
+      }
+     ],
+     [
+      "202612271859",
+      {
+       "H": 1.11,
+       "A": 4.49
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -19991,8 +20102,8 @@
      "A": 0.2213
     },
     "p_betman": {
-     "H": 0.9077,
-     "A": 0.0923
+     "H": 0.8685,
+     "A": 0.1315
     },
     "p_ref": {
      "H": 0.81,
@@ -20004,10 +20115,10 @@
     },
     "pick": "H",
     "pick_prob": 0.7787,
-    "pick_odds": 1.07,
-    "ev": -0.1668,
+    "pick_odds": 1.11,
+    "ev": -0.1357,
     "value_key": "A",
-    "value_ev": 0.1709,
+    "value_ev": -0.0062,
     "confidence": 66,
     "upset_risk": 20,
     "data_score": 100,
@@ -20022,13 +20133,13 @@
      "H": {
       "hit": 0.7942,
       "n": 515,
-      "roi": -0.1502,
+      "roi": -0.1184,
       "bucket": "NBA"
      },
      "A": {
       "hit": 0.2058,
       "n": 515,
-      "roi": 0.0887,
+      "roi": -0.076,
       "bucket": "NBA"
      }
     },
@@ -20961,11 +21072,38 @@
    "market": "WL",
    "line": null,
    "odds": {
-    "H": 1.11,
-    "A": 4.49
+    "H": 1.15,
+    "A": 3.94
    },
    "venue": "카세야센터",
-   "flow": null,
+   "flow": {
+    "changes": 1,
+    "at": "202612271859",
+    "from": {
+     "H": 1.11,
+     "A": 4.49
+    },
+    "to": {
+     "H": 1.15,
+     "A": 3.94
+    },
+    "pts": [
+     [
+      "",
+      {
+       "H": 1.11,
+       "A": 4.49
+      }
+     ],
+     [
+      "202612271859",
+      {
+       "H": 1.15,
+       "A": 3.94
+      }
+     ]
+    ]
+   },
    "single": false,
    "x": {
     "h2h": {
@@ -20997,8 +21135,8 @@
      "A": 0.2633
     },
     "p_betman": {
-     "H": 0.8685,
-     "A": 0.1315
+     "H": 0.8332,
+     "A": 0.1668
     },
     "p_ref": {
      "H": 0.7706,
@@ -21010,10 +21148,10 @@
     },
     "pick": "H",
     "pick_prob": 0.7367,
-    "pick_odds": 1.11,
-    "ev": -0.1823,
+    "pick_odds": 1.15,
+    "ev": -0.1528,
     "value_key": "A",
-    "value_ev": 0.1824,
+    "value_ev": 0.0376,
     "confidence": 77,
     "upset_risk": 25,
     "data_score": 100,
@@ -21023,18 +21161,18 @@
      "Elo"
     ],
     "flags": [],
-    "payout_rate": 0.89,
+    "payout_rate": 0.8902,
     "hist": {
      "H": {
       "hit": 0.7366,
       "n": 634,
-      "roi": -0.1824,
+      "roi": -0.1529,
       "bucket": "NBA"
      },
      "A": {
       "hit": 0.2634,
       "n": 634,
-      "roi": 0.1827,
+      "roi": 0.0378,
       "bucket": "NBA"
      }
     },
@@ -33435,7 +33573,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      },
      {
@@ -33594,7 +33732,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      },
      {
@@ -33725,7 +33863,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      },
      {
@@ -34099,7 +34237,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      }
     ],
@@ -34523,7 +34661,7 @@
       "upset_risk": 55,
       "single": true,
       "dog": true,
-      "result": null,
+      "result": "miss",
       "odds_now": 3.25
      },
      {
@@ -34567,8 +34705,8 @@
     "key": "betman:G101:260153:342:A+betman:G101:260153:364:A",
     "strategy": "upset",
     "rank": 6,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 9.59
    },
    {
@@ -35386,7 +35524,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      },
      {
@@ -35601,7 +35739,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      },
      {
@@ -35872,7 +36010,7 @@
       "upset_risk": 47,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "hit",
       "odds_now": 1.7
      }
     ],
@@ -35896,60 +36034,6 @@
  },
  "value_picks": [
   {
-   "market_id": "betman:G101:260153:416",
-   "match": "2026-12-28|마이애미 히트|샬럿 호네츠",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-28",
-   "home": "마이애미 히트",
-   "away": "샬럿 호네츠",
-   "market": "WL",
-   "line": null,
-   "game_no": 416,
-   "round": "260153",
-   "kickoff": "2026-12-28T08:00+09:00",
-   "outcome": "A",
-   "p": 0.2633,
-   "odds": 4.49,
-   "x_odds": 4.3,
-   "x_kind": "직접",
-   "ev": 0.18221699999999985,
-   "confidence": 77,
-   "xev": 0.1321899999999998,
-   "xo": 4.3,
-   "upset_risk": 25,
-   "single": false,
-   "dog": true,
-   "kelly": 0.0131
-  },
-  {
-   "market_id": "betman:G101:260153:412",
-   "match": "2026-12-28|클리블랜드 캐벌리어스|워싱턴 위저즈",
-   "league": "NBA",
-   "sport": "basketball",
-   "date": "2026-12-28",
-   "home": "클리블랜드 캐벌리어스",
-   "away": "워싱턴 위저즈",
-   "market": "WL",
-   "line": null,
-   "game_no": 412,
-   "round": "260153",
-   "kickoff": "2026-12-28T08:00+09:00",
-   "outcome": "A",
-   "p": 0.2213,
-   "odds": 5.29,
-   "x_odds": 5.2,
-   "x_kind": "직접",
-   "ev": 0.17067699999999997,
-   "confidence": 66,
-   "xev": 0.15076,
-   "xo": 5.2,
-   "upset_risk": 20,
-   "single": false,
-   "dog": true,
-   "kelly": 0.0099
-  },
-  {
    "market_id": "betman:G101:260153:360",
    "match": "2026-12-27|가시마 앤틀러스|요코하마FC",
    "league": "일본 FA컵",
@@ -35963,18 +36047,45 @@
    "round": "260153",
    "kickoff": "2026-12-27T15:05+09:00",
    "outcome": "A",
-   "p": 0.2528,
+   "p": 0.2625,
    "odds": 4.6,
    "x_odds": null,
    "x_kind": null,
-   "ev": 0.1628799999999999,
+   "ev": 0.20750000000000002,
    "confidence": 55,
    "xev": 0.0,
    "xo": 4.6,
    "upset_risk": 42,
    "single": true,
    "dog": true,
-   "kelly": 0.0113
+   "kelly": 0.0144
+  },
+  {
+   "market_id": "betman:G101:260153:368",
+   "match": "2026-12-27|KB 스타즈|신한은행 에스버드",
+   "league": "WKBL",
+   "sport": "basketball",
+   "date": "2026-12-27",
+   "home": "KB 스타즈",
+   "away": "신한은행 에스버드",
+   "market": "WL",
+   "line": null,
+   "game_no": 368,
+   "round": "260153",
+   "kickoff": "2026-12-27T16:00+09:00",
+   "outcome": "A",
+   "p": 0.4633,
+   "odds": 2.47,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": 0.14435100000000012,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 2.47,
+   "upset_risk": 36,
+   "single": true,
+   "dog": true,
+   "kelly": 0.0245
   },
   {
    "market_id": "betman:G101:260153:420",
@@ -36002,33 +36113,6 @@
    "single": false,
    "dog": true,
    "kelly": 0.0068
-  },
-  {
-   "market_id": "betman:G101:260153:368",
-   "match": "2026-12-27|KB 스타즈|신한은행 에스버드",
-   "league": "WKBL",
-   "sport": "basketball",
-   "date": "2026-12-27",
-   "home": "KB 스타즈",
-   "away": "신한은행 에스버드",
-   "market": "WL",
-   "line": null,
-   "game_no": 368,
-   "round": "260153",
-   "kickoff": "2026-12-27T16:00+09:00",
-   "outcome": "A",
-   "p": 0.4436,
-   "odds": 2.47,
-   "x_odds": null,
-   "x_kind": null,
-   "ev": 0.09569200000000011,
-   "confidence": 55,
-   "xev": 0.0,
-   "xo": 2.47,
-   "upset_risk": 36,
-   "single": true,
-   "dog": true,
-   "kelly": 0.0163
   },
   {
    "market_id": "betman:G101:260153:391",
@@ -36071,18 +36155,45 @@
    "round": "260153",
    "kickoff": "2026-12-27T14:00+09:00",
    "outcome": "A",
-   "p": 0.3477,
+   "p": 0.3583,
    "odds": 2.97,
    "x_odds": null,
    "x_kind": null,
-   "ev": 0.03266900000000006,
+   "ev": 0.06415100000000007,
    "confidence": 55,
    "xev": 0.0,
    "xo": 2.97,
    "upset_risk": 30,
    "single": true,
    "dog": true,
-   "kelly": 0.0041
+   "kelly": 0.0081
+  },
+  {
+   "market_id": "betman:G101:260153:416",
+   "match": "2026-12-28|마이애미 히트|샬럿 호네츠",
+   "league": "NBA",
+   "sport": "basketball",
+   "date": "2026-12-28",
+   "home": "마이애미 히트",
+   "away": "샬럿 호네츠",
+   "market": "WL",
+   "line": null,
+   "game_no": 416,
+   "round": "260153",
+   "kickoff": "2026-12-28T08:00+09:00",
+   "outcome": "A",
+   "p": 0.2633,
+   "odds": 3.94,
+   "x_odds": 4.3,
+   "x_kind": "직접",
+   "ev": 0.037401999999999935,
+   "confidence": 77,
+   "xev": 0.1321899999999998,
+   "xo": 4.3,
+   "upset_risk": 25,
+   "single": false,
+   "dog": true,
+   "kelly": 0.0032
   },
   {
    "market_id": "betman:G101:260153:386",
@@ -36112,6 +36223,33 @@
    "kelly": 0.0025
   },
   {
+   "market_id": "betman:G101:260153:377",
+   "match": "2026-12-27|창원LG 세이커스|고양소노 스카이거너스",
+   "league": "KBL",
+   "sport": "basketball",
+   "date": "2026-12-27",
+   "home": "창원LG 세이커스",
+   "away": "고양소노 스카이거너스",
+   "market": "WL",
+   "line": null,
+   "game_no": 377,
+   "round": "260153",
+   "kickoff": "2026-12-27T16:30+09:00",
+   "outcome": "H",
+   "p": 0.4808,
+   "odds": 2.13,
+   "x_odds": null,
+   "x_kind": null,
+   "ev": 0.024103999999999903,
+   "confidence": 55,
+   "xev": 0.0,
+   "xo": 2.13,
+   "upset_risk": 46,
+   "single": true,
+   "dog": true,
+   "kelly": 0.0053
+  },
+  {
    "market_id": "betman:G101:260153:408",
    "match": "2026-12-28|휴스턴 로케츠|오클라호마시티 썬더",
    "league": "NBA",
@@ -36139,31 +36277,31 @@
    "kelly": 0.0007
   },
   {
-   "market_id": "betman:G101:260153:377",
-   "match": "2026-12-27|창원LG 세이커스|고양소노 스카이거너스",
-   "league": "KBL",
-   "sport": "basketball",
+   "market_id": "betman:G101:260153:343",
+   "match": "2026-12-27|가시와 레이솔|감바 오사카",
+   "league": "일본 FA컵",
+   "sport": "soccer",
    "date": "2026-12-27",
-   "home": "창원LG 세이커스",
-   "away": "고양소노 스카이거너스",
-   "market": "WL",
-   "line": null,
-   "game_no": 377,
+   "home": "가시와 레이솔",
+   "away": "감바 오사카",
+   "market": "HANDICAP",
+   "line": -1.0,
+   "game_no": 343,
    "round": "260153",
-   "kickoff": "2026-12-27T16:30+09:00",
-   "outcome": "H",
-   "p": 0.4752,
-   "odds": 2.13,
+   "kickoff": "2026-12-27T13:10+09:00",
+   "outcome": "A",
+   "p": 0.5989,
+   "odds": 1.68,
    "x_odds": null,
    "x_kind": null,
-   "ev": 0.012175999999999965,
+   "ev": 0.006151999999999935,
    "confidence": 55,
    "xev": 0.0,
-   "xo": 2.13,
-   "upset_risk": 46,
+   "xo": 1.68,
+   "upset_risk": 45,
    "single": true,
-   "dog": true,
-   "kelly": 0.0027
+   "dog": false,
+   "kelly": 0.0023
   }
  ],
  "upsets": [
@@ -36182,10 +36320,10 @@
    "kickoff": "2026-12-28T08:00+09:00",
    "outcome": "A",
    "p": 0.2633,
-   "odds": 4.49,
+   "odds": 3.94,
    "x_odds": 4.3,
    "x_kind": "직접",
-   "ev": 0.18221699999999985,
+   "ev": 0.037401999999999935,
    "confidence": 77,
    "xev": 0.1321899999999998,
    "xo": 4.3,
@@ -36700,10 +36838,10 @@
   "kickoff": "2026-12-28T08:00+09:00",
   "outcome": "H",
   "p": 0.7787,
-  "odds": 1.07,
+  "odds": 1.11,
   "x_odds": 1.22,
   "x_kind": "직접",
-  "ev": -0.16679100000000002,
+  "ev": -0.13564299999999996,
   "confidence": 66,
   "xev": -0.049986000000000086,
   "xo": 1.22,
@@ -36727,10 +36865,10 @@
    "kickoff": "2026-12-28T08:00+09:00",
    "outcome": "H",
    "p": 0.7787,
-   "odds": 1.07,
+   "odds": 1.11,
    "x_odds": 1.22,
    "x_kind": "직접",
-   "ev": -0.16679100000000002,
+   "ev": -0.13564299999999996,
    "confidence": 66,
    "xev": -0.049986000000000086,
    "xo": 1.22,
@@ -36779,10 +36917,10 @@
    "kickoff": "2026-12-28T08:00+09:00",
    "outcome": "H",
    "p": 0.7367,
-   "odds": 1.11,
+   "odds": 1.15,
    "x_odds": 1.28,
    "x_kind": "직접",
-   "ev": -0.18226299999999995,
+   "ev": -0.15279500000000001,
    "confidence": 77,
    "xev": -0.057023999999999964,
    "xo": 1.28,
@@ -36871,10 +37009,10 @@
  ],
  "caution": [
   "betman:G101:260153:343",
-  "betman:G101:260153:374",
   "betman:G101:260153:334",
   "betman:G101:260153:330",
-  "betman:G101:260153:428"
+  "betman:G101:260153:428",
+  "betman:G101:260153:326"
  ],
  "odds_moves": [
   {
@@ -36992,6 +37130,32 @@
    "from": 3.5,
    "to": 2.95,
    "chg": -0.1571,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260153:412",
+   "home": "클리블랜드 캐벌리어스",
+   "away": "워싱턴 위저즈",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-28T08:00+09:00",
+   "outcome": "A",
+   "from": 5.29,
+   "to": 4.49,
+   "chg": -0.1512,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260153:416",
+   "home": "마이애미 히트",
+   "away": "샬럿 호네츠",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-28T08:00+09:00",
+   "outcome": "A",
+   "from": 4.49,
+   "to": 3.94,
+   "chg": -0.1225,
    "n": 1
   },
   {
@@ -37463,6 +37627,19 @@
    "n": 1
   },
   {
+   "market_id": "betman:G101:260153:416",
+   "home": "마이애미 히트",
+   "away": "샬럿 호네츠",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-28T08:00+09:00",
+   "outcome": "H",
+   "from": 1.11,
+   "to": 1.15,
+   "chg": 0.036,
+   "n": 1
+  },
+  {
    "market_id": "betman:G101:260153:395",
    "home": "S알나스르",
    "away": "알와슬",
@@ -37486,6 +37663,19 @@
    "from": 2.75,
    "to": 2.85,
    "chg": 0.0364,
+   "n": 1
+  },
+  {
+   "market_id": "betman:G101:260153:412",
+   "home": "클리블랜드 캐벌리어스",
+   "away": "워싱턴 위저즈",
+   "market": "WL",
+   "line": null,
+   "kickoff": "2026-12-28T08:00+09:00",
+   "outcome": "H",
+   "from": 1.07,
+   "to": 1.11,
+   "chg": 0.0374,
    "n": 1
   },
   {
@@ -37838,7 +38028,19 @@
   "betman:G101:260153:358": "O",
   "betman:G101:260153:360": "H",
   "betman:G101:260153:361": "D",
-  "betman:G101:260153:362": "U"
+  "betman:G101:260153:362": "U",
+  "betman:G101:260153:364": "H",
+  "betman:G101:260153:365": "H",
+  "betman:G101:260153:366": "O",
+  "betman:G101:260153:368": "H",
+  "betman:G101:260153:370": "H",
+  "betman:G101:260153:371": "O",
+  "betman:G101:260153:373": "H",
+  "betman:G101:260153:374": "H",
+  "betman:G101:260153:375": "O",
+  "betman:G101:260153:377": "A",
+  "betman:G101:260153:379": "A",
+  "betman:G101:260153:380": "U"
  },
  "headline": "오늘 프로토 24경기. 기준 경기는 클리블랜드 캐벌리어스 홈승(78%). 이후 7경기도 미리 분석했습니다."
 }
