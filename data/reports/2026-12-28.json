@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "generated_at": "2026-12-27T19:01:17+09:00",
- "updated_at": "2026-12-27T22:01:11+09:00",
+ "updated_at": "2026-12-27T23:06:10+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.07,
  "demo": false,
@@ -9577,6 +9577,55 @@
  "pending": [
   {
    "sport": "basketball",
+   "league": "NBA",
+   "home": "디트로이트 피스톤스",
+   "away": "포틀랜드 트레일블레이저스",
+   "kickoff": "2026-12-28T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샌안토니오 스퍼스",
+   "away": "애틀랜타 호크스",
+   "kickoff": "2026-12-28T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "덴버 너게츠",
+   "away": "인디애나 페이서스",
+   "kickoff": "2026-12-28T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "골든스테이트 워리어스",
+   "away": "미네소타 팀버울브스",
+   "kickoff": "2026-12-28T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "LA 클리퍼스",
+   "away": "필라델피아 76s",
+   "kickoff": "2026-12-28T11:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "LA 레이커스",
+   "away": "멤피스 그리즐리스",
+   "kickoff": "2026-12-28T11:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "시드니FC",
+   "away": "맥아서FC",
+   "kickoff": "2026-12-28T17:00+09:00"
+  },
+  {
+   "sport": "basketball",
    "league": "KBL",
    "home": "원주DB 프로미",
    "away": "수원KT 소닉붐",
@@ -9588,6 +9637,363 @@
    "home": "하나은행",
    "away": "삼성생명 블루밍스",
    "kickoff": "2026-12-28T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "원주DB 프로미",
+   "away": "수원KT 소닉붐",
+   "kickoff": "2026-12-28T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "하나은행",
+   "away": "삼성생명 블루밍스",
+   "kickoff": "2026-12-28T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "토론토 랩터스",
+   "away": "뉴올리언스 펠리컨스",
+   "kickoff": "2026-12-29T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "보스턴 셀틱스",
+   "away": "클리블랜드 캐벌리어스",
+   "kickoff": "2026-12-29T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "피닉스 선즈",
+   "away": "골든스테이트 워리어스",
+   "kickoff": "2026-12-29T11:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "덴버 너게츠",
+   "away": "미네소타 팀버울브스",
+   "kickoff": "2026-12-29T12:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "멜버른 빅토리",
+   "away": "웰링턴 피닉스",
+   "kickoff": "2026-12-29T17:45+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "안양정관장 레드부스터스",
+   "away": "창원LG 세이커스",
+   "kickoff": "2026-12-29T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "KB손해보험 스타즈",
+   "away": "대한항공 점보스",
+   "kickoff": "2026-12-29T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "흥국생명 핑크스파이더스",
+   "kickoff": "2026-12-29T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "동아시아 슈퍼리그",
+   "home": "마카오 호우촌",
+   "away": "부산KCC 이지스",
+   "kickoff": "2026-12-29T21:10+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "렉섬",
+   "away": "블랙번 로버스",
+   "kickoff": "2026-12-30T03:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "헐 시티",
+   "away": "리즈 유나이티드",
+   "kickoff": "2026-12-30T04:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "토트넘 홋스퍼",
+   "away": "브라이턴&호브 앨비언",
+   "kickoff": "2026-12-30T04:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "브리스틀 시티",
+   "away": "스토크 시티",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "번리",
+   "away": "링컨 시티",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "더비 카운티",
+   "away": "셰필드 유나이티드",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "미들즈브러",
+   "away": "볼턴 원더러스",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "밀월",
+   "away": "포츠머스",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "노리치 시티",
+   "away": "찰턴 애슬레틱",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "스완지 시티",
+   "away": "퀸즈파크 레인저스",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "왓포드",
+   "away": "울버햄튼 원더러스",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "웨스트브로미치 앨비언",
+   "away": "프레스턴 노스엔드",
+   "kickoff": "2026-12-30T04:45+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "버밍엄 시티",
+   "away": "카디프 시티",
+   "kickoff": "2026-12-30T05:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "사우샘프턴",
+   "away": "웨스트햄 유나이티드",
+   "kickoff": "2026-12-30T05:15+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "에버턴",
+   "away": "맨체스터 시티",
+   "kickoff": "2026-12-30T05:15+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "애틀랜타 호크스",
+   "away": "시카고 불스",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "올랜도 매직",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "인디애나 페이서스",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "애틀랜타 호크스",
+   "away": "시카고 불스",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "올랜도 매직",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "인디애나 페이서스",
+   "away": "LA 클리퍼스",
+   "kickoff": "2026-12-30T09:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "댈러스 매버릭스",
+   "away": "마이애미 히트",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "멤피스 그리즐리스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "오클라호마시티 썬더",
+   "away": "밀워키 벅스",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "댈러스 매버릭스",
+   "away": "마이애미 히트",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "멤피스 그리즐리스",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "오클라호마시티 썬더",
+   "away": "밀워키 벅스",
+   "kickoff": "2026-12-30T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "포틀랜드 트레일블레이저스",
+   "away": "브루클린 네츠",
+   "kickoff": "2026-12-30T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "새크라멘토 킹스",
+   "away": "필라델피아 76s",
+   "kickoff": "2026-12-30T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "포틀랜드 트레일블레이저스",
+   "away": "브루클린 네츠",
+   "kickoff": "2026-12-30T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "새크라멘토 킹스",
+   "away": "필라델피아 76s",
+   "kickoff": "2026-12-30T12:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "LA 레이커스",
+   "away": "휴스턴 로케츠",
+   "kickoff": "2026-12-30T12:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "LA 레이커스",
+   "away": "휴스턴 로케츠",
+   "kickoff": "2026-12-30T12:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "브리즈번 로어",
+   "away": "퍼스 글로리",
+   "kickoff": "2026-12-30T17:40+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "브리즈번 로어",
+   "away": "퍼스 글로리",
+   "kickoff": "2026-12-30T17:40+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "울산현대모비스 피버스",
+   "away": "대구한국가스공사 페가수스",
+   "kickoff": "2026-12-30T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "BNK 썸",
+   "away": "신한은행 에스버드",
+   "kickoff": "2026-12-30T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "한국전력 빅스톰",
+   "away": "OK저축은행 읏맨",
+   "kickoff": "2026-12-30T19:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "IBK기업은행 알토스",
+   "away": "정관장 레드스파크스",
+   "kickoff": "2026-12-30T19:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "울산현대모비스 피버스",
+   "away": "대구한국가스공사 페가수스",
+   "kickoff": "2026-12-30T19:00+09:00"
   }
  ],
  "stats": {

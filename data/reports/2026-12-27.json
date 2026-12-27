@@ -36145,7 +36145,8 @@
    "upset_risk": 42,
    "single": true,
    "dog": true,
-   "kelly": 0.0164
+   "kelly": 0.0164,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260153:368",
@@ -36172,7 +36173,8 @@
    "upset_risk": 36,
    "single": true,
    "dog": true,
-   "kelly": 0.0299
+   "kelly": 0.0299,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260153:420",
@@ -36199,7 +36201,8 @@
    "upset_risk": 20,
    "single": false,
    "dog": true,
-   "kelly": 0.0068
+   "kelly": 0.0068,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:351",
@@ -36226,7 +36229,8 @@
    "upset_risk": 30,
    "single": true,
    "dog": true,
-   "kelly": 0.0112
+   "kelly": 0.0112,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260153:416",
@@ -36253,7 +36257,8 @@
    "upset_risk": 25,
    "single": false,
    "dog": true,
-   "kelly": 0.0032
+   "kelly": 0.0032,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:377",
@@ -36280,7 +36285,8 @@
    "upset_risk": 46,
    "single": true,
    "dog": true,
-   "kelly": 0.0074
+   "kelly": 0.0074,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260153:386",
@@ -36307,7 +36313,8 @@
    "upset_risk": 49,
    "single": true,
    "dog": true,
-   "kelly": 0.0025
+   "kelly": 0.0025,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:343",
@@ -36334,7 +36341,8 @@
    "upset_risk": 45,
    "single": true,
    "dog": false,
-   "kelly": 0.0074
+   "kelly": 0.0074,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:260153:408",
@@ -36361,7 +36369,8 @@
    "upset_risk": 11,
    "single": false,
    "dog": true,
-   "kelly": 0.0007
+   "kelly": 0.0007,
+   "result": null
   },
   {
    "market_id": "betman:G101:260153:380",
@@ -36388,7 +36397,8 @@
    "upset_risk": 49,
    "single": true,
    "dog": false,
-   "kelly": 0.0013
+   "kelly": 0.0013,
+   "result": "hit"
   }
  ],
  "upsets": [
