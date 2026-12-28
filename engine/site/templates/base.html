@@ -143,5 +143,9 @@
 <script src="/static/app.js?v={{ asset_v }}" defer></script>
 <script src="/static/pwa.js?v={{ asset_v }}" defer></script>
 {% block scripts %}{% endblock %}
+<script>/* 애드센스 칸이 8초 안에 안 채워지면(계정 정지·광고 차단·빈 칸) 숨기고 바로 뒤 쿠팡 칸을 연다 */
+setTimeout(function(){document.querySelectorAll('.ad ins.adsbygoogle').forEach(function(i){var a=i.closest('.ad');if(!a)return;
+if(i.getAttribute('data-ad-status')!=='filled'&&!i.querySelector('iframe')){a.classList.add('ad-off');var n=a.nextElementSibling;
+if(n&&n.classList.contains('ad-alt')){var f=n.querySelector('iframe[data-src]');if(f){f.src=f.getAttribute('data-src');f.removeAttribute('data-src')}}}})},8000);</script>
 </body>
 </html>
