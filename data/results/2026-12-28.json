@@ -1,3 +1,82 @@
 {
- "markets": {}
+ "markets": {
+  "betman:G101:260154:432": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "104:97",
+   "code": "0",
+   "market": "WL",
+   "home_score": 104.0,
+   "away_score": 97.0
+  },
+  "betman:G101:260154:433": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "102.5:97",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260154:434": {
+   "status": "FT",
+   "outcome": "U",
+   "src": "betman",
+   "raw": "201:0",
+   "code": "0",
+   "market": "OU"
+  },
+  "betman:G101:260154:436": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "132:96",
+   "code": "0",
+   "market": "WL",
+   "home_score": 132.0,
+   "away_score": 96.0
+  },
+  "betman:G101:260154:437": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "128.5:96",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260154:438": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "228:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:260154:440": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "125:102",
+   "code": "0",
+   "market": "WL",
+   "home_score": 125.0,
+   "away_score": 102.0
+  },
+  "betman:G101:260154:441": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "113.5:102",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:260154:442": {
+   "status": "FT",
+   "outcome": "U",
+   "src": "betman",
+   "raw": "227:0",
+   "code": "0",
+   "market": "OU"
+  }
+ }
 }
