@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "95개 수집",
-  "odds_api": "16개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "95개 마켓",
   "bbook": "61개 마켓",
   "selfcheck": {
@@ -31160,7 +31160,8 @@
    "upset_risk": 20,
    "single": false,
    "dog": true,
-   "kelly": 0.0076
+   "kelly": 0.0076,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260154:453",
@@ -31187,7 +31188,8 @@
    "upset_risk": 40,
    "single": true,
    "dog": false,
-   "kelly": 0.0089
+   "kelly": 0.0089,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:260154:452",
@@ -31214,7 +31216,8 @@
    "upset_risk": 44,
    "single": true,
    "dog": true,
-   "kelly": 0.004
+   "kelly": 0.004,
+   "result": "hit"
   }
  ],
  "upsets": [
@@ -32090,5 +32093,6 @@
   "betman:G101:260154:453": "H",
   "betman:G101:260154:454": "U"
  },
- "headline": "오늘 프로토 9경기. 기준 경기는 원주DB 프로미 홈승(56%). 이후 21경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 9경기. 기준 경기는 원주DB 프로미 홈승(56%). 이후 21경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-28T22:01:28+09:00"
 }
