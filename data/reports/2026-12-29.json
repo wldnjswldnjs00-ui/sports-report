@@ -6,8 +6,8 @@
  "calibration_alpha": 0.07,
  "demo": false,
  "sources": {
-  "betman": "107개 수집",
-  "odds_api": "31개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "107개 마켓",
   "bbook": "64개 마켓",
   "selfcheck": {
@@ -38870,7 +38870,8 @@
    "upset_risk": 26,
    "single": true,
    "dog": true,
-   "kelly": 0.0068
+   "kelly": 0.0068,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260154:474",
@@ -38897,7 +38898,8 @@
    "upset_risk": 24,
    "single": true,
    "dog": true,
-   "kelly": 0.0061
+   "kelly": 0.0061,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:260154:511",
@@ -38924,7 +38926,8 @@
    "upset_risk": 53,
    "single": true,
    "dog": true,
-   "kelly": 0.0015
+   "kelly": 0.0015,
+   "result": null
   },
   {
    "market_id": "betman:G101:260154:470",
@@ -38951,7 +38954,8 @@
    "upset_risk": 40,
    "single": true,
    "dog": true,
-   "kelly": 0.0008
+   "kelly": 0.0008,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -40544,5 +40548,6 @@
   "betman:G101:260154:483": "A",
   "betman:G101:260154:484": "U"
  },
- "headline": "오늘 프로토 24경기. 기준 경기는 토트넘 홋스퍼 홈승(76%). 이후 10경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 24경기. 기준 경기는 토트넘 홋스퍼 홈승(76%). 이후 10경기도 미리 분석했습니다.",
+ "last_attempt": "2026-12-29T19:01:29+09:00"
 }
