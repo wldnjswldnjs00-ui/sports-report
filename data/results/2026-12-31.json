@@ -173,6 +173,102 @@
    "away_score": 115.0,
    "status": "FT",
    "src": "odds_api"
+  },
+  "betman:G101:270001:710": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "100:64",
+   "code": "0",
+   "market": "WL",
+   "home_score": 100.0,
+   "away_score": 64.0
+  },
+  "betman:G101:270001:713": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "164:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:270001:719": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "128:111",
+   "code": "0",
+   "market": "WL",
+   "home_score": 128.0,
+   "away_score": 111.0
+  },
+  "betman:G101:270001:720": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "118.5:111",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:270001:721": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "239:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:270001:723": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "135:123",
+   "code": "0",
+   "market": "WL",
+   "home_score": 135.0,
+   "away_score": 123.0
+  },
+  "betman:G101:270001:724": {
+   "status": "FT",
+   "outcome": "H",
+   "src": "betman",
+   "raw": "123.5:123",
+   "code": "0",
+   "market": "HANDICAP"
+  },
+  "betman:G101:270001:725": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "258:0",
+   "code": "2",
+   "market": "OU"
+  },
+  "betman:G101:270001:727": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "110:135",
+   "code": "2",
+   "market": "WL",
+   "home_score": 110.0,
+   "away_score": 135.0
+  },
+  "betman:G101:270001:728": {
+   "status": "FT",
+   "outcome": "A",
+   "src": "betman",
+   "raw": "107.5:135",
+   "code": "2",
+   "market": "HANDICAP"
+  },
+  "betman:G101:270001:729": {
+   "status": "FT",
+   "outcome": "O",
+   "src": "betman",
+   "raw": "245:0",
+   "code": "2",
+   "market": "OU"
   }
  }
 }
