@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "keys": [
   "americanfootball_ncaaf",
   "americanfootball_ncaaf_championship_winner",
@@ -7,7 +7,6 @@
   "americanfootball_nfl",
   "americanfootball_nfl_super_bowl_winner",
   "aussierules_afl",
-  "basketball_euroleague",
   "basketball_nba",
   "basketball_nba_championship_winner",
   "basketball_nbl",
@@ -37,6 +36,7 @@
   "soccer_australia_aleague",
   "soccer_austria_bundesliga",
   "soccer_belgium_first_div",
+  "soccer_brazil_campeonato",
   "soccer_efl_champ",
   "soccer_england_efl_cup",
   "soccer_england_league1",
@@ -70,7 +70,6 @@
   "americanfootball_nfl": "NFL",
   "americanfootball_nfl_super_bowl_winner": "NFL Super Bowl Winner",
   "aussierules_afl": "AFL",
-  "basketball_euroleague": "Basketball Euroleague",
   "basketball_nba": "NBA",
   "basketball_nba_championship_winner": "NBA Championship Winner",
   "basketball_nbl": "NBL",
@@ -100,6 +99,7 @@
   "soccer_australia_aleague": "A-League",
   "soccer_austria_bundesliga": "Austrian Football Bundesliga",
   "soccer_belgium_first_div": "Belgium First Div",
+  "soccer_brazil_campeonato": "Brazil Série A",
   "soccer_efl_champ": "Championship",
   "soccer_england_efl_cup": "EFL Cup",
   "soccer_england_league1": "League 1",

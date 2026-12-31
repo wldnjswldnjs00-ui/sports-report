@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "generated_at": "2026-12-31T19:01:27+09:00",
- "updated_at": "2026-12-31T22:01:10+09:00",
+ "updated_at": "2026-12-31T23:06:38+09:00",
  "model_version": "aurora-1.0.0",
  "calibration_alpha": 0.08,
  "demo": false,
@@ -8766,6 +8766,55 @@
  "pending": [
   {
    "sport": "basketball",
+   "league": "NBA",
+   "home": "뉴올리언스 펠리컨스",
+   "away": "LA 레이커스",
+   "kickoff": "2027-01-01T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "오클라호마시티 썬더",
+   "away": "마이애미 히트",
+   "kickoff": "2027-01-01T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "피닉스 선즈",
+   "away": "뉴욕 닉스",
+   "kickoff": "2027-01-01T11:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "오클랜드FC",
+   "away": "애들레이드 유나이티드",
+   "kickoff": "2027-01-01T13:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "일본 FA컵",
+   "home": "가시마 앤틀러스",
+   "away": "감바 오사카",
+   "kickoff": "2027-01-01T13:45+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "원주DB 프로미",
+   "away": "창원LG 세이커스",
+   "kickoff": "2027-01-01T14:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "대한항공 점보스",
+   "away": "삼성화재 블루팡스",
+   "kickoff": "2027-01-01T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
    "league": "KBL",
    "home": "원주DB 프로미",
    "away": "창원LG 세이커스",
@@ -8794,10 +8843,346 @@
   },
   {
    "sport": "basketball",
+   "league": "WKBL",
+   "home": "우리은행 우리WON",
+   "away": "KB 스타즈",
+   "kickoff": "2027-01-01T16:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "GS칼텍스 서울Kixx",
+   "away": "SOOP 수퍼스",
+   "kickoff": "2027-01-01T16:00+09:00"
+  },
+  {
+   "sport": "basketball",
    "league": "KBL",
    "home": "울산현대모비스 피버스",
    "away": "서울SK 나이츠",
    "kickoff": "2027-01-01T16:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "울산현대모비스 피버스",
+   "away": "서울SK 나이츠",
+   "kickoff": "2027-01-01T16:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "웨스턴시드니 원더러스",
+   "away": "맥아서FC",
+   "kickoff": "2027-01-01T17:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "밀월",
+   "away": "울버햄튼 원더러스",
+   "kickoff": "2027-01-01T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "버밍엄 시티",
+   "away": "포츠머스",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "브리스틀 시티",
+   "away": "웨스트햄 유나이티드",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "더비 카운티",
+   "away": "블랙번 로버스",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "미들즈브러",
+   "away": "프레스턴 노스엔드",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "노리치 시티",
+   "away": "링컨 시티",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "사우샘프턴",
+   "away": "카디프 시티",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "스완지 시티",
+   "away": "찰턴 애슬레틱",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "왓포드",
+   "away": "퀸즈파크 레인저스",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "웨스트브로미치 앨비언",
+   "away": "스토크 시티",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "렉섬",
+   "away": "볼턴 원더러스",
+   "kickoff": "2027-01-02T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 챔피언십",
+   "home": "번리",
+   "away": "셰필드 유나이티드",
+   "kickoff": "2027-01-02T02:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "리즈 유나이티드",
+   "away": "에버턴",
+   "kickoff": "2027-01-02T05:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "워싱턴 위저즈",
+   "away": "샌안토니오 스퍼스",
+   "kickoff": "2027-01-02T07:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "디트로이트 피스톤스",
+   "away": "올랜도 매직",
+   "kickoff": "2027-01-02T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "토론토 랩터스",
+   "away": "LA 클리퍼스",
+   "kickoff": "2027-01-02T09:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "밀워키 벅스",
+   "away": "필라델피아 76s",
+   "kickoff": "2027-01-02T10:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "휴스턴 로케츠",
+   "away": "댈러스 매버릭스",
+   "kickoff": "2027-01-02T10:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "유타 재즈",
+   "away": "보스턴 셀틱스",
+   "kickoff": "2027-01-02T11:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "웰링턴 피닉스",
+   "away": "뉴캐슬 제츠",
+   "kickoff": "2027-01-02T13:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "고양소노 스카이거너스",
+   "away": "부산KCC 이지스",
+   "kickoff": "2027-01-02T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "KBL",
+   "home": "대구한국가스공사 페가수스",
+   "away": "수원KT 소닉붐",
+   "kickoff": "2027-01-02T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "삼성생명 블루밍스",
+   "away": "BNK 썸",
+   "kickoff": "2027-01-02T14:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 남자",
+   "home": "한국전력 빅스톰",
+   "away": "KB손해보험 스타즈",
+   "kickoff": "2027-01-02T14:00+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "WKBL",
+   "home": "신한은행 에스버드",
+   "away": "하나은행",
+   "kickoff": "2027-01-02T16:00+09:00"
+  },
+  {
+   "sport": "volleyball",
+   "league": "KOVO 여자",
+   "home": "IBK기업은행 알토스",
+   "away": "흥국생명 핑크스파이더스",
+   "kickoff": "2027-01-02T16:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "호주 A리그",
+   "home": "시드니FC",
+   "away": "브리즈번 로어",
+   "kickoff": "2027-01-02T17:40+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "칼리아리",
+   "away": "제노아",
+   "kickoff": "2027-01-02T20:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "브라이턴&호브 앨비언",
+   "away": "맨체스터 유나이티드",
+   "kickoff": "2027-01-02T21:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "스페인 라리가",
+   "home": "라요 바예카노",
+   "away": "아틀레티코 마드리드",
+   "kickoff": "2027-01-02T22:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "ACF피오렌티나",
+   "away": "SS라치오",
+   "kickoff": "2027-01-02T23:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "토리노",
+   "away": "베네치아",
+   "kickoff": "2027-01-02T23:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "아스널",
+   "away": "입스위치 타운",
+   "kickoff": "2027-01-03T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "브렌트퍼드",
+   "away": "크리스털 팰리스",
+   "kickoff": "2027-01-03T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "리버풀",
+   "away": "코번트리 시티",
+   "kickoff": "2027-01-03T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "노팅엄 포리스트",
+   "away": "풀럼",
+   "kickoff": "2027-01-03T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "선덜랜드",
+   "away": "헐 시티",
+   "kickoff": "2027-01-03T00:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "스페인 라리가",
+   "home": "레반테",
+   "away": "발렌시아",
+   "kickoff": "2027-01-03T00:15+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "프랑스 리그1",
+   "home": "스타드 브레스투아29",
+   "away": "올랭피크드 마르세유",
+   "kickoff": "2027-01-03T01:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "AS로마",
+   "away": "프로시노네",
+   "kickoff": "2027-01-03T02:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "잉글랜드 프리미어리그",
+   "home": "AFC본머스",
+   "away": "애스턴 빌라",
+   "kickoff": "2027-01-03T02:30+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "스페인 라리가",
+   "home": "레알 소시에다드",
+   "away": "오사수나",
+   "kickoff": "2027-01-03T02:30+09:00"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "샬럿 호네츠",
+   "away": "클리블랜드 캐벌리어스",
+   "kickoff": "2027-01-03T03:00+09:00"
+  },
+  {
+   "sport": "soccer",
+   "league": "이탈리아 세리에A",
+   "home": "AC몬차",
+   "away": "AC밀란",
+   "kickoff": "2027-01-03T04:45+09:00"
   }
  ],
  "stats": {
