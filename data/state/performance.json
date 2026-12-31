@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T13:00:56+09:00",
+ "updated": "2026-12-31T18:00:54+09:00",
  "picks": {
   "all": {
-   "n": 1979,
+   "n": 1982,
    "hit_rate": 0.6261,
-   "expected": 0.6552,
+   "expected": 0.6551,
    "brier": 0.226,
    "logloss": 0.6427
   },
   "30d": {
-   "n": 1124,
-   "hit_rate": 0.6317,
-   "expected": 0.6493,
+   "n": 1127,
+   "hit_rate": 0.6318,
+   "expected": 0.6492,
    "brier": 0.224,
    "logloss": 0.6385
   }
@@ -31,15 +31,15 @@
   },
   {
    "bucket": "50-60%",
-   "n": 2574,
-   "expected": 0.5402,
-   "actual": 0.5322
+   "n": 2582,
+   "expected": 0.5401,
+   "actual": 0.5318
   },
   {
    "bucket": "60-70%",
-   "n": 568,
+   "n": 569,
    "expected": 0.6429,
-   "actual": 0.5951
+   "actual": 0.5958
   },
   {
    "bucket": "70-80%",
@@ -63,16 +63,16 @@
  "strategies": {
   "safe": {
    "all": {
-    "n": 276,
-    "win_rate": 0.4783,
-    "expected": 0.5472,
-    "roi": -0.2924
+    "n": 278,
+    "win_rate": 0.4748,
+    "expected": 0.5468,
+    "roi": -0.2975
    },
    "30d": {
-    "n": 144,
-    "win_rate": 0.4444,
-    "expected": 0.5439,
-    "roi": -0.3507
+    "n": 146,
+    "win_rate": 0.4384,
+    "expected": 0.5431,
+    "roi": -0.3596
    }
   },
   "single": {
@@ -91,44 +91,44 @@
   },
   "balanced": {
    "all": {
-    "n": 348,
-    "win_rate": 0.1782,
-    "expected": 0.2169,
-    "roi": -0.3994
+    "n": 349,
+    "win_rate": 0.1777,
+    "expected": 0.217,
+    "roi": -0.4012
    },
    "30d": {
-    "n": 193,
-    "win_rate": 0.2073,
-    "expected": 0.2073,
-    "roi": -0.2952
+    "n": 194,
+    "win_rate": 0.2062,
+    "expected": 0.2075,
+    "roi": -0.2989
    }
   },
   "aggressive": {
    "all": {
-    "n": 358,
-    "win_rate": 0.067,
-    "expected": 0.0613,
-    "roi": -0.3404
+    "n": 359,
+    "win_rate": 0.0669,
+    "expected": 0.0614,
+    "roi": -0.3422
    },
    "30d": {
-    "n": 194,
-    "win_rate": 0.0619,
+    "n": 195,
+    "win_rate": 0.0615,
     "expected": 0.0601,
-    "roi": -0.3529
+    "roi": -0.3562
    }
   },
   "upset": {
    "all": {
-    "n": 283,
-    "win_rate": 0.1131,
-    "expected": 0.0986,
-    "roi": -0.0729
+    "n": 287,
+    "win_rate": 0.1115,
+    "expected": 0.0987,
+    "roi": -0.0858
    },
    "30d": {
-    "n": 166,
-    "win_rate": 0.0904,
-    "expected": 0.0923,
-    "roi": -0.1759
+    "n": 170,
+    "win_rate": 0.0882,
+    "expected": 0.0926,
+    "roi": -0.1952
    }
   },
   "lotto": {
@@ -379,8 +379,8 @@
   },
   {
    "date": "2026-12-31",
-   "n": 5,
-   "hit": 5
+   "n": 8,
+   "hit": 7
   }
  ]
 }
