@@ -6,8 +6,8 @@
  "calibration_alpha": 0.08,
  "demo": false,
  "sources": {
-  "betman": "219개 수집",
-  "odds_api": "25개 매칭",
+  "betman": "실패: ConnectionError",
+  "odds_api": "0개 매칭",
   "form": "219개 마켓",
   "bbook": "194개 마켓",
   "selfcheck": {
@@ -63952,7 +63952,8 @@
    "upset_risk": 44,
    "single": true,
    "dog": true,
-   "kelly": 0.0055
+   "kelly": 0.0055,
+   "result": null
   },
   {
    "market_id": "betman:G101:270002:839",
@@ -63979,7 +63980,8 @@
    "upset_risk": 48,
    "single": true,
    "dog": false,
-   "kelly": 0.0025
+   "kelly": 0.0025,
+   "result": null
   }
  ],
  "upsets": [
@@ -65214,5 +65216,6 @@
   "combos": 23
  },
  "outcomes": {},
- "headline": "오늘 프로토 24경기. 기준 경기는 에버턴 원정승(72%). 이후 40경기도 미리 분석했습니다."
+ "headline": "오늘 프로토 24경기. 기준 경기는 에버턴 원정승(72%). 이후 40경기도 미리 분석했습니다.",
+ "last_attempt": "2027-01-01T18:01:25+09:00"
 }
