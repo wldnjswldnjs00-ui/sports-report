@@ -13371,6 +13371,13 @@
     "H": 2.53,
     "D": 2.75,
     "A": 2.65
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 제노아, 결과는 칼리아리.",
+    "r": "발행 당시 이변 위험이 61로 이미 높았다. 추정 확률이 38%에 그친 박빙 경기였다.",
+    "e": "",
+    "o2": "이런 경기는 축으로 쓰지 않고 폴더 수를 줄이는 쪽이 맞다."
    }
   },
   {
@@ -13638,6 +13645,13 @@
     "H": 5.9,
     "D": 3.75,
     "A": 1.43
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 제노아 핸디, 결과는 핸디 무.",
+    "r": "추정 확률 71%는 29%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
    }
   },
   {
@@ -13927,6 +13941,13 @@
    "odds_close": {
     "O": 2.21,
     "U": 1.49
+   },
+   "review": {
+    "hit": false,
+    "o1": "빗나갔다. 선택은 언더, 결과는 오버.",
+    "r": "추정 확률 64%는 36%의 빗나갈 몫을 포함한다. 이번이 그 경우였다.",
+    "e": "",
+    "o2": "판단 과정에 오류는 없었다. 확률이 허용한 범위의 결과로 기록한다."
    }
   },
   {
@@ -62285,7 +62306,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      }
     ],
@@ -62301,8 +62322,8 @@
     "key": "betman:G101:270002:902:A+betman:G101:270002:936:A",
     "strategy": "safe",
     "rank": 6,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.66
    },
    {
@@ -62360,7 +62381,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      }
     ],
@@ -62376,8 +62397,8 @@
     "key": "betman:G101:270002:902:A+betman:G101:270002:983:H",
     "strategy": "safe",
     "rank": 7,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.79
    },
    {
@@ -62435,7 +62456,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      }
     ],
@@ -62451,8 +62472,8 @@
     "key": "betman:G101:270002:902:A+betman:G101:270002:907:A",
     "strategy": "safe",
     "rank": 8,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 1.89
    },
    {
@@ -62908,7 +62929,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      },
      {
@@ -62980,8 +63001,8 @@
     "key": "betman:G101:270002:1000:U+betman:G101:270002:902:A+betman:G101:270002:981:A",
     "strategy": "balanced",
     "rank": 3,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 3.01
    },
    {
@@ -63348,7 +63369,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      },
      {
@@ -63392,8 +63413,8 @@
     "key": "betman:G101:270002:858:A+betman:G101:270002:902:A+betman:G101:270002:981:A",
     "strategy": "balanced",
     "rank": 7,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 3.49
    },
    {
@@ -63844,7 +63865,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      },
      {
@@ -63916,8 +63937,8 @@
     "key": "betman:G101:270002:1000:U+betman:G101:270002:858:A+betman:G101:270002:902:A+betman:G101:270002:916:U",
     "strategy": "balanced",
     "rank": 11,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 5.53
    },
    {
@@ -63975,7 +63996,7 @@
       "upset_risk": 34,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.43
      },
      {
@@ -64047,8 +64068,8 @@
     "key": "betman:G101:270002:858:A+betman:G101:270002:902:A+betman:G101:270002:950:A+betman:G101:270002:964:A",
     "strategy": "balanced",
     "rank": 12,
-    "result": "pending",
-    "return": null,
+    "result": "lose",
+    "return": 0,
     "total_now": 5.64
    }
   ],
@@ -64791,7 +64812,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.45
      },
      {
@@ -67471,7 +67492,7 @@
       "upset_risk": 37,
       "single": true,
       "dog": false,
-      "result": null,
+      "result": "miss",
       "odds_now": 1.45
      },
      {
@@ -68061,7 +68082,8 @@
    "upset_risk": 28,
    "single": true,
    "dog": true,
-   "kelly": 0.0174
+   "kelly": 0.0174,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:270002:879",
@@ -68088,7 +68110,8 @@
    "upset_risk": 45,
    "single": true,
    "dog": true,
-   "kelly": 0.0259
+   "kelly": 0.0259,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:270002:877",
@@ -68115,7 +68138,8 @@
    "upset_risk": 50,
    "single": true,
    "dog": false,
-   "kelly": 0.0089
+   "kelly": 0.0089,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:270002:898",
@@ -68142,7 +68166,8 @@
    "upset_risk": 54,
    "single": true,
    "dog": false,
-   "kelly": 0.0066
+   "kelly": 0.0066,
+   "result": "hit"
   },
   {
    "market_id": "betman:G101:270002:980",
@@ -68169,7 +68194,8 @@
    "upset_risk": 21,
    "single": true,
    "dog": true,
-   "kelly": 0.0005
+   "kelly": 0.0005,
+   "result": null
   },
   {
    "market_id": "betman:G101:270002:902",
@@ -68196,7 +68222,8 @@
    "upset_risk": 34,
    "single": true,
    "dog": false,
-   "kelly": 0.0053
+   "kelly": 0.0053,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:270002:853",
@@ -68223,7 +68250,8 @@
    "upset_risk": 18,
    "single": false,
    "dog": true,
-   "kelly": 0.0003
+   "kelly": 0.0003,
+   "result": "miss"
   },
   {
    "market_id": "betman:G101:270002:910",
@@ -68250,7 +68278,8 @@
    "upset_risk": 47,
    "single": true,
    "dog": true,
-   "kelly": 0.0001
+   "kelly": 0.0001,
+   "result": null
   },
   {
    "market_id": "betman:G101:270002:845",
@@ -68277,7 +68306,8 @@
    "upset_risk": 31,
    "single": false,
    "dog": true,
-   "kelly": 0.0001
+   "kelly": 0.0001,
+   "result": "miss"
   }
  ],
  "upsets": [
@@ -70927,7 +70957,10 @@
   "betman:G101:270002:895": "O",
   "betman:G101:270002:897": "D",
   "betman:G101:270002:898": "A",
-  "betman:G101:270002:899": "U"
+  "betman:G101:270002:899": "U",
+  "betman:G101:270002:901": "H",
+  "betman:G101:270002:902": "D",
+  "betman:G101:270002:903": "O"
  },
  "headline": "오늘 36경기 분석 완료. 가장 단단한 선택은 RCD에스파뇰 홈승, 추정 79%. 이후 25경기도 미리 분석했습니다."
 }
