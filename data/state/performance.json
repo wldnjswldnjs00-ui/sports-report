@@ -1,57 +1,57 @@
 {
- "updated": "2027-01-02T07:00:42+09:00",
+ "updated": "2027-01-02T09:30:39+09:00",
  "picks": {
   "all": {
-   "n": 1992,
-   "hit_rate": 0.626,
-   "expected": 0.6551,
-   "brier": 0.2261,
-   "logloss": 0.6429
+   "n": 2004,
+   "hit_rate": 0.6257,
+   "expected": 0.6549,
+   "brier": 0.2264,
+   "logloss": 0.6436
   },
   "30d": {
-   "n": 1063,
-   "hit_rate": 0.6284,
-   "expected": 0.6478,
-   "brier": 0.2248,
-   "logloss": 0.6404
+   "n": 1075,
+   "hit_rate": 0.6279,
+   "expected": 0.6476,
+   "brier": 0.2254,
+   "logloss": 0.6418
   }
  },
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 213,
+   "n": 214,
    "expected": 0.3811,
-   "actual": 0.3286
+   "actual": 0.3271
   },
   {
    "bucket": "40-50%",
-   "n": 701,
-   "expected": 0.4473,
-   "actual": 0.4308
+   "n": 712,
+   "expected": 0.4472,
+   "actual": 0.4298
   },
   {
    "bucket": "50-60%",
-   "n": 2609,
+   "n": 2632,
    "expected": 0.54,
-   "actual": 0.5312
+   "actual": 0.5323
   },
   {
    "bucket": "60-70%",
-   "n": 574,
+   "n": 575,
    "expected": 0.6427,
-   "actual": 0.5976
+   "actual": 0.5983
   },
   {
    "bucket": "70-80%",
-   "n": 311,
-   "expected": 0.7469,
-   "actual": 0.7235
+   "n": 313,
+   "expected": 0.7467,
+   "actual": 0.722
   },
   {
    "bucket": "80-90%",
-   "n": 204,
+   "n": 205,
    "expected": 0.8437,
-   "actual": 0.8186
+   "actual": 0.8146
   },
   {
    "bucket": "90-100%",
@@ -63,16 +63,16 @@
  "strategies": {
   "safe": {
    "all": {
-    "n": 276,
-    "win_rate": 0.471,
-    "expected": 0.5476,
-    "roi": -0.3014
+    "n": 278,
+    "win_rate": 0.4676,
+    "expected": 0.5477,
+    "roi": -0.3065
    },
    "30d": {
-    "n": 138,
-    "win_rate": 0.413,
-    "expected": 0.5456,
-    "roi": -0.392
+    "n": 140,
+    "win_rate": 0.4071,
+    "expected": 0.5458,
+    "roi": -0.4007
    }
   },
   "single": {
@@ -147,9 +147,9 @@
   }
  },
  "value": {
-  "n": 154,
-  "hit_rate": 0.3312,
-  "roi": -0.1031
+  "n": 155,
+  "hit_rate": 0.3355,
+  "roi": -0.0963
  },
  "daily": [
   {
@@ -384,8 +384,8 @@
   },
   {
    "date": "2027-01-01",
-   "n": 12,
-   "hit": 8
+   "n": 24,
+   "hit": 15
   }
  ]
 }
